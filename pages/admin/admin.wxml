@@ -1,0 +1,86 @@
+<view class="page-body">
+  <view class="card">
+    <view class="card-title">数据概览</view>
+    <view class="stat-row">
+      <view class="stat-cell">
+        <view class="stat-num">{{stats.words}}</view>
+        <view class="small muted">总词条</view>
+      </view>
+      <view class="stat-cell">
+        <view class="stat-num">{{stats.learned}}</view>
+        <view class="small muted">已学</view>
+      </view>
+      <view class="stat-cell">
+        <view class="stat-num">{{stats.logs}}</view>
+        <view class="small muted">有记录天数</view>
+      </view>
+      <view class="stat-cell">
+        <view class="stat-num">{{stats.custom}}</view>
+        <view class="small muted">自定义词</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">每日新词数量</view>
+    <view class="row" style="margin-top: 16rpx">
+      <input
+        class="num-input"
+        type="number"
+        value="{{dailyNew}}"
+        bindinput="onDailyNew"
+      />
+      <view class="btn-ghost small-btn" bindtap="saveDailyNew">保存</view>
+    </view>
+    <view class="small muted" style="margin-top: 12rpx">建议 5-15 个，配合每日复习一起用。</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">资讯源（RSS）</view>
+    <view class="small muted" style="margin-top: 8rpx">
+      先在本地记录源地址，接入云函数后由定时触发器抓取。
+    </view>
+
+    <view wx:for="{{sources}}" wx:key="url" class="source-row">
+      <view class="source-main">
+        <view class="source-name">{{item.name}}</view>
+        <view class="small muted source-url">{{item.url}}</view>
+      </view>
+      <text class="source-del" data-url="{{item.url}}" bindtap="removeSource">删除</text>
+    </view>
+    <view wx:if="{{sources.length === 0}}" class="small muted" style="padding: 16rpx 0">还没有添加资讯源</view>
+
+    <view class="form">
+      <input class="input" placeholder="源名称，例如 机器之心" value="{{sourceName}}" bindinput="onSourceName" />
+      <input class="input" placeholder="RSS 地址 https://..." value="{{sourceUrl}}" bindinput="onSourceUrl" />
+      <picker range="{{categories}}" bindchange="onSourceCat">
+        <view class="input picker">分类：{{sourceCat}}</view>
+      </picker>
+      <view class="btn-ghost" bindtap="addSource">添加资讯源</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">批量导入单词</view>
+    <view class="small muted" style="margin-top: 8rpx">
+      粘贴 JSON 数组，每条至少包含 word 和 meaning，可选 phonetic / pos / example / exampleCn / domain。
+    </view>
+    <textarea
+      class="import-area"
+      placeholder='[{"word":"refactor","meaning":"重构","phonetic":"/riːˈfæktə/","domain":"software"}]'
+      value="{{importText}}"
+      bindinput="onImportInput"
+      maxlength="20000"
+    ></textarea>
+    <view class="btn-ghost" bindtap="importWords">导入</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">数据备份</view>
+    <view class="small muted" style="margin-top: 8rpx">
+      导出所有学习数据为 JSON，复制到剪贴板。换机或重装前请先备份。
+    </view>
+    <view class="btn-primary" style="margin-top: 20rpx" bindtap="exportBackup">导出备份</view>
+    <view class="btn-ghost danger" style="margin-top: 16rpx" bindtap="resetAll">清空学习记录</view>
+  </view>
+</view>
