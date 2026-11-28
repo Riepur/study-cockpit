@@ -1,0 +1,42 @@
+.tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 104rpx;
+  padding-bottom: env(safe-area-inset-bottom);
+  display: flex;
+  background: #FFFFFF;
+  border-top: 1rpx solid #EDEFF2;
+  z-index: 999;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.bar {
+  width: 28rpx;
+  height: 6rpx;
+  border-radius: 6rpx;
+  background: transparent;
+  margin-bottom: 8rpx;
+}
+
+.txt {
+  font-size: 24rpx;
+  color: #8A8F98;
+}
+
+.tab.on .bar {
+  background: #0BB864;
+}
+
+.tab.on .txt {
+  color: #05994F;
+  font-weight: 600;
+}
