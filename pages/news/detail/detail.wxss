@@ -1,0 +1,63 @@
+.title {
+  font-size: 38rpx;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-top: 20rpx;
+  color: #1A1D21;
+}
+
+.meta {
+  margin-top: 16rpx;
+}
+
+.dot {
+  margin: 0 8rpx;
+}
+
+.star {
+  font-size: 26rpx;
+  color: #8A8F98;
+  padding: 6rpx 20rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid #E3E6EA;
+}
+
+.star.on {
+  color: #B26A00;
+  border-color: #F0D9B0;
+  background: #FFF8EC;
+}
+
+.summary {
+  font-size: 30rpx;
+  line-height: 1.75;
+  color: #2A2E33;
+  margin-top: 16rpx;
+}
+
+.tip-text {
+  margin-top: 20rpx;
+  padding-top: 16rpx;
+  border-top: 1rpx solid #F2F4F6;
+}
+
+.link-box {
+  margin-top: 16rpx;
+  background: #F7F9FA;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  font-size: 24rpx;
+  color: #5C636B;
+  word-break: break-all;
+}
+
+.note-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 180rpx;
+  background: #F7F9FA;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+  margin-top: 16rpx;
+}
