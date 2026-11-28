@@ -1,0 +1,97 @@
+.title {
+  font-size: 38rpx;
+  font-weight: 600;
+  line-height: 1.45;
+  margin-top: 18rpx;
+}
+
+.section-label {
+  font-size: 24rpx;
+  color: #8A8F98;
+  margin-bottom: 12rpx;
+}
+
+.body-text {
+  font-size: 29rpx;
+  color: #2A2E33;
+  line-height: 1.7;
+}
+
+.step {
+  display: flex;
+  padding: 12rpx 0;
+}
+
+.step-index {
+  width: 40rpx;
+  height: 40rpx;
+  line-height: 40rpx;
+  text-align: center;
+  border-radius: 50%;
+  background: #EEF6F1;
+  color: #05994F;
+  font-size: 22rpx;
+  margin-right: 16rpx;
+  flex-shrink: 0;
+  margin-top: 4rpx;
+}
+
+.step-text {
+  flex: 1;
+  font-size: 29rpx;
+  color: #2A2E33;
+  line-height: 1.7;
+}
+
+.sc-row {
+  display: flex;
+  align-items: center;
+  padding: 14rpx 0;
+  border-bottom: 1rpx solid #F2F4F6;
+}
+
+.sc-row:last-child {
+  border-bottom: none;
+}
+
+.key {
+  min-width: 140rpx;
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 24rpx;
+  color: #1A1D21;
+  background: #F2F4F6;
+  border-radius: 8rpx;
+  padding: 6rpx 14rpx;
+  margin-right: 20rpx;
+  text-align: center;
+}
+
+.sc-desc {
+  flex: 1;
+  font-size: 27rpx;
+  color: #5C636B;
+}
+
+.practice-card {
+  background: #F3FBF6;
+  border-color: #DDF2E6;
+}
+
+.link-box {
+  background: #F7F9FA;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  font-size: 24rpx;
+  color: #5C636B;
+  word-break: break-all;
+}
+
+.note-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 180rpx;
+  background: #F7F9FA;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+}
