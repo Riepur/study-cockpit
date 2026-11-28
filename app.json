@@ -1,0 +1,47 @@
+{
+  "pages": [
+    "pages/today/today",
+    "pages/english/index/index",
+    "pages/news/index/index",
+    "pages/tips/index/index",
+    "pages/english/review/review",
+    "pages/english/detail/detail",
+    "pages/english/quiz/quiz",
+    "pages/english/book/book",
+    "pages/news/detail/detail",
+    "pages/tips/detail/detail",
+    "pages/admin/admin"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "navigationBarTitleText": "学习驾驶舱",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F4F6F8"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#8A8F98",
+    "selectedColor": "#05994F",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/today/today",
+        "text": "今日"
+      },
+      {
+        "pagePath": "pages/english/index/index",
+        "text": "英语"
+      },
+      {
+        "pagePath": "pages/news/index/index",
+        "text": "资讯"
+      },
+      {
+        "pagePath": "pages/tips/index/index",
+        "text": "技巧"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}
