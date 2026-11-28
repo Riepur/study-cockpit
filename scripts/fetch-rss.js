@@ -9,7 +9,8 @@ const Parser = require('rss-parser')
 
 const MAX_ITEMS = 60        // 最多保留多少条
 const KEEP_DAYS = 14        // 只保留最近多少天
-const SUMMARY_LEN = 110     // 摘要截断长度
+const SUMMARY_LEN = 140     // 列表页摘要长度
+const CONTENT_LEN = 2500    // 详情页正文长度上限
 
 const parser = new Parser({
   timeout: 20000,
@@ -31,6 +32,7 @@ function stripHtml(input) {
   return String(input || '')
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<(br|\/p|\/div|\/li|\/h[1-6]|\/blockquote)[^>]*>/gi, '\n')
     .replace(/<[^>]+>/g, ' ')
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&')
@@ -38,7 +40,9 @@ function stripHtml(input) {
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
-    .replace(/\s+/g, ' ')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\s*\n\s*/g, '\n')
+    .replace(/\n{2,}/g, '\n')
     .trim()
 }
 
@@ -67,9 +71,23 @@ function makeSummary(item) {
     item.content ||
     item.description ||
     ''
-  const text = stripHtml(raw)
+  const text = stripHtml(raw).replace(/\s+/g, ' ')
   if (!text) return '（该来源未提供摘要）'
   return text.length > SUMMARY_LEN ? text.slice(0, SUMMARY_LEN) + '…' : text
+}
+
+// 详情页正文：优先取 RSS 的全文，段落用换行保留
+function makeContent(item) {
+  const raw =
+    item['content:encoded'] ||
+    item.content ||
+    item.description ||
+    item.summary ||
+    item.contentSnippet ||
+    ''
+  const text = stripHtml(raw)
+  if (!text) return ''
+  return text.length > CONTENT_LEN ? text.slice(0, CONTENT_LEN) + '…' : text
 }
 
 function readJson(file, fallback) {
@@ -111,7 +129,14 @@ async function main() {
         if (!link) continue
 
         const id = hashId(link)
-        if (merged.has(id)) continue
+
+        // 已存在的条目也刷新摘要和正文，便于给旧数据补全内容
+        if (merged.has(id)) {
+          const prev = merged.get(id)
+          prev.summary = makeSummary(item)
+          prev.content = makeContent(item)
+          continue
+        }
 
         const ts =
           parseTime(item.isoDate) ||
@@ -123,6 +148,7 @@ async function main() {
           id: id,
           title: stripHtml(item.title) || '无标题',
           summary: makeSummary(item),
+          content: makeContent(item),
           source: src.name,
           category: src.category || '行业',
           publishedAt: toBeijing(ts),
@@ -153,6 +179,7 @@ async function main() {
         id: a.id,
         title: a.title,
         summary: a.summary,
+        content: a.content || '',
         source: a.source,
         category: a.category,
         publishedAt: a.publishedAt,
