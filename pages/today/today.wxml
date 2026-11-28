@@ -1,0 +1,77 @@
+<view class="page-body">
+  <view class="hero">
+    <view class="hello">{{greeting}}</view>
+    <view class="date">{{dateText}}</view>
+    <view class="streak" wx:if="{{streak > 0}}">已连续学习 {{streak}} 天</view>
+  </view>
+
+  <view class="card progress-card">
+    <view class="between">
+      <text class="card-title">今日进度</text>
+      <text class="small muted">{{doneCount}} / 3</text>
+    </view>
+    <view class="track" style="margin: 20rpx 0 8rpx">
+      <view class="fill" style="width: {{percent}}%"></view>
+    </view>
+    <view class="task-list">
+      <view
+        wx:for="{{tasks}}"
+        wx:key="key"
+        class="task"
+        bindtap="openTask"
+        data-url="{{item.url}}"
+      >
+        <view class="check {{item.done ? 'checked' : ''}}"></view>
+        <view class="task-main">
+          <view class="task-title {{item.done ? 'done' : ''}}">{{item.title}}</view>
+          <view class="task-desc">{{item.desc}}</view>
+        </view>
+        <text class="chev">›</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card shortcut" bindtap="goReview">
+    <view class="shortcut-num">{{reviewCount}}</view>
+    <view class="shortcut-main">
+      <view class="card-title">待复习单词</view>
+      <view class="small muted">今天还有 {{newCount}} 个新词可以学</view>
+    </view>
+    <view class="shortcut-btn">开始</view>
+  </view>
+
+  <view class="card" wx:if="{{article}}" bindtap="openArticle">
+    <view class="between">
+      <text class="card-title">今日 AI 简报</text>
+      <text class="tag">{{article.category}}</text>
+    </view>
+    <view class="brief-title">{{article.title}}</view>
+    <view class="brief-desc">{{article.summary}}</view>
+    <view class="row small muted" style="margin-top: 12rpx">
+      <text>{{article.source}}</text>
+      <text class="dot">·</text>
+      <text>{{article.publishedAt}}</text>
+    </view>
+  </view>
+
+  <view class="card" wx:if="{{tip}}" bindtap="openTip">
+    <view class="between">
+      <text class="card-title">今日剪辑技巧</text>
+      <text class="tag">{{tip.tag}}</text>
+    </view>
+    <view class="brief-title">{{tip.title}}</view>
+    <view class="small muted">场景：{{tip.scene}}</view>
+  </view>
+
+  <view class="card week-card">
+    <view class="card-title" style="margin-bottom: 20rpx">本周</view>
+    <view class="week-row">
+      <view wx:for="{{weekDots}}" wx:key="label" class="week-cell">
+        <view class="week-dot {{item.done ? 'on' : ''}} {{item.today ? 'today' : ''}}"></view>
+        <text class="small muted">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="footer" bindlongpress="goAdmin">个人学习驾驶舱 · 长按进入内容管理</view>
+</view>
