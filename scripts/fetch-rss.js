@@ -90,6 +90,33 @@ function makeContent(item) {
   return text.length > CONTENT_LEN ? text.slice(0, CONTENT_LEN) + '…' : text
 }
 
+// 主题标签：按关键词规则从标题和摘要里抽
+const TOPIC_RULES = [
+  { name: '大模型', keys: ['大模型', 'LLM', 'GPT', 'Claude', 'Gemini', 'Qwen', 'DeepSeek', '模型'] },
+  { name: '开源', keys: ['开源', 'GitHub', 'Apache', 'MIT 协议', '仓库', 'open source'] },
+  { name: '芯片算力', keys: ['芯片', 'GPU', '英伟达', 'NVIDIA', '算力', 'TPU', '半导体'] },
+  { name: '融资收购', keys: ['融资', '估值', '收购', '上市', '营收', '亿元', '投资'] },
+  { name: '产品发布', keys: ['发布', '上线', '推出', 'App', '工具', '更新'] },
+  { name: '研究论文', keys: ['论文', '研究', '实验', '基准', 'benchmark', '团队提出'] },
+  { name: '政策监管', keys: ['监管', '政策', '法案', '合规', '标准'] },
+  { name: '机器人', keys: ['机器人', '具身', '自动驾驶', '传感器', '无人机'] },
+  { name: '多模态', keys: ['多模态', '视频生成', '图像生成', '语音', 'Sora', '文生图'] },
+  { name: '应用落地', keys: ['智能体', 'Agent', '企业', '行业', '落地', '场景'] }
+]
+
+function detectTopics(text) {
+  const src = String(text || '')
+  const out = []
+  for (const rule of TOPIC_RULES) {
+    const hit = rule.keys.some(function (k) {
+      return src.indexOf(k) >= 0
+    })
+    if (hit) out.push(rule.name)
+    if (out.length >= 3) break
+  }
+  return out
+}
+
 function readJson(file, fallback) {
   try {
     return JSON.parse(fs.readFileSync(file, 'utf8'))
@@ -130,11 +157,15 @@ async function main() {
 
         const id = hashId(link)
 
-        // 已存在的条目也刷新摘要和正文，便于给旧数据补全内容
+        const title = stripHtml(item.title) || '无标题'
+        const summary = makeSummary(item)
+
+        // 已存在的条目也刷新摘要、正文和主题，便于给旧数据补全
         if (merged.has(id)) {
           const prev = merged.get(id)
-          prev.summary = makeSummary(item)
+          prev.summary = summary
           prev.content = makeContent(item)
+          prev.topics = detectTopics(title + ' ' + summary)
           continue
         }
 
@@ -146,9 +177,10 @@ async function main() {
 
         merged.set(id, {
           id: id,
-          title: stripHtml(item.title) || '无标题',
-          summary: makeSummary(item),
+          title: title,
+          summary: summary,
           content: makeContent(item),
+          topics: detectTopics(title + ' ' + summary),
           source: src.name,
           category: src.category || '行业',
           publishedAt: toBeijing(ts),
@@ -180,6 +212,7 @@ async function main() {
         title: a.title,
         summary: a.summary,
         content: a.content || '',
+        topics: Array.isArray(a.topics) ? a.topics : [],
         source: a.source,
         category: a.category,
         publishedAt: a.publishedAt,
