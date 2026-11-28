@@ -1,0 +1,49 @@
+<view class="page-body" wx:if="{{word}}">
+  <view class="card head">
+    <view class="between">
+      <text class="state-tag {{stateClass}}">{{stateText}}</text>
+      <view class="fav {{favorited ? 'on' : ''}}" bindtap="toggleFav">{{favorited ? '★ 已收藏' : '☆ 收藏'}}</view>
+    </view>
+    <view class="word">{{word.word}}</view>
+    <view class="phonetic">{{word.phonetic}}</view>
+    <view class="meaning">
+      <text class="pos">{{word.pos}}</text>
+      <text>{{word.meaning}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">例句</view>
+    <view class="example">{{word.example}}</view>
+    <view class="small muted">{{word.exampleCn}}</view>
+    <view class="tag" style="margin-top: 20rpx">{{word.domain === 'cet4' ? '四级词汇' : '软件英语'}}</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">学习记录</view>
+    <view class="info-row">
+      <text class="muted small">下次复习</text>
+      <text>{{nextReview}}</text>
+    </view>
+    <view class="info-row">
+      <text class="muted small">复习次数</text>
+      <text>{{reviewCount}}</text>
+    </view>
+    <view class="info-row">
+      <text class="muted small">不认识次数</text>
+      <text>{{wrongCount}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">我的笔记</view>
+    <textarea
+      class="note-input"
+      placeholder="记下这个词的用法、搭配或踩坑点"
+      value="{{note}}"
+      bindinput="onNoteInput"
+      maxlength="500"
+    ></textarea>
+    <view class="btn-ghost" style="margin-top: 16rpx" bindtap="saveNote">保存笔记</view>
+  </view>
+</view>
