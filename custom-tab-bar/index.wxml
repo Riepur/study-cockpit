@@ -1,0 +1,12 @@
+<view class="tabbar">
+  <view
+    wx:for="{{list}}"
+    wx:key="pagePath"
+    class="tab {{selected === index ? 'on' : ''}}"
+    data-index="{{index}}"
+    bindtap="switchTab"
+  >
+    <view class="bar"></view>
+    <text class="txt">{{item.text}}</text>
+  </view>
+</view>
