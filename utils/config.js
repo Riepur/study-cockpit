@@ -12,7 +12,7 @@
  * cacheMinutes：多久重新拉一次（分钟），避免每次进页面都请求
  */
 module.exports = {
-  newsMode: 'mock',
-  newsUrl: '',
+  newsMode: 'remote',
+  newsUrl: 'https://cdn.jsdelivr.net/gh/Riepur/study-cockpit@main/feeds/articles.json',
   cacheMinutes: 30
 }
