@@ -1,0 +1,50 @@
+<view class="page-body" wx:if="{{tip}}">
+  <view class="card">
+    <text class="tag">{{tip.tag}}</text>
+    <view class="title">{{tip.title}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-label">场景</view>
+    <view class="body-text">{{tip.scene}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-label">操作步骤</view>
+    <view wx:for="{{tip.steps}}" wx:key="*this" class="step">
+      <text class="step-index">{{index + 1}}</text>
+      <text class="step-text">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-label">快捷键</view>
+    <view wx:for="{{tip.shortcuts}}" wx:key="key" class="sc-row">
+      <text class="key">{{item.key}}</text>
+      <text class="sc-desc">{{item.desc}}</text>
+    </view>
+  </view>
+
+  <view class="card practice-card">
+    <view class="section-label">练习任务</view>
+    <view class="body-text">{{tip.practice}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-label">参考链接</view>
+    <view class="link-box">{{tip.refUrl}}</view>
+    <view class="btn-ghost" style="margin-top: 16rpx" bindtap="copyRef">复制链接</view>
+  </view>
+
+  <view class="card">
+    <view class="section-label">我的笔记</view>
+    <textarea
+      class="note-input"
+      placeholder="这条技巧我准备怎么用"
+      value="{{note}}"
+      bindinput="onNoteInput"
+      maxlength="800"
+    ></textarea>
+    <view class="btn-ghost" style="margin-top: 16rpx" bindtap="saveNote">保存笔记</view>
+  </view>
+</view>
