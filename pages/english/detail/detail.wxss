@@ -1,0 +1,92 @@
+.head .word {
+  font-size: 56rpx;
+  font-weight: 600;
+  margin-top: 24rpx;
+  word-break: break-all;
+}
+
+.phonetic {
+  font-size: 28rpx;
+  color: #8A8F98;
+  margin-top: 8rpx;
+}
+
+.meaning {
+  font-size: 32rpx;
+  margin-top: 20rpx;
+}
+
+.pos {
+  color: #05994F;
+  font-size: 26rpx;
+  margin-right: 10rpx;
+}
+
+.state-tag {
+  font-size: 22rpx;
+  padding: 4rpx 16rpx;
+  border-radius: 999rpx;
+}
+
+.st-new {
+  background: #F0F2F5;
+  color: #8A8F98;
+}
+
+.st-learning {
+  background: #FFF4E5;
+  color: #B26A00;
+}
+
+.st-reviewing {
+  background: #EAF3FF;
+  color: #1D63C4;
+}
+
+.st-mastered {
+  background: #EEF6F1;
+  color: #05994F;
+}
+
+.fav {
+  font-size: 26rpx;
+  color: #8A8F98;
+  padding: 6rpx 20rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid #E3E6EA;
+}
+
+.fav.on {
+  color: #B26A00;
+  border-color: #F0D9B0;
+  background: #FFF8EC;
+}
+
+.example {
+  font-size: 30rpx;
+  color: #1A1D21;
+  margin: 16rpx 0 8rpx;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #F2F4F6;
+  font-size: 28rpx;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.note-input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 180rpx;
+  background: #F7F9FA;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  font-size: 28rpx;
+  margin-top: 16rpx;
+}
