@@ -1,0 +1,171 @@
+.hero {
+  padding: 16rpx 8rpx 32rpx;
+}
+
+.hello {
+  font-size: 44rpx;
+  font-weight: 600;
+  color: #1A1D21;
+}
+
+.date {
+  font-size: 26rpx;
+  color: #8A8F98;
+  margin-top: 6rpx;
+}
+
+.streak {
+  display: inline-block;
+  margin-top: 16rpx;
+  padding: 6rpx 20rpx;
+  border-radius: 999rpx;
+  background: #EEF6F1;
+  color: #05994F;
+  font-size: 24rpx;
+}
+
+.task-list {
+  margin-top: 8rpx;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 0;
+  border-top: 1rpx solid #F2F4F6;
+}
+
+.task:first-child {
+  border-top: none;
+}
+
+.check {
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 50%;
+  border: 2rpx solid #D8DCE1;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.check.checked {
+  background: #0BB864;
+  border-color: #0BB864;
+}
+
+.check.checked::after {
+  content: "";
+  position: absolute;
+  left: 11rpx;
+  top: 5rpx;
+  width: 8rpx;
+  height: 16rpx;
+  border-right: 3rpx solid #FFFFFF;
+  border-bottom: 3rpx solid #FFFFFF;
+  transform: rotate(42deg);
+}
+
+.task-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-title {
+  font-size: 28rpx;
+  color: #1A1D21;
+}
+
+.task-title.done {
+  color: #9AA0A8;
+  text-decoration: line-through;
+}
+
+.task-desc {
+  font-size: 24rpx;
+  color: #8A8F98;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.chev {
+  color: #C4C9D0;
+  font-size: 34rpx;
+  margin-left: 12rpx;
+}
+
+.shortcut {
+  display: flex;
+  align-items: center;
+}
+
+.shortcut-num {
+  font-size: 56rpx;
+  font-weight: 600;
+  color: #05994F;
+  margin-right: 24rpx;
+  line-height: 1;
+}
+
+.shortcut-main {
+  flex: 1;
+}
+
+.shortcut-btn {
+  background: #0BB864;
+  color: #FFFFFF;
+  font-size: 26rpx;
+  padding: 12rpx 32rpx;
+  border-radius: 999rpx;
+}
+
+.brief-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  margin: 16rpx 0 8rpx;
+  color: #1A1D21;
+}
+
+.brief-desc {
+  font-size: 26rpx;
+  color: #5C636B;
+}
+
+.dot {
+  margin: 0 8rpx;
+}
+
+.week-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.week-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.week-dot {
+  width: 44rpx;
+  height: 44rpx;
+  border-radius: 50%;
+  background: #F0F2F5;
+  margin-bottom: 8rpx;
+}
+
+.week-dot.on {
+  background: #0BB864;
+}
+
+.week-dot.today {
+  border: 2rpx solid #0BB864;
+}
+
+.footer {
+  text-align: center;
+  font-size: 22rpx;
+  color: #B4B9C0;
+  padding: 24rpx 0;
+}
