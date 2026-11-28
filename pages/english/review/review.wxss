@@ -1,0 +1,145 @@
+.review-wrap {
+  padding: 24rpx 24rpx 60rpx;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-line {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+
+.mini-track {
+  flex: 1;
+  margin-left: 20rpx;
+  height: 8rpx;
+}
+
+.word-card {
+  background: #FFFFFF;
+  border-radius: 28rpx;
+  padding: 64rpx 40rpx;
+  min-height: 480rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1rpx solid #EEF0F3;
+}
+
+.word-huge {
+  font-size: 64rpx;
+  font-weight: 600;
+  color: #1A1D21;
+  text-align: center;
+  word-break: break-all;
+}
+
+.phonetic {
+  font-size: 28rpx;
+  color: #8A8F98;
+  margin-top: 12rpx;
+}
+
+.reveal-hint {
+  margin-top: 48rpx;
+  font-size: 24rpx;
+  color: #B4B9C0;
+}
+
+.meaning {
+  font-size: 34rpx;
+  color: #1A1D21;
+  text-align: center;
+  margin-top: 8rpx;
+}
+
+.pos {
+  color: #05994F;
+  margin-right: 10rpx;
+  font-size: 26rpx;
+}
+
+.example {
+  margin-top: 24rpx;
+  font-size: 28rpx;
+  color: #5C636B;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  margin-top: 40rpx;
+}
+
+.act {
+  flex: 1;
+  text-align: center;
+  padding: 26rpx 0;
+  border-radius: 18rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.act-unknown {
+  background: #FDEDEC;
+  color: #C0392B;
+  margin-right: 16rpx;
+}
+
+.act-fuzzy {
+  background: #FFF5E6;
+  color: #B26A00;
+  margin-right: 16rpx;
+}
+
+.act-known {
+  background: #0BB864;
+  color: #FFFFFF;
+}
+
+.hint {
+  text-align: center;
+  margin-top: 24rpx;
+}
+
+.empty-card {
+  margin-top: 120rpx;
+  text-align: center;
+}
+
+.empty-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.summary-card {
+  margin-top: 80rpx;
+  text-align: center;
+  padding: 56rpx 32rpx;
+}
+
+.summary-num {
+  font-size: 72rpx;
+  font-weight: 600;
+  color: #05994F;
+  line-height: 1.1;
+}
+
+.summary-row {
+  display: flex;
+  margin-top: 40rpx;
+}
+
+.summary-item {
+  flex: 1;
+}
+
+.s-num {
+  font-size: 36rpx;
+  font-weight: 600;
+}
