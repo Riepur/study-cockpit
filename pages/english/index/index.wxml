@@ -1,26 +1,38 @@
 <view class="page-body">
+  <view class="hero">
+    <view class="hero-top">
+      <view>
+        <view class="hero-title">英语词汇</view>
+        <view class="hero-sub">{{bank === 'cet4' ? '四级词汇' : '软件英语'}} · 每天积累一点点</view>
+      </view>
+      <view class="hero-badge">{{percent}}%</view>
+    </view>
+    <view class="hero-stats">
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{stats.learned}}</view>
+        <view class="hero-stat-label">已学</view>
+      </view>
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{stats.due}}</view>
+        <view class="hero-stat-label">待复习</view>
+      </view>
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{stats.mastered}}</view>
+        <view class="hero-stat-label">已掌握</view>
+      </view>
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{stats.total}}</view>
+        <view class="hero-stat-label">总词数</view>
+      </view>
+    </view>
+    <view class="hero-track">
+      <view class="hero-fill" style="width: {{percent}}%"></view>
+    </view>
+  </view>
+
   <view class="seg">
     <view class="seg-item {{bank === 'cet4' ? 'on' : ''}}" data-bank="cet4" bindtap="switchBank">四级词汇</view>
     <view class="seg-item {{bank === 'software' ? 'on' : ''}}" data-bank="software" bindtap="switchBank">软件英语</view>
-  </view>
-
-  <view class="card stats">
-    <view class="stat">
-      <view class="stat-num">{{stats.learned}}</view>
-      <view class="stat-label">已学</view>
-    </view>
-    <view class="stat">
-      <view class="stat-num">{{stats.due}}</view>
-      <view class="stat-label">待复习</view>
-    </view>
-    <view class="stat">
-      <view class="stat-num">{{stats.mastered}}</view>
-      <view class="stat-label">已掌握</view>
-    </view>
-    <view class="stat">
-      <view class="stat-num">{{stats.total}}</view>
-      <view class="stat-label">总词数</view>
-    </view>
   </view>
 
   <view class="card">

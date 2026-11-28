@@ -1,4 +1,32 @@
 <view class="page-body">
+  <view class="hero">
+    <view class="hero-top">
+      <view>
+        <view class="hero-title">剪辑技巧</view>
+        <view class="hero-sub">从入门到高级 · 随用随查</view>
+      </view>
+      <view class="hero-badge">{{total}}</view>
+    </view>
+    <view class="hero-stats">
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{total}}</view>
+        <view class="hero-stat-label">全部</view>
+      </view>
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{lv1}}</view>
+        <view class="hero-stat-label">入门</view>
+      </view>
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{lv2}}</view>
+        <view class="hero-stat-label">进阶</view>
+      </view>
+      <view class="hero-stat">
+        <view class="hero-stat-num">{{lv3}}</view>
+        <view class="hero-stat-label">高级</view>
+      </view>
+    </view>
+  </view>
+
   <view class="search">
     <input
       class="search-input"

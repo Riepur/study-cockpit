@@ -117,3 +117,85 @@ button::after {
   background: #EFF2F4;
   margin: 24rpx 0;
 }
+
+/* 页面主视觉：与「今日」页保持一致的绿色渐变风格 */
+.hero {
+  padding: 32rpx;
+  margin-bottom: 24rpx;
+  border-radius: 28rpx;
+  background: linear-gradient(135deg, #6EE00C 0%, #58CC02 100%);
+  box-shadow: 0 8rpx 0 #46A302;
+  color: #FFFFFF;
+}
+
+.hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.hero-title {
+  font-size: 38rpx;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero-sub {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  opacity: 0.85;
+}
+
+.hero-badge {
+  flex-shrink: 0;
+  min-width: 96rpx;
+  height: 96rpx;
+  padding: 0 12rpx;
+  margin-left: 20rpx;
+  border-radius: 24rpx;
+  background: rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30rpx;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.hero-stats {
+  display: flex;
+  margin-top: 26rpx;
+}
+
+.hero-stat {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-stat-num {
+  font-size: 34rpx;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-stat-label {
+  margin-top: 4rpx;
+  font-size: 20rpx;
+  opacity: 0.85;
+}
+
+.hero-track {
+  height: 14rpx;
+  margin-top: 24rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.28);
+  overflow: hidden;
+}
+
+.hero-fill {
+  height: 100%;
+  border-radius: 999rpx;
+  background: #FFFFFF;
+  transition: width 0.3s ease;
+}

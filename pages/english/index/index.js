@@ -8,6 +8,7 @@ Page({
   data: {
     bank: 'cet4',
     rootCount: roots.length,
+    percent: 0,
     stats: { learned: 0, due: 0, mastered: 0, wrong: 0, fav: 0, newCount: 0, total: 0 },
     list: []
   },
@@ -52,6 +53,7 @@ Page({
     this.allList = list
     this.setData({
       list: list.slice(0, PAGE_SIZE),
+      percent: words.length ? Math.round((learned / words.length) * 100) : 0,
       stats: {
         learned: learned,
         due: due,

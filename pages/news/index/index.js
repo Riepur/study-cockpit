@@ -8,6 +8,9 @@ Page({
     categories: CATEGORIES,
     activeCat: '全部',
     onlySaved: false,
+    totalCount: 0,
+    unreadCount: 0,
+    savedCount: 0,
     list: []
   },
 
@@ -32,6 +35,13 @@ Page({
     const savedState = store.getArticleState()
     const source = this.articles || []
 
+    let unreadCount = 0
+    let savedCount = 0
+    source.forEach(function (a) {
+      if (savedState.read.indexOf(a.id) === -1) unreadCount++
+      if (savedState.saved.indexOf(a.id) >= 0) savedCount++
+    })
+
     const list = source
       .filter(function (a) {
         if (activeCat !== '全部' && a.category !== activeCat) return false
@@ -51,7 +61,12 @@ Page({
         }
       })
 
-    this.setData({ list: list })
+    this.setData({
+      list: list,
+      totalCount: source.length,
+      unreadCount: unreadCount,
+      savedCount: savedCount
+    })
   },
 
   pickCat(e) {

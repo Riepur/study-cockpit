@@ -25,6 +25,12 @@
   background: #46A302;
   border-color: #46A302;
   color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 4rpx 0 #3A8A01;
+}
+
+.news-item:active {
+  transform: translateY(2rpx);
 }
 
 .saved-chip {

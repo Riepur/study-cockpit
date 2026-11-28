@@ -21,29 +21,6 @@
   font-weight: 600;
 }
 
-.stats {
-  display: flex;
-  padding: 28rpx 0;
-}
-
-.stat {
-  flex: 1;
-  text-align: center;
-}
-
-.stat-num {
-  font-size: 40rpx;
-  font-weight: 600;
-  color: #3C3C3C;
-  line-height: 1.2;
-}
-
-.stat-label {
-  font-size: 22rpx;
-  color: #7A8085;
-  margin-top: 4rpx;
-}
-
 .grid {
   display: flex;
   flex-wrap: wrap;
@@ -57,7 +34,12 @@
   text-align: center;
   border-radius: 16rpx;
   background: #F7F9FA;
+  border: 1rpx solid #EFF2F4;
   margin-bottom: 16rpx;
+}
+
+.grid-item:active {
+  background: #EFF2F4;
 }
 
 .grid-item:nth-child(odd) {

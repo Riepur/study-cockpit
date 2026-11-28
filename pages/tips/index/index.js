@@ -7,15 +7,27 @@ Page({
     keyword: '',
     tags: [],
     activeTag: '全部',
+    total: 0,
+    lv1: 0,
+    lv2: 0,
+    lv3: 0,
     list: []
   },
 
   onLoad() {
     const tags = ['全部']
+    const levelCount = { 1: 0, 2: 0, 3: 0 }
     tips.forEach(function (t) {
       if (tags.indexOf(t.tag) === -1) tags.push(t.tag)
+      levelCount[t.level || 1]++
     })
-    this.setData({ tags: tags })
+    this.setData({
+      tags: tags,
+      total: tips.length,
+      lv1: levelCount[1],
+      lv2: levelCount[2],
+      lv3: levelCount[3]
+    })
     this.refresh()
   },
 
