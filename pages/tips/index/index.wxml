@@ -1,0 +1,38 @@
+<view class="page-body">
+  <view class="search">
+    <input
+      class="search-input"
+      placeholder="搜索场景、操作或快捷键"
+      value="{{keyword}}"
+      bindinput="onSearch"
+      confirm-type="search"
+    />
+  </view>
+
+  <scroll-view scroll-x class="chips" enhanced show-scrollbar="{{false}}">
+    <view
+      wx:for="{{tags}}"
+      wx:key="*this"
+      class="chip {{activeTag === item ? 'on' : ''}}"
+      data-tag="{{item}}"
+      bindtap="pickTag"
+    >{{item}}</view>
+  </scroll-view>
+
+  <view
+    wx:for="{{list}}"
+    wx:key="id"
+    class="card tip-card"
+    bindtap="openTip"
+    data-id="{{item.id}}"
+  >
+    <view class="between">
+      <text class="tag">{{item.tag}}</text>
+      <text class="small muted">{{item.shortcutCount}} 个快捷键</text>
+    </view>
+    <view class="tip-title">{{item.title}}</view>
+    <view class="tip-scene">{{item.scene}}</view>
+  </view>
+
+  <view wx:if="{{list.length === 0}}" class="empty">没有匹配的技巧卡片</view>
+</view>
