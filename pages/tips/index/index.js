@@ -1,5 +1,7 @@
 const tips = require('../../../data/tips')
 
+const LEVEL_NAME = { 1: '入门', 2: '进阶', 3: '高级' }
+
 Page({
   data: {
     keyword: '',
@@ -31,14 +33,20 @@ Page({
       .filter(function (t) {
         if (activeTag !== '全部' && t.tag !== activeTag) return false
         if (!keyword) return true
-        const text = (t.title + t.scene + t.practice + t.steps.join(' ')).toLowerCase()
+        const lessonText = (t.lesson || []).join(' ')
+        const text = (t.title + t.scene + t.practice + t.steps.join(' ') + lessonText).toLowerCase()
         return text.indexOf(keyword) >= 0
+      })
+      .sort(function (a, b) {
+        return (a.level || 1) - (b.level || 1)
       })
       .map(function (t) {
         return {
           id: t.id,
           title: t.title,
           tag: t.tag,
+          level: t.level || 1,
+          levelName: LEVEL_NAME[t.level || 1],
           scene: t.scene,
           shortcutCount: t.shortcuts.length
         }

@@ -42,13 +42,17 @@
         <view class="grid-title">收藏</view>
         <view class="small muted">{{stats.fav}} 个</view>
       </view>
+      <view class="grid-item" bindtap="goRoots">
+        <view class="grid-title">词根串记</view>
+        <view class="small muted">{{rootCount}} 组</view>
+      </view>
     </view>
   </view>
 
   <view class="card">
     <view class="between" style="margin-bottom: 16rpx">
       <text class="card-title">词库</text>
-      <text class="small muted">共 {{list.length}} 词</text>
+      <text class="small muted">共 {{stats.total}} 词</text>
     </view>
     <view
       wx:for="{{list}}"
@@ -59,10 +63,13 @@
     >
       <view class="word-left">
         <view class="word">{{item.word}}</view>
-        <view class="small muted word-meaning">{{item.meaning}}</view>
+        <view class="small muted word-meaning">{{item.meaning || '待补充释义'}}</view>
       </view>
       <text class="state-tag {{item.stateClass}}">{{item.stateText}}</text>
     </view>
     <view wx:if="{{list.length === 0}}" class="empty">这个词库还没有单词</view>
+    <view wx:if="{{list.length < stats.total}}" class="small muted" style="text-align: center; padding: 24rpx 0">
+      上滑加载更多
+    </view>
   </view>
 </view>

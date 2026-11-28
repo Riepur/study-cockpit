@@ -27,7 +27,10 @@
     data-id="{{item.id}}"
   >
     <view class="between">
-      <text class="tag">{{item.tag}}</text>
+      <view class="row">
+        <text class="level-tag lv{{item.level}}">{{item.levelName}}</text>
+        <text class="tag" style="margin-left: 12rpx">{{item.tag}}</text>
+      </view>
       <text class="small muted">{{item.shortcutCount}} 个快捷键</text>
     </view>
     <view class="tip-title">{{item.title}}</view>

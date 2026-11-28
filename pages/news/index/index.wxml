@@ -28,6 +28,9 @@
       >{{item.saved ? '★' : '☆'}}</view>
     </view>
     <view class="news-summary">{{item.summary}}</view>
+    <view class="topic-row" wx:if="{{item.topics && item.topics.length}}">
+      <text class="topic" wx:for="{{item.topics}}" wx:for-item="t" wx:key="*this">{{t}}</text>
+    </view>
     <view class="row small muted meta">
       <text class="tag">{{item.category}}</text>
       <text class="meta-source">{{item.source}}</text>

@@ -1,5 +1,6 @@
 const store = require('../../../utils/store')
 const srs = require('../../../utils/srs')
+const game = require('../../../utils/game')
 
 Page({
   data: {
@@ -17,6 +18,27 @@ Page({
     const bank = query.bank || 'cet4'
     const mode = query.mode || 'review'
     const settings = store.getSettings()
+
+    // 词根串记：按传入的词 id 直接组队
+    if (query.ids) {
+      const map = {}
+      store.getAllWords().forEach(function (w) {
+        map[w.id] = w
+      })
+      const picked = query.ids.split(',').map(function (id) {
+        return map[id]
+      }).filter(function (w) {
+        return w
+      })
+      this.stat = { known: 0, fuzzy: 0, unknown: 0 }
+      if (picked.length === 0) {
+        this.setData({ empty: true })
+        return
+      }
+      this.setData({ queue: picked })
+      this.show(0)
+      return
+    }
 
     const words = store.getAllWords().filter(function (w) {
       return w.domain === bank
@@ -67,6 +89,10 @@ Page({
     progress = srs.review(progress, grade)
     store.saveProgress(progress)
     store.recordReview(!existed)
+
+    // 每评一次级 +3 XP
+    const xpRes = game.addXp(3)
+    if (xpRes.tip) wx.showToast({ title: xpRes.tip, icon: 'none' })
 
     if (grade === 'known') this.stat.known++
     else if (grade === 'fuzzy') this.stat.fuzzy++

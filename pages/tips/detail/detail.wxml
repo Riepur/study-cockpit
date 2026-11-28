@@ -1,7 +1,15 @@
 <view class="page-body" wx:if="{{tip}}">
   <view class="card">
-    <text class="tag">{{tip.tag}}</text>
+    <view class="row">
+      <text class="level-tag lv{{tip.level}}">{{tip.level === 1 ? '入门' : tip.level === 2 ? '进阶' : '高级'}}</text>
+      <text class="tag" style="margin-left: 12rpx">{{tip.tag}}</text>
+    </view>
     <view class="title">{{tip.title}}</view>
+  </view>
+
+  <view class="card">
+    <view class="section-label">从基础到进阶</view>
+    <view wx:for="{{tip.lesson}}" wx:key="*this" class="lesson-line">{{item}}</view>
   </view>
 
   <view class="card">
@@ -28,6 +36,18 @@
   <view class="card practice-card">
     <view class="section-label">练习任务</view>
     <view class="body-text">{{tip.practice}}</view>
+  </view>
+
+  <view class="card" wx:if="{{videoLinks.length}}">
+    <view class="section-label">视频教程</view>
+    <view wx:for="{{videoLinks}}" wx:key="url" class="video-row">
+      <view class="video-main">
+        <view class="video-title">{{item.title}}</view>
+        <view class="small muted video-url">{{item.url}}</view>
+      </view>
+      <view class="video-btn" catchtap="copyVideo" data-url="{{item.url}}">复制</view>
+    </view>
+    <view class="small muted" style="margin-top: 12rpx">复制后在浏览器打开，按上方步骤跟着练一遍</view>
   </view>
 
   <view class="card">

@@ -4,7 +4,7 @@
 
 .search-input {
   background: #FFFFFF;
-  border: 1rpx solid #E8EBEF;
+  border: 1rpx solid #E5E8EB;
   border-radius: 999rpx;
   padding: 18rpx 28rpx;
   font-size: 28rpx;
@@ -23,26 +23,47 @@
   margin-right: 12rpx;
   border-radius: 999rpx;
   background: #FFFFFF;
-  border: 1rpx solid #E8EBEF;
+  border: 1rpx solid #E5E8EB;
   font-size: 26rpx;
-  color: #5C636B;
+  color: #7A8085;
 }
 
 .chip.on {
-  background: #05994F;
-  border-color: #05994F;
+  background: #46A302;
+  border-color: #46A302;
   color: #FFFFFF;
 }
 
 .tip-title {
   font-size: 30rpx;
   font-weight: 600;
-  color: #1A1D21;
+  color: #3C3C3C;
   margin: 16rpx 0 8rpx;
   line-height: 1.45;
 }
 
+.level-tag {
+  font-size: 22rpx;
+  padding: 4rpx 14rpx;
+  border-radius: 8rpx;
+}
+
+.level-tag.lv1 {
+  background: #EEF9E4;
+  color: #46A302;
+}
+
+.level-tag.lv2 {
+  background: #EEF3FD;
+  color: #2F6BD8;
+}
+
+.level-tag.lv3 {
+  background: #FDF1EC;
+  color: #D2673A;
+}
+
 .tip-scene {
   font-size: 26rpx;
-  color: #5C636B;
+  color: #7A8085;
 }

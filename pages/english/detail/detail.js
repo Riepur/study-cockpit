@@ -56,6 +56,29 @@ Page({
     wx.showToast({ title: '笔记已保存', icon: 'none' })
   },
 
+  editMeaning() {
+    const word = this.data.word
+    const self = this
+    wx.showModal({
+      title: '释义',
+      editable: true,
+      placeholderText: '例如 放弃；抛弃',
+      content: word.meaning || '',
+      success(res) {
+        if (!res.confirm) return
+        const val = (res.content || '').trim()
+        if (!val) return
+        const ok = store.updateCustomWord(word.id, { meaning: val })
+        if (!ok) {
+          wx.showToast({ title: '内置词条请在词库文件中修改', icon: 'none' })
+          return
+        }
+        self.load()
+        wx.showToast({ title: '已保存', icon: 'none' })
+      }
+    })
+  },
+
   goReview() {
     const word = this.data.word
     wx.navigateTo({ url: '/pages/english/review/review?bank=' + word.domain })

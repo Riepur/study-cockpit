@@ -1,9 +1,11 @@
 const store = require('../../../utils/store')
 const news = require('../../../utils/news')
+const game = require('../../../utils/game')
 
 Page({
   data: {
     article: null,
+    paragraphs: [],
     saved: false,
     note: ''
   },
@@ -35,8 +37,22 @@ Page({
   render(article) {
     store.recordArticle(article.id)
     store.markArticleRead(article.id)
+
+    // 读一条资讯 +5 XP
+    const xpRes = game.addXp(5)
+    if (xpRes.tip) wx.showToast({ title: xpRes.tip, icon: 'none' })
+
+    // 正文按段落拆开显示；没有正文时回落到摘要
+    const text = article.content || article.summary || ''
+    const paragraphs = text.split('\n').map(function (s) {
+      return s.trim()
+    }).filter(function (s) {
+      return s
+    })
+
     this.setData({
       article: article,
+      paragraphs: paragraphs,
       saved: store.isArticleSaved(article.id),
       note: store.getNote('article:' + article.id)
     })

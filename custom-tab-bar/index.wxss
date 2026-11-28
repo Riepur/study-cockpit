@@ -7,7 +7,7 @@
   padding-bottom: env(safe-area-inset-bottom);
   display: flex;
   background: #FFFFFF;
-  border-top: 1rpx solid #EDEFF2;
+  border-top: 1rpx solid #E5E8EB;
   z-index: 999;
 }
 
@@ -29,14 +29,14 @@
 
 .txt {
   font-size: 24rpx;
-  color: #8A8F98;
+  color: #7A8085;
 }
 
 .tab.on .bar {
-  background: #0BB864;
+  background: #58CC02;
 }
 
 .tab.on .txt {
-  color: #05994F;
+  color: #58CC02;
   font-weight: 600;
 }

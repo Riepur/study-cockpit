@@ -1,13 +1,28 @@
 <view class="page-body">
-  <view class="hero">
-    <view class="hello">{{greeting}}</view>
-    <view class="date">{{dateText}}</view>
-    <view class="streak" wx:if="{{streak > 0}}">已连续学习 {{streak}} 天</view>
+  <view class="card hud">
+    <view class="hud-top">
+      <view class="lv-badge">
+        <text class="lv-prefix">Lv.</text>
+        <text class="lv-num">{{level.level}}</text>
+      </view>
+      <view class="hud-main">
+        <view class="hud-rank">{{level.rank}}</view>
+        <view class="hud-xp">EXP {{level.current}} / {{level.need}}</view>
+      </view>
+      <view class="combo">
+        <view class="combo-days">连击 {{streak}} 天</view>
+        <view class="combo-multi">{{multiplierText}}</view>
+      </view>
+    </view>
+    <view class="xp-track">
+      <view class="xp-fill" style="width: {{level.progress}}%"></view>
+    </view>
+    <view class="hud-sub">{{greeting}} · {{dateText}}</view>
   </view>
 
   <view class="card progress-card">
     <view class="between">
-      <text class="card-title">今日进度</text>
+      <text class="card-title">今日任务</text>
       <text class="small muted">{{doneCount}} / 3</text>
     </view>
     <view class="track" style="margin: 20rpx 0 8rpx">
@@ -17,18 +32,20 @@
       <view
         wx:for="{{tasks}}"
         wx:key="key"
-        class="task"
+        class="task {{item.done ? 'done' : ''}}"
         bindtap="openTask"
         data-url="{{item.url}}"
       >
         <view class="check {{item.done ? 'checked' : ''}}"></view>
         <view class="task-main">
-          <view class="task-title {{item.done ? 'done' : ''}}">{{item.title}}</view>
+          <view class="task-title {{item.done ? 'done-text' : ''}}">{{item.title}}</view>
           <view class="task-desc">{{item.desc}}</view>
         </view>
+        <text class="reward">{{item.reward}}</text>
         <text class="chev">›</text>
       </view>
     </view>
+    <view class="bonus-hint">三项全完成额外 +20 XP · 当前连击 {{multiplierText}}</view>
   </view>
 
   <view class="card shortcut" bindtap="goReview">
@@ -63,12 +80,44 @@
     <view class="small muted">场景：{{tip.scene}}</view>
   </view>
 
+  <view class="card" wx:if="{{spoken}}" bindtap="openSpoken">
+    <view class="between">
+      <text class="card-title">今日口语</text>
+      <text class="tag">{{spoken.scene}}</text>
+    </view>
+    <view class="spoken-en">{{spoken.en}}</view>
+    <view class="small muted spoken-zh">{{spoken.zh}}</view>
+    <view class="spoken-tip">读法：{{spoken.tip}}</view>
+    <view class="spoken-actions">
+      <view class="spoken-btn" catchtap="playSpoken">▶ 播放发音</view>
+      <view class="spoken-btn {{spokenDone ? 'on' : ''}}" catchtap="markSpoken">{{spokenDone ? '✓ 已学会' : '标记已学会'}}</view>
+    </view>
+  </view>
+
   <view class="card week-card">
     <view class="card-title" style="margin-bottom: 20rpx">本周</view>
     <view class="week-row">
       <view wx:for="{{weekDots}}" wx:key="label" class="week-cell">
         <view class="week-dot {{item.done ? 'on' : ''}} {{item.today ? 'today' : ''}}"></view>
         <text class="small muted">{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card achievements-card">
+    <view class="between" style="margin-bottom: 24rpx">
+      <text class="card-title">成就</text>
+      <text class="small muted">{{unlockedCount}} / {{achievements.length}}</text>
+    </view>
+    <view class="ach-grid">
+      <view
+        wx:for="{{achievements}}"
+        wx:key="id"
+        class="ach {{item.unlocked ? 'on' : ''}}"
+      >
+        <view class="ach-badge">{{item.short}}</view>
+        <view class="ach-name">{{item.name}}</view>
+        <view class="ach-cond">{{item.cond}}</view>
       </view>
     </view>
   </view>

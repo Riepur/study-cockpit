@@ -46,6 +46,20 @@ function dayIndex() {
   return Math.floor(Date.now() / 86400000)
 }
 
+/* ---------- 口语 ---------- */
+
+function getSpokenLog() {
+  return read('spokenLog', {})
+}
+
+// 记录某天学过的口语句子
+function markSpoken(id) {
+  const log = getSpokenLog()
+  log[dateKey(new Date())] = id
+  write('spokenLog', log)
+  return log
+}
+
 /* ---------- 单词 ---------- */
 
 function getAllWords() {
@@ -323,6 +337,19 @@ function getCustomWords() {
   return read('customWords', [])
 }
 
+// 只允许修改自定义词条，内置词条在代码里
+function updateCustomWord(id, patch) {
+  const list = read('customWords', [])
+  let changed = false
+  const next = list.map(function (w) {
+    if (w.id !== id) return w
+    changed = true
+    return Object.assign({}, w, patch)
+  })
+  if (changed) write('customWords', next)
+  return changed
+}
+
 function exportAll() {
   return {
     version: 1,
@@ -332,6 +359,7 @@ function exportAll() {
     articleState: getArticleState(),
     notes: getNotes(),
     customWords: getCustomWords(),
+    spokenLog: getSpokenLog(),
     sources: getSources(),
     settings: getSettings()
   }
@@ -378,6 +406,8 @@ module.exports = {
 
   getNote: getNote,
   setNote: setNote,
+  getSpokenLog: getSpokenLog,
+  markSpoken: markSpoken,
 
   getSettings: getSettings,
   saveSettings: saveSettings,
@@ -386,6 +416,7 @@ module.exports = {
   removeSource: removeSource,
   addCustomWords: addCustomWords,
   getCustomWords: getCustomWords,
+  updateCustomWord: updateCustomWord,
   exportAll: exportAll,
   resetLearning: resetLearning
 }

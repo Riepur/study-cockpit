@@ -1,7 +1,7 @@
 <view class="page-body" wx:if="{{empty}}">
   <view class="card" style="margin-top: 120rpx; text-align: center">
     <view style="font-size: 32rpx; font-weight: 600">词量不够出题</view>
-    <view class="small muted" style="margin-top: 12rpx">先学几个单词再来测验吧。</view>
+    <view class="small muted" style="margin-top: 12rpx">至少要有 4 个带释义的单词。</view>
   </view>
 </view>
 
@@ -13,7 +13,7 @@
 
   <view class="card">
     <view class="q-word">{{current.word}}</view>
-    <view class="q-phonetic">{{current.phonetic}}</view>
+    <view class="q-phonetic" wx:if="{{current.phonetic}}">{{current.phonetic}}</view>
     <view class="small muted" style="margin-top: 8rpx">选择正确的中文释义</view>
   </view>
 

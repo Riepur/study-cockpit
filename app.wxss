@@ -1,6 +1,6 @@
 page {
-  background: #F4F6F8;
-  color: #1A1D21;
+  background: #F7F9FA;
+  color: #3C3C3C;
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
   font-size: 28rpx;
   line-height: 1.6;
@@ -16,17 +16,17 @@ page {
   border-radius: 24rpx;
   padding: 32rpx;
   margin-bottom: 24rpx;
-  border: 1rpx solid #EEF0F3;
+  border: 1rpx solid #E5E8EB;
 }
 
 .card-title {
   font-size: 30rpx;
   font-weight: 600;
-  color: #1A1D21;
+  color: #3C3C3C;
 }
 
 .muted {
-  color: #8A8F98;
+  color: #7A8085;
 }
 
 .small {
@@ -48,27 +48,33 @@ page {
   display: inline-block;
   padding: 4rpx 16rpx;
   border-radius: 999rpx;
-  background: #EEF6F1;
-  color: #05994F;
+  background: #EEF9E4;
+  color: #46A302;
   font-size: 22rpx;
   line-height: 1.5;
 }
 
 .btn-primary {
-  background: #0BB864;
+  background: #58CC02;
   color: #FFFFFF;
-  border-radius: 16rpx;
+  border-radius: 20rpx;
   font-size: 30rpx;
   font-weight: 600;
   padding: 22rpx 0;
   text-align: center;
+  box-shadow: 0 6rpx 0 #46A302;
+}
+
+.btn-primary:active {
+  transform: translateY(4rpx);
+  box-shadow: 0 2rpx 0 #46A302;
 }
 
 .btn-ghost {
   background: #FFFFFF;
-  color: #1A1D21;
-  border: 1rpx solid #E3E6EA;
-  border-radius: 16rpx;
+  color: #3C3C3C;
+  border: 2rpx solid #E5E8EB;
+  border-radius: 20rpx;
   font-size: 28rpx;
   padding: 20rpx 0;
   text-align: center;
@@ -88,26 +94,26 @@ button::after {
 .track {
   height: 12rpx;
   border-radius: 999rpx;
-  background: #EEF0F3;
+  background: #EFF2F4;
   overflow: hidden;
 }
 
 .fill {
   height: 100%;
   border-radius: 999rpx;
-  background: #0BB864;
+  background: #58CC02;
   transition: width 0.25s ease;
 }
 
 .empty {
   text-align: center;
-  color: #9AA0A8;
+  color: #A0A6AB;
   font-size: 26rpx;
   padding: 80rpx 0;
 }
 
 .divider {
   height: 1rpx;
-  background: #EEF0F3;
+  background: #EFF2F4;
   margin: 24rpx 0;
 }

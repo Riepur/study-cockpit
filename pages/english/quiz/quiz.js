@@ -17,7 +17,8 @@ Page({
   onLoad(query) {
     const bank = query.bank || 'cet4'
     const all = store.getAllWords().filter(function (w) {
-      return w.domain === bank
+      // 没有释义的词没法出选择题，先排除
+      return w.domain === bank && w.meaning
     })
     const learned = store.getLearnedWords(all)
     const pool = learned.length >= 4 ? learned : all

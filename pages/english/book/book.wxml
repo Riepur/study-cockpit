@@ -12,7 +12,7 @@
     >
       <view class="row-main" bindtap="openWord" data-id="{{item.id}}">
         <view class="w">{{item.word}}<text class="ph">{{item.phonetic}}</text></view>
-        <view class="small muted">{{item.meaning}}</view>
+        <view class="small muted">{{item.meaning || '待补充释义'}}</view>
       </view>
       <text class="remove" data-id="{{item.id}}" bindtap="remove">{{tab === 'wrong' ? '移出' : '取消'}}</text>
     </view>

@@ -1,0 +1,31 @@
+<view class="page-body">
+  <view class="card intro">
+    <view class="intro-title">同根词一起记</view>
+    <view class="small muted intro-text">
+      同一个词根的词放在一起过，比一个个孤立背更容易串起来。点一组就开始复习，评价方式和其他单词一样。
+    </view>
+  </view>
+
+  <view class="card">
+    <view
+      wx:for="{{groups}}"
+      wx:key="root"
+      class="root-row"
+      data-ids="{{item.ids}}"
+      bindtap="openGroup"
+    >
+      <view class="root-left">
+        <view class="root-head">
+          <text class="root-name">{{item.root}}</text>
+          <text class="root-meaning">{{item.meaning}}</text>
+        </view>
+        <view class="small muted root-preview">{{item.preview}}</view>
+      </view>
+      <view class="root-right">
+        <text class="root-count">{{item.count}}</text>
+        <text class="small muted">词</text>
+      </view>
+    </view>
+    <view wx:if="{{groups.length === 0}}" class="empty">暂无词根分组</view>
+  </view>
+</view>

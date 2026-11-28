@@ -8,6 +8,8 @@
     "pages/english/detail/detail",
     "pages/english/quiz/quiz",
     "pages/english/book/book",
+    "pages/english/roots/roots",
+    "pages/english/spoken/spoken",
     "pages/news/detail/detail",
     "pages/tips/detail/detail",
     "pages/admin/admin"
@@ -17,12 +19,12 @@
     "navigationBarBackgroundColor": "#FFFFFF",
     "navigationBarTitleText": "学习驾驶舱",
     "navigationBarTextStyle": "black",
-    "backgroundColor": "#F4F6F8"
+    "backgroundColor": "#F7F9FA"
   },
   "tabBar": {
     "custom": true,
-    "color": "#8A8F98",
-    "selectedColor": "#05994F",
+    "color": "#7A8085",
+    "selectedColor": "#58CC02",
     "backgroundColor": "#FFFFFF",
     "list": [
       {

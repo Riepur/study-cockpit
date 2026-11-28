@@ -63,11 +63,14 @@
   <view class="card">
     <view class="card-title">批量导入单词</view>
     <view class="small muted" style="margin-top: 8rpx">
-      粘贴 JSON 数组，每条至少包含 word 和 meaning，可选 phonetic / pos / example / exampleCn / domain。
+      每行一个词即可，也可以写成「单词 释义」「单词,释义」「单词 /音标/ 释义」。只写单词时释义留空，之后在单词详情页点「补充释义」。
     </view>
+    <picker range="{{importDomains}}" value="{{importDomainIndex}}" bindchange="onImportDomain">
+      <view class="input picker" style="margin-top: 16rpx">归入词库：{{importDomains[importDomainIndex]}}</view>
+    </picker>
     <textarea
       class="import-area"
-      placeholder='[{"word":"refactor","meaning":"重构","phonetic":"/riːˈfæktə/","domain":"software"}]'
+      placeholder="abandon；compile 编译；attain,获得；refactor /riːˈfæktə/ 重构"
       value="{{importText}}"
       bindinput="onImportInput"
       maxlength="20000"

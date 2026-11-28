@@ -5,18 +5,30 @@
       <view class="fav {{favorited ? 'on' : ''}}" bindtap="toggleFav">{{favorited ? '★ 已收藏' : '☆ 收藏'}}</view>
     </view>
     <view class="word">{{word.word}}</view>
-    <view class="phonetic">{{word.phonetic}}</view>
+    <view class="phonetic" wx:if="{{word.phonetic}}">{{word.phonetic}}</view>
     <view class="meaning">
-      <text class="pos">{{word.pos}}</text>
-      <text>{{word.meaning}}</text>
+      <text class="pos" wx:if="{{word.pos}}">{{word.pos}}</text>
+      <text wx:if="{{word.meaning}}">{{word.meaning}}</text>
+      <text wx:else class="muted">暂无释义</text>
+    </view>
+    <view
+      class="btn-ghost"
+      style="margin-top: 24rpx; display: inline-block; padding: 14rpx 32rpx; font-size: 26rpx"
+      bindtap="editMeaning"
+    >
+      {{word.meaning ? '修改释义' : '补充释义'}}
     </view>
   </view>
 
-  <view class="card">
+  <view class="card" wx:if="{{word.example || word.exampleCn}}">
     <view class="card-title">例句</view>
-    <view class="example">{{word.example}}</view>
-    <view class="small muted">{{word.exampleCn}}</view>
-    <view class="tag" style="margin-top: 20rpx">{{word.domain === 'cet4' ? '四级词汇' : '软件英语'}}</view>
+    <view class="example" wx:if="{{word.example}}">{{word.example}}</view>
+    <view class="small muted" wx:if="{{word.exampleCn}}">{{word.exampleCn}}</view>
+    <view class="tag" style="margin-top: 20rpx">{{word.domain === 'cet4' ? '四级词汇 · ' + (word.level === 1 ? '高频' : word.level === 2 ? '常见' : '扩展') : '软件英语'}}</view>
+  </view>
+
+  <view class="card" wx:else>
+    <view class="tag">{{word.domain === 'cet4' ? '四级词汇 · ' + (word.level === 1 ? '高频' : word.level === 2 ? '常见' : '扩展') : '软件英语'}}</view>
   </view>
 
   <view class="card">

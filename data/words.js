@@ -226,7 +226,13 @@ const words = [
     id: 's20', word: 'migration', phonetic: '/maɪˈɡreɪʃn/', pos: 'n.', meaning: '（数据）迁移',
     example: 'Run the migration before starting the app.',
     exampleCn: '启动应用前先执行迁移。', domain: 'software', level: 3
+  },
+  {
+    id: 's21', word: 'compile', phonetic: '/kəmˈpaɪl/', pos: 'v.', meaning: '编译',
+    example: 'Compile the project before running tests.',
+    exampleCn: '运行测试前先编译项目。', domain: 'software', level: 1
   }
 ]
 
-module.exports = words
+// 扩充词表：data/cet4.js 由公开四级词库生成
+module.exports = words.concat(require('./cet4'))

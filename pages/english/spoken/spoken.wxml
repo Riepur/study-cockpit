@@ -1,0 +1,33 @@
+<view class="page-body">
+  <view class="card today-card" wx:if="{{today}}">
+    <view class="between">
+      <text class="card-title">今日一句</text>
+      <text class="tag">{{today.scene}}</text>
+    </view>
+    <view class="today-en">{{today.en}}</view>
+    <view class="small muted today-zh">{{today.zh}}</view>
+    <view class="today-tip">读法：{{today.tip}}</view>
+    <view class="actions">
+      <view class="act" bindtap="playToday">▶ 播放发音</view>
+      <view class="act {{todayDone ? 'on' : ''}}" bindtap="markToday">{{todayDone ? '✓ 已学会' : '标记已学会'}}</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title" style="margin-bottom: 8rpx">全部句子</view>
+    <view class="small muted">点任意一句即可播放发音</view>
+    <view
+      wx:for="{{items}}"
+      wx:key="id"
+      class="item"
+      data-en="{{item.en}}"
+      bindtap="playItem"
+    >
+      <view class="item-main">
+        <view class="item-en {{doneIds[item.id] ? 'done' : ''}}">{{item.en}}</view>
+        <view class="small muted">{{item.zh}}</view>
+      </view>
+      <text class="item-play">▶</text>
+    </view>
+  </view>
+</view>

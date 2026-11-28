@@ -1,6 +1,6 @@
 .seg {
   display: flex;
-  background: #EAEDF1;
+  background: #EDF0F3;
   border-radius: 16rpx;
   padding: 6rpx;
   margin-bottom: 24rpx;
@@ -12,12 +12,12 @@
   padding: 16rpx 0;
   border-radius: 12rpx;
   font-size: 28rpx;
-  color: #5C636B;
+  color: #7A8085;
 }
 
 .seg-item.on {
   background: #FFFFFF;
-  color: #1A1D21;
+  color: #3C3C3C;
   font-weight: 600;
 }
 
@@ -34,13 +34,13 @@
 .stat-num {
   font-size: 40rpx;
   font-weight: 600;
-  color: #1A1D21;
+  color: #3C3C3C;
   line-height: 1.2;
 }
 
 .stat-label {
   font-size: 22rpx;
-  color: #8A8F98;
+  color: #7A8085;
   margin-top: 4rpx;
 }
 
@@ -64,16 +64,22 @@
   border-right: 16rpx solid #FFFFFF;
 }
 
+/* 第 5 项（词根串记）独占一行 */
+.grid-item:nth-child(5) {
+  width: 100%;
+  border-right: none;
+}
+
 .grid-title {
   font-size: 28rpx;
-  color: #1A1D21;
+  color: #3C3C3C;
 }
 
 .word-row {
   display: flex;
   align-items: center;
   padding: 20rpx 0;
-  border-bottom: 1rpx solid #F2F4F6;
+  border-bottom: 1rpx solid #F0F3F5;
 }
 
 .word-row:last-child {
@@ -87,7 +93,7 @@
 
 .word {
   font-size: 30rpx;
-  color: #1A1D21;
+  color: #3C3C3C;
   font-weight: 500;
 }
 
@@ -106,8 +112,8 @@
 }
 
 .st-new {
-  background: #F0F2F5;
-  color: #8A8F98;
+  background: #EFF2F4;
+  color: #7A8085;
 }
 
 .st-learning {
@@ -121,6 +127,6 @@
 }
 
 .st-mastered {
-  background: #EEF6F1;
-  color: #05994F;
+  background: #EEF9E4;
+  color: #46A302;
 }

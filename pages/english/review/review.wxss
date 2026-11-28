@@ -27,38 +27,38 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  border: 1rpx solid #EEF0F3;
+  border: 1rpx solid #E5E8EB;
 }
 
 .word-huge {
   font-size: 64rpx;
   font-weight: 600;
-  color: #1A1D21;
+  color: #3C3C3C;
   text-align: center;
   word-break: break-all;
 }
 
 .phonetic {
   font-size: 28rpx;
-  color: #8A8F98;
+  color: #7A8085;
   margin-top: 12rpx;
 }
 
 .reveal-hint {
   margin-top: 48rpx;
   font-size: 24rpx;
-  color: #B4B9C0;
+  color: #B8BEC3;
 }
 
 .meaning {
   font-size: 34rpx;
-  color: #1A1D21;
+  color: #3C3C3C;
   text-align: center;
   margin-top: 8rpx;
 }
 
 .pos {
-  color: #05994F;
+  color: #46A302;
   margin-right: 10rpx;
   font-size: 26rpx;
 }
@@ -66,7 +66,7 @@
 .example {
   margin-top: 24rpx;
   font-size: 28rpx;
-  color: #5C636B;
+  color: #7A8085;
   text-align: center;
 }
 
@@ -79,7 +79,7 @@
   flex: 1;
   text-align: center;
   padding: 26rpx 0;
-  border-radius: 18rpx;
+  border-radius: 20rpx;
   font-size: 30rpx;
   font-weight: 600;
 }
@@ -97,7 +97,7 @@
 }
 
 .act-known {
-  background: #0BB864;
+  background: #58CC02;
   color: #FFFFFF;
 }
 
@@ -126,7 +126,7 @@
 .summary-num {
   font-size: 72rpx;
   font-weight: 600;
-  color: #05994F;
+  color: #46A302;
   line-height: 1.1;
 }
 

@@ -16,19 +16,20 @@
 
   <view class="word-card" bindtap="reveal" wx:if="{{current}}">
     <view class="word-huge">{{current.word}}</view>
-    <view class="phonetic">{{current.phonetic}}</view>
+    <view class="phonetic" wx:if="{{current.phonetic}}">{{current.phonetic}}</view>
 
     <view class="reveal-hint" wx:if="{{!revealed}}">轻点卡片查看释义</view>
 
     <block wx:if="{{revealed}}">
       <view class="divider"></view>
       <view class="meaning">
-        <text class="pos">{{current.pos}}</text>
-        <text>{{current.meaning}}</text>
+        <text class="pos" wx:if="{{current.pos}}">{{current.pos}}</text>
+        <text wx:if="{{current.meaning}}">{{current.meaning}}</text>
+        <text wx:else class="muted">暂无释义，可在详情页补充</text>
       </view>
-      <view class="example">{{current.example}}</view>
-      <view class="small muted">{{current.exampleCn}}</view>
-      <view class="tag" style="margin-top: 20rpx">{{current.domain === 'cet4' ? '四级词汇' : '软件英语'}}</view>
+      <view class="example" wx:if="{{current.example}}">{{current.example}}</view>
+      <view class="small muted" wx:if="{{current.exampleCn}}">{{current.exampleCn}}</view>
+      <view class="tag" style="margin-top: 20rpx">{{current.domain === 'cet4' ? '四级词汇 · ' + (current.level === 1 ? '高频' : current.level === 2 ? '常见' : '扩展') : '软件英语'}}</view>
     </block>
   </view>
 

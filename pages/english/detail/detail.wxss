@@ -7,7 +7,7 @@
 
 .phonetic {
   font-size: 28rpx;
-  color: #8A8F98;
+  color: #7A8085;
   margin-top: 8rpx;
 }
 
@@ -17,7 +17,7 @@
 }
 
 .pos {
-  color: #05994F;
+  color: #46A302;
   font-size: 26rpx;
   margin-right: 10rpx;
 }
@@ -29,8 +29,8 @@
 }
 
 .st-new {
-  background: #F0F2F5;
-  color: #8A8F98;
+  background: #EFF2F4;
+  color: #7A8085;
 }
 
 .st-learning {
@@ -44,16 +44,16 @@
 }
 
 .st-mastered {
-  background: #EEF6F1;
-  color: #05994F;
+  background: #EEF9E4;
+  color: #46A302;
 }
 
 .fav {
   font-size: 26rpx;
-  color: #8A8F98;
+  color: #7A8085;
   padding: 6rpx 20rpx;
   border-radius: 999rpx;
-  border: 1rpx solid #E3E6EA;
+  border: 1rpx solid #E5E8EB;
 }
 
 .fav.on {
@@ -64,7 +64,7 @@
 
 .example {
   font-size: 30rpx;
-  color: #1A1D21;
+  color: #3C3C3C;
   margin: 16rpx 0 8rpx;
 }
 
@@ -72,7 +72,7 @@
   display: flex;
   justify-content: space-between;
   padding: 16rpx 0;
-  border-bottom: 1rpx solid #F2F4F6;
+  border-bottom: 1rpx solid #F0F3F5;
   font-size: 28rpx;
 }
 

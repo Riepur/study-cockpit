@@ -1,9 +1,11 @@
 const store = require('../../../utils/store')
 const tips = require('../../../data/tips')
+const game = require('../../../utils/game')
 
 Page({
   data: {
     tip: null,
+    videoLinks: [],
     note: ''
   },
 
@@ -15,8 +17,19 @@ Page({
       return
     }
     store.recordTip(tip.id)
+
+    // 学一个技巧 +5 XP
+    const xpRes = game.addXp(5)
+    if (xpRes.tip) wx.showToast({ title: xpRes.tip, icon: 'none' })
+
+    // 一个技巧可以挂多条视频：videos 数组优先，兼容旧的单个 video 字段
+    let videoLinks = []
+    if (Array.isArray(tip.videos)) videoLinks = tip.videos
+    else if (tip.video) videoLinks = [tip.video]
+
     this.setData({
       tip: tip,
+      videoLinks: videoLinks,
       note: store.getNote('tip:' + tip.id)
     })
   },
@@ -27,6 +40,17 @@ Page({
       data: this.data.tip.refUrl,
       success() {
         wx.showToast({ title: '参考链接已复制', icon: 'none' })
+      }
+    })
+  },
+
+  copyVideo(e) {
+    const url = e.currentTarget.dataset.url
+    if (!url) return
+    wx.setClipboardData({
+      data: url,
+      success() {
+        wx.showToast({ title: '视频链接已复制，去浏览器打开', icon: 'none' })
       }
     })
   },

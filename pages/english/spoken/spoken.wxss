@@ -1,0 +1,83 @@
+.today-card {
+  background: #F3FBE9;
+  border: 1rpx solid #D7F0C2;
+}
+
+.today-en {
+  font-size: 36rpx;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #3C3C3C;
+  margin-top: 20rpx;
+}
+
+.today-zh {
+  margin-top: 10rpx;
+}
+
+.today-tip {
+  margin-top: 16rpx;
+  font-size: 24rpx;
+  color: #7A8085;
+  background: #FFFFFF;
+  border-radius: 12rpx;
+  padding: 14rpx 16rpx;
+}
+
+.actions {
+  display: flex;
+  margin-top: 20rpx;
+}
+
+.act {
+  flex: 1;
+  text-align: center;
+  padding: 18rpx 0;
+  border-radius: 20rpx;
+  background: #FFFFFF;
+  color: #46A302;
+  font-size: 26rpx;
+  border: 1rpx solid #D7F0C2;
+}
+
+.act + .act {
+  margin-left: 16rpx;
+}
+
+.act.on {
+  background: #46A302;
+  color: #FFFFFF;
+  border-color: #46A302;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 22rpx 0;
+  border-bottom: 1rpx solid #F0F3F5;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-en {
+  font-size: 30rpx;
+  color: #3C3C3C;
+  line-height: 1.4;
+}
+
+.item-en.done {
+  color: #46A302;
+}
+
+.item-play {
+  color: #B8BEC3;
+  font-size: 24rpx;
+  margin-left: 16rpx;
+}

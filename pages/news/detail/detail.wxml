@@ -10,13 +10,16 @@
       <text class="dot">·</text>
       <text>{{article.publishedAt}}</text>
     </view>
+    <view class="topic-row" wx:if="{{article.topics && article.topics.length}}">
+      <text class="topic" wx:for="{{article.topics}}" wx:key="*this">{{item}}</text>
+    </view>
   </view>
 
   <view class="card">
-    <view class="card-title">内容摘要</view>
-    <view class="summary">{{article.summary}}</view>
+    <view class="card-title">摘要</view>
+    <view class="para" wx:for="{{paragraphs}}" wx:key="*this">{{item}}</view>
     <view class="small muted tip-text">
-      仅保存标题、摘要与原文链接，完整内容请前往来源站点阅读。
+      RSS 只提供摘要，完整内容请点下方「复制原文链接」到来源站点阅读。
     </view>
   </view>
 

@@ -1,9 +1,13 @@
 const store = require('../../../utils/store')
 const srs = require('../../../utils/srs')
+const roots = require('../../../data/roots')
+
+const PAGE_SIZE = 40
 
 Page({
   data: {
     bank: 'cet4',
+    rootCount: roots.length,
     stats: { learned: 0, due: 0, mastered: 0, wrong: 0, fav: 0, newCount: 0, total: 0 },
     list: []
   },
@@ -45,8 +49,9 @@ Page({
       }
     })
 
+    this.allList = list
     this.setData({
-      list: list,
+      list: list.slice(0, PAGE_SIZE),
       stats: {
         learned: learned,
         due: due,
@@ -57,6 +62,14 @@ Page({
         total: words.length
       }
     })
+  },
+
+  // 词库有两千多条，滚动到底部分批加载，避免一次渲染卡顿
+  onReachBottom() {
+    const all = this.allList || []
+    const shown = this.data.list.length
+    if (shown >= all.length) return
+    this.setData({ list: all.slice(0, shown + PAGE_SIZE) })
   },
 
   switchBank(e) {
@@ -83,6 +96,10 @@ Page({
 
   goWrong() {
     wx.navigateTo({ url: '/pages/english/book/book?tab=wrong' })
+  },
+
+  goRoots() {
+    wx.navigateTo({ url: '/pages/english/roots/roots' })
   },
 
   goFav() {

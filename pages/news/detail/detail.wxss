@@ -3,7 +3,7 @@
   font-weight: 600;
   line-height: 1.45;
   margin-top: 20rpx;
-  color: #1A1D21;
+  color: #3C3C3C;
 }
 
 .meta {
@@ -16,10 +16,10 @@
 
 .star {
   font-size: 26rpx;
-  color: #8A8F98;
+  color: #7A8085;
   padding: 6rpx 20rpx;
   border-radius: 999rpx;
-  border: 1rpx solid #E3E6EA;
+  border: 1rpx solid #E5E8EB;
 }
 
 .star.on {
@@ -31,14 +31,36 @@
 .summary {
   font-size: 30rpx;
   line-height: 1.75;
-  color: #2A2E33;
+  color: #3C3C3C;
   margin-top: 16rpx;
+}
+
+.para {
+  font-size: 30rpx;
+  line-height: 1.8;
+  color: #3C3C3C;
+  margin-top: 18rpx;
+}
+
+.topic-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 16rpx;
+}
+
+.topic {
+  font-size: 22rpx;
+  color: #46A302;
+  background: #EEF9E4;
+  border-radius: 8rpx;
+  padding: 4rpx 14rpx;
+  margin: 8rpx 12rpx 0 0;
 }
 
 .tip-text {
   margin-top: 20rpx;
   padding-top: 16rpx;
-  border-top: 1rpx solid #F2F4F6;
+  border-top: 1rpx solid #F0F3F5;
 }
 
 .link-box {
@@ -47,7 +69,7 @@
   border-radius: 12rpx;
   padding: 20rpx;
   font-size: 24rpx;
-  color: #5C636B;
+  color: #7A8085;
   word-break: break-all;
 }
 

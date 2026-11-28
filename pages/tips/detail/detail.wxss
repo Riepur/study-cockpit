@@ -7,13 +7,13 @@
 
 .section-label {
   font-size: 24rpx;
-  color: #8A8F98;
+  color: #7A8085;
   margin-bottom: 12rpx;
 }
 
 .body-text {
   font-size: 29rpx;
-  color: #2A2E33;
+  color: #3C3C3C;
   line-height: 1.7;
 }
 
@@ -28,8 +28,8 @@
   line-height: 40rpx;
   text-align: center;
   border-radius: 50%;
-  background: #EEF6F1;
-  color: #05994F;
+  background: #EEF9E4;
+  color: #46A302;
   font-size: 22rpx;
   margin-right: 16rpx;
   flex-shrink: 0;
@@ -39,7 +39,7 @@
 .step-text {
   flex: 1;
   font-size: 29rpx;
-  color: #2A2E33;
+  color: #3C3C3C;
   line-height: 1.7;
 }
 
@@ -47,7 +47,7 @@
   display: flex;
   align-items: center;
   padding: 14rpx 0;
-  border-bottom: 1rpx solid #F2F4F6;
+  border-bottom: 1rpx solid #F0F3F5;
 }
 
 .sc-row:last-child {
@@ -58,8 +58,8 @@
   min-width: 140rpx;
   font-family: ui-monospace, Menlo, monospace;
   font-size: 24rpx;
-  color: #1A1D21;
-  background: #F2F4F6;
+  color: #3C3C3C;
+  background: #F0F3F5;
   border-radius: 8rpx;
   padding: 6rpx 14rpx;
   margin-right: 20rpx;
@@ -69,12 +69,12 @@
 .sc-desc {
   flex: 1;
   font-size: 27rpx;
-  color: #5C636B;
+  color: #7A8085;
 }
 
 .practice-card {
-  background: #F3FBF6;
-  border-color: #DDF2E6;
+  background: #F3FBE9;
+  border-color: #D7F0C2;
 }
 
 .link-box {
@@ -82,7 +82,7 @@
   border-radius: 12rpx;
   padding: 20rpx;
   font-size: 24rpx;
-  color: #5C636B;
+  color: #7A8085;
   word-break: break-all;
 }
 
@@ -94,4 +94,71 @@
   border-radius: 16rpx;
   padding: 20rpx;
   font-size: 28rpx;
+}
+
+.lesson-line {
+  font-size: 28rpx;
+  line-height: 1.75;
+  color: #3C3C3C;
+  margin-top: 16rpx;
+}
+
+.level-tag {
+  font-size: 22rpx;
+  padding: 4rpx 14rpx;
+  border-radius: 8rpx;
+}
+
+.level-tag.lv1 {
+  background: #EEF9E4;
+  color: #46A302;
+}
+
+.level-tag.lv2 {
+  background: #EEF3FD;
+  color: #2F6BD8;
+}
+
+.level-tag.lv3 {
+  background: #FDF1EC;
+  color: #D2673A;
+}
+
+.video-row {
+  display: flex;
+  align-items: center;
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #F0F3F5;
+}
+
+.video-row:last-child {
+  border-bottom: none;
+}
+
+.video-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.video-title {
+  font-size: 28rpx;
+  color: #3C3C3C;
+  line-height: 1.4;
+}
+
+.video-url {
+  margin-top: 4rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.video-btn {
+  flex-shrink: 0;
+  margin-left: 16rpx;
+  padding: 10rpx 24rpx;
+  border-radius: 12rpx;
+  background: #EEF9E4;
+  color: #46A302;
+  font-size: 24rpx;
 }
