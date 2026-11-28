@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/rss",
+    "category": "行业",
+    "enabled": true
+  },
+  {
+    "name": "少数派",
+    "url": "https://sspai.com/feed",
+    "category": "产品",
+    "enabled": true
+  },
+  {
+    "name": "量子位",
+    "url": "https://www.qbitai.com/feed",
+    "category": "模型",
+    "enabled": true
+  },
+  {
+    "name": "机器之心",
+    "url": "https://www.jiqizhixin.com/rss",
+    "category": "模型",
+    "enabled": false
+  }
+]
