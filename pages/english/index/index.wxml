@@ -1,0 +1,68 @@
+<view class="page-body">
+  <view class="seg">
+    <view class="seg-item {{bank === 'cet4' ? 'on' : ''}}" data-bank="cet4" bindtap="switchBank">四级词汇</view>
+    <view class="seg-item {{bank === 'software' ? 'on' : ''}}" data-bank="software" bindtap="switchBank">软件英语</view>
+  </view>
+
+  <view class="card stats">
+    <view class="stat">
+      <view class="stat-num">{{stats.learned}}</view>
+      <view class="stat-label">已学</view>
+    </view>
+    <view class="stat">
+      <view class="stat-num">{{stats.due}}</view>
+      <view class="stat-label">待复习</view>
+    </view>
+    <view class="stat">
+      <view class="stat-num">{{stats.mastered}}</view>
+      <view class="stat-label">已掌握</view>
+    </view>
+    <view class="stat">
+      <view class="stat-num">{{stats.total}}</view>
+      <view class="stat-label">总词数</view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="btn-primary" bindtap="startReview">开始复习（{{stats.due}}）</view>
+    <view class="grid">
+      <view class="grid-item" bindtap="goNew">
+        <view class="grid-title">学新词</view>
+        <view class="small muted">剩 {{stats.newCount}} 个</view>
+      </view>
+      <view class="grid-item" bindtap="goQuiz">
+        <view class="grid-title">测验</view>
+        <view class="small muted">四选一</view>
+      </view>
+      <view class="grid-item" bindtap="goWrong">
+        <view class="grid-title">错词本</view>
+        <view class="small muted">{{stats.wrong}} 个</view>
+      </view>
+      <view class="grid-item" bindtap="goFav">
+        <view class="grid-title">收藏</view>
+        <view class="small muted">{{stats.fav}} 个</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="between" style="margin-bottom: 16rpx">
+      <text class="card-title">词库</text>
+      <text class="small muted">共 {{list.length}} 词</text>
+    </view>
+    <view
+      wx:for="{{list}}"
+      wx:key="id"
+      class="word-row"
+      bindtap="openWord"
+      data-id="{{item.id}}"
+    >
+      <view class="word-left">
+        <view class="word">{{item.word}}</view>
+        <view class="small muted word-meaning">{{item.meaning}}</view>
+      </view>
+      <text class="state-tag {{item.stateClass}}">{{item.stateText}}</text>
+    </view>
+    <view wx:if="{{list.length === 0}}" class="empty">这个词库还没有单词</view>
+  </view>
+</view>
