@@ -1,0 +1,40 @@
+<view class="page-body" wx:if="{{article}}">
+  <view class="card">
+    <view class="between">
+      <text class="tag">{{article.category}}</text>
+      <view class="star {{saved ? 'on' : ''}}" bindtap="toggleSave">{{saved ? '★ 已收藏' : '☆ 收藏'}}</view>
+    </view>
+    <view class="title">{{article.title}}</view>
+    <view class="row small muted meta">
+      <text>{{article.source}}</text>
+      <text class="dot">·</text>
+      <text>{{article.publishedAt}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">内容摘要</view>
+    <view class="summary">{{article.summary}}</view>
+    <view class="small muted tip-text">
+      仅保存标题、摘要与原文链接，完整内容请前往来源站点阅读。
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">原文</view>
+    <view class="link-box">{{article.url}}</view>
+    <view class="btn-primary" style="margin-top: 20rpx" bindtap="copyLink">复制原文链接</view>
+  </view>
+
+  <view class="card">
+    <view class="card-title">我的笔记</view>
+    <textarea
+      class="note-input"
+      placeholder="这条资讯对你的启发"
+      value="{{note}}"
+      bindinput="onNoteInput"
+      maxlength="800"
+    ></textarea>
+    <view class="btn-ghost" style="margin-top: 16rpx" bindtap="saveNote">保存笔记</view>
+  </view>
+</view>
