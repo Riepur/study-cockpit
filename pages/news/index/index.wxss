@@ -1,0 +1,80 @@
+.filter-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+
+.chips {
+  flex: 1;
+  white-space: nowrap;
+  margin-right: 12rpx;
+}
+
+.chip {
+  display: inline-block;
+  padding: 10rpx 26rpx;
+  margin-right: 12rpx;
+  border-radius: 999rpx;
+  background: #FFFFFF;
+  border: 1rpx solid #E8EBEF;
+  font-size: 26rpx;
+  color: #5C636B;
+}
+
+.chip.on {
+  background: #05994F;
+  border-color: #05994F;
+  color: #FFFFFF;
+}
+
+.saved-chip {
+  flex-shrink: 0;
+  margin-right: 0;
+  padding: 10rpx 24rpx;
+}
+
+.news-item.read .news-title {
+  color: #7A8189;
+}
+
+.news-title {
+  flex: 1;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1A1D21;
+  line-height: 1.45;
+  margin-right: 16rpx;
+}
+
+.star {
+  font-size: 36rpx;
+  color: #C4C9D0;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.star.on {
+  color: #E9A23B;
+}
+
+.news-summary {
+  font-size: 26rpx;
+  color: #5C636B;
+  margin: 12rpx 0 16rpx;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.meta {
+  font-size: 23rpx;
+}
+
+.meta-source {
+  margin-left: 12rpx;
+}
+
+.dot {
+  margin: 0 8rpx;
+}
