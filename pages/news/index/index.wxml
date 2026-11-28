@@ -1,0 +1,40 @@
+<view class="page-body">
+  <view class="filter-bar">
+    <scroll-view scroll-x class="chips" enhanced show-scrollbar="{{false}}">
+      <view
+        wx:for="{{categories}}"
+        wx:key="*this"
+        class="chip {{activeCat === item ? 'on' : ''}}"
+        data-cat="{{item}}"
+        bindtap="pickCat"
+      >{{item}}</view>
+    </scroll-view>
+    <view class="chip saved-chip {{onlySaved ? 'on' : ''}}" bindtap="toggleSavedFilter">收藏</view>
+  </view>
+
+  <view
+    wx:for="{{list}}"
+    wx:key="id"
+    class="card news-item {{item.read ? 'read' : ''}}"
+    bindtap="openArticle"
+    data-id="{{item.id}}"
+  >
+    <view class="between">
+      <view class="news-title">{{item.title}}</view>
+      <view
+        class="star {{item.saved ? 'on' : ''}}"
+        catchtap="toggleSave"
+        data-id="{{item.id}}"
+      >{{item.saved ? '★' : '☆'}}</view>
+    </view>
+    <view class="news-summary">{{item.summary}}</view>
+    <view class="row small muted meta">
+      <text class="tag">{{item.category}}</text>
+      <text class="meta-source">{{item.source}}</text>
+      <text class="dot">·</text>
+      <text>{{item.publishedAt}}</text>
+    </view>
+  </view>
+
+  <view wx:if="{{list.length === 0}}" class="empty">这个分类下还没有内容</view>
+</view>
