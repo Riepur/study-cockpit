@@ -1,0 +1,48 @@
+.search {
+  margin-bottom: 20rpx;
+}
+
+.search-input {
+  background: #FFFFFF;
+  border: 1rpx solid #E8EBEF;
+  border-radius: 999rpx;
+  padding: 18rpx 28rpx;
+  font-size: 28rpx;
+  height: 76rpx;
+  box-sizing: border-box;
+}
+
+.chips {
+  white-space: nowrap;
+  margin-bottom: 24rpx;
+}
+
+.chip {
+  display: inline-block;
+  padding: 10rpx 26rpx;
+  margin-right: 12rpx;
+  border-radius: 999rpx;
+  background: #FFFFFF;
+  border: 1rpx solid #E8EBEF;
+  font-size: 26rpx;
+  color: #5C636B;
+}
+
+.chip.on {
+  background: #05994F;
+  border-color: #05994F;
+  color: #FFFFFF;
+}
+
+.tip-title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #1A1D21;
+  margin: 16rpx 0 8rpx;
+  line-height: 1.45;
+}
+
+.tip-scene {
+  font-size: 26rpx;
+  color: #5C636B;
+}
