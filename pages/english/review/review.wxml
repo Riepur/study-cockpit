@@ -1,0 +1,63 @@
+<view class="page-body" wx:if="{{empty}}">
+  <view class="card empty-card">
+    <view class="empty-title">这个队列已经清空了</view>
+    <view class="small muted">没有到期的单词，也没有新词可学。</view>
+    <view class="btn-ghost" style="margin-top: 32rpx" bindtap="back">返回英语</view>
+  </view>
+</view>
+
+<view class="review-wrap" wx:elif="{{!finished}}">
+  <view class="top-line">
+    <text class="small muted">{{index + 1}} / {{queue.length}}</text>
+    <view class="track mini-track">
+      <view class="fill" style="width: {{progressPercent}}%"></view>
+    </view>
+  </view>
+
+  <view class="word-card" bindtap="reveal" wx:if="{{current}}">
+    <view class="word-huge">{{current.word}}</view>
+    <view class="phonetic">{{current.phonetic}}</view>
+
+    <view class="reveal-hint" wx:if="{{!revealed}}">轻点卡片查看释义</view>
+
+    <block wx:if="{{revealed}}">
+      <view class="divider"></view>
+      <view class="meaning">
+        <text class="pos">{{current.pos}}</text>
+        <text>{{current.meaning}}</text>
+      </view>
+      <view class="example">{{current.example}}</view>
+      <view class="small muted">{{current.exampleCn}}</view>
+      <view class="tag" style="margin-top: 20rpx">{{current.domain === 'cet4' ? '四级词汇' : '软件英语'}}</view>
+    </block>
+  </view>
+
+  <view class="actions">
+    <view class="act act-unknown" data-grade="unknown" bindtap="grade">不认识</view>
+    <view class="act act-fuzzy" data-grade="fuzzy" bindtap="grade">模糊</view>
+    <view class="act act-known" data-grade="known" bindtap="grade">认识</view>
+  </view>
+  <view class="hint small muted">认识 → 间隔加倍，模糊 → 缩短，不认识 → 回到当天</view>
+</view>
+
+<view class="page-body" wx:else>
+  <view class="card summary-card">
+    <view class="summary-num">{{summary.total}}</view>
+    <view class="small muted">本轮复习完成</view>
+    <view class="summary-row">
+      <view class="summary-item">
+        <view class="s-num">{{summary.known}}</view>
+        <view class="small muted">认识</view>
+      </view>
+      <view class="summary-item">
+        <view class="s-num">{{summary.fuzzy}}</view>
+        <view class="small muted">模糊</view>
+      </view>
+      <view class="summary-item">
+        <view class="s-num">{{summary.unknown}}</view>
+        <view class="small muted">不认识</view>
+      </view>
+    </view>
+    <view class="btn-primary" style="margin-top: 32rpx" bindtap="back">返回英语</view>
+  </view>
+</view>
