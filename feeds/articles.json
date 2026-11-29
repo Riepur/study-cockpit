@@ -1,5 +1,87 @@
 [
   {
+    "id": "df37b0d32de3b65d",
+    "title": "200亿美元…史上最贵AI自媒体",
+    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+    "content": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+    "topics": [
+      "融资收购"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-28 22:38",
+    "ts": 1795876736000,
+    "url": "https://www.qbitai.com/2026/11/513577.html"
+  },
+  {
+    "id": "e8e1df333700d5f4",
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "summary": "这两天转投Gemini的有福了！",
+    "content": "这两天转投Gemini的有福了！",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-28 22:29",
+    "ts": 1795876155000,
+    "url": "https://www.qbitai.com/2026/11/513555.html"
+  },
+  {
+    "id": "2106bacacc064636",
+    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+    "content": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+    "topics": [
+      "大模型",
+      "开源",
+      "芯片算力"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-28 22:12",
+    "ts": 1795875170000,
+    "url": "https://www.qbitai.com/2026/11/513535.html"
+  },
+  {
+    "id": "e5fe0a224a123ef4",
+    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "summary": "这还只是热身",
+    "content": "这还只是热身",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-28 20:53",
+    "ts": 1795870382000,
+    "url": "https://www.qbitai.com/2026/11/513507.html"
+  },
+  {
+    "id": "56d0200acd5d9b48",
+    "title": "最新：黎曼猜想证明通过独立验证！",
+    "summary": "六种检查全通过",
+    "content": "六种检查全通过",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-28 20:42",
+    "ts": 1795869757000,
+    "url": "https://www.qbitai.com/2026/11/513484.html"
+  },
+  {
+    "id": "ae2e90e03a2d6d77",
+    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+    "summary": "为了证明黎曼猜想，他已经准备了十几年",
+    "content": "为了证明黎曼猜想，他已经准备了十几年",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-28 20:25",
+    "ts": 1795868748000,
+    "url": "https://www.qbitai.com/2026/11/513463.html"
+  },
+  {
     "id": "1d17e03a65e60c91",
     "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
     "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
