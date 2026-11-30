@@ -1,5 +1,156 @@
 [
   {
+    "id": "e661e4b18ac36e84",
+    "title": "3年20倍，自动驾驶卡车开始收「复利」",
+    "summary": "原生货运物理AI",
+    "content": "原生货运物理AI",
+    "topics": [
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-30 08:41",
+    "ts": 1795999301000,
+    "url": "https://www.qbitai.com/2026/11/513789.html"
+  },
+  {
+    "id": "76a562c9bf489fe9",
+    "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+    "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章…",
+    "content": "Anthropic 否认 Claude 故意破坏行为\nOpenAI 反诉苹果窃密\nSpaceX 与特斯拉接近达成合并\n华为以特朗普命名总部走廊\nStarlink 限速制约乌军无人机作战\n多家电动自行车企业被约谈要求妥善处理退车\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
+    "topics": [
+      "大模型",
+      "机器人",
+      "应用落地"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-11-30 07:29",
+    "ts": 1795994975000,
+    "url": "https://sspai.com/post/119766"
+  },
+  {
+    "id": "b533416a01051d6a",
+    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+    "summary": "辍学并加入AI实验室",
+    "content": "辍学并加入AI实验室",
+    "topics": [
+      "研究论文"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 22:27",
+    "ts": 1795962447000,
+    "url": "https://www.qbitai.com/2026/11/513767.html"
+  },
+  {
+    "id": "250b87931dc5c392",
+    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 22:27",
+    "ts": 1795962434000,
+    "url": "https://www.qbitai.com/2026/11/513753.html"
+  },
+  {
+    "id": "92ecd4c53b19b9fb",
+    "title": "ArcZip：更关心「下一步」的解压工具",
+    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+    "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-11-29 15:54",
+    "ts": 1795938873000,
+    "url": "https://sspai.com/post/119133"
+  },
+  {
+    "id": "25cd82e65ef5e585",
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 14:48",
+    "ts": 1795934934000,
+    "url": "https://www.qbitai.com/2026/11/513721.html"
+  },
+  {
+    "id": "c9dbe3601205eb07",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 14:37",
+    "ts": 1795934267000,
+    "url": "https://www.qbitai.com/2026/11/513695.html"
+  },
+  {
+    "id": "0cd5c035d9b71a8a",
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 12:53",
+    "ts": 1795928028000,
+    "url": "https://www.qbitai.com/2026/11/513654.html"
+  },
+  {
+    "id": "71513c522a1e581f",
+    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "summary": "让安全训练持续获得新的挑战与反馈",
+    "content": "让安全训练持续获得新的挑战与反馈",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 12:23",
+    "ts": 1795926203000,
+    "url": "https://www.qbitai.com/2026/11/513642.html"
+  },
+  {
+    "id": "57613bedcd284749",
+    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "summary": "怕是要被Claude给搅黄了",
+    "content": "怕是要被Claude给搅黄了",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 12:20",
+    "ts": 1795926003000,
+    "url": "https://www.qbitai.com/2026/11/513627.html"
+  },
+  {
+    "id": "74f6822caba13ef8",
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "summary": "马斯克：亟需反内鬼机制",
+    "content": "马斯克：亟需反内鬼机制",
+    "topics": [
+      "大模型",
+      "研究论文"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-11-29 11:30",
+    "ts": 1795923012000,
+    "url": "https://www.qbitai.com/2026/11/513611.html"
+  },
+  {
     "id": "df37b0d32de3b65d",
     "title": "200亿美元…史上最贵AI自媒体",
     "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
