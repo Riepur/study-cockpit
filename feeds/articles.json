@@ -1,5 +1,202 @@
 [
   {
+    "id": "768ea9759e44a337",
+    "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+    "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
+    "content": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-02 17:31",
+    "ts": 1796203860000,
+    "url": "https://sspai.com/post/119918"
+  },
+  {
+    "id": "83abb7c0d8e25fed",
+    "title": "入门到精通：从今天开始成为感冒专家",
+    "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
+    "content": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-02 14:55",
+    "ts": 1796194500000,
+    "url": "https://sspai.com/post/84574"
+  },
+  {
+    "id": "792c999d46c6477d",
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "summary": "万亿参数，2200 Token/s",
+    "content": "万亿参数，2200 Token/s",
+    "topics": [
+      "大模型",
+      "开源",
+      "产品发布"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-02 14:22",
+    "ts": 1796192530000,
+    "url": "https://www.qbitai.com/2026/12/514404.html"
+  },
+  {
+    "id": "a949aabcd43438a9",
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+    "content": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+    "topics": [
+      "大模型",
+      "融资收购",
+      "多模态"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-02 14:04",
+    "ts": 1796191484000,
+    "url": "https://www.qbitai.com/2026/12/514400.html"
+  },
+  {
+    "id": "b92a38c649495cd5",
+    "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+    "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
+    "content": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-02 11:37",
+    "ts": 1796182625000,
+    "url": "https://sspai.com/post/119867"
+  },
+  {
+    "id": "813b17878ab63613",
+    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+    "summary": "12月9日，锁定MEET2027智能未来大会",
+    "content": "12月9日，锁定MEET2027智能未来大会",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-02 11:17",
+    "ts": 1796181428000,
+    "url": "https://www.qbitai.com/2026/12/514391.html"
+  },
+  {
+    "id": "0276b35e009c1094",
+    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+    "summary": "李斌：蔚来在国内还有翻倍空间",
+    "content": "李斌：蔚来在国内还有翻倍空间",
+    "topics": [
+      "融资收购"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-02 10:10",
+    "ts": 1796177447000,
+    "url": "https://www.qbitai.com/2026/12/514369.html"
+  },
+  {
+    "id": "e182105619b8ef74",
+    "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+    "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
+    "content": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-02 08:56",
+    "ts": 1796172976000,
+    "url": "https://sspai.com/post/119902"
+  },
+  {
+    "id": "45c1bbf9abb462e9",
+    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "summary": "明年要把72颗Rubin送进太空",
+    "content": "明年要把72颗Rubin送进太空",
+    "topics": [
+      "大模型",
+      "开源",
+      "芯片算力"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-02 08:05",
+    "ts": 1796169916000,
+    "url": "https://www.qbitai.com/2026/12/514331.html"
+  },
+  {
+    "id": "0ffdb77547c6608b",
+    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+    "summary": "“造车不是主要瓶颈了”",
+    "content": "“造车不是主要瓶颈了”",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-01 23:03",
+    "ts": 1796137399000,
+    "url": "https://www.qbitai.com/2026/12/514312.html"
+  },
+  {
+    "id": "446327ff132639ee",
+    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+    "summary": "技术红利正在向建模之外的制作链条扩散。",
+    "content": "技术红利正在向建模之外的制作链条扩散。",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-01 21:33",
+    "ts": 1796131988000,
+    "url": "https://www.qbitai.com/2026/12/514272.html"
+  },
+  {
+    "id": "43c0c552b835fa93",
+    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+    "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+    "content": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+    "topics": [
+      "大模型",
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-01 18:30",
+    "ts": 1796121008000,
+    "url": "https://www.qbitai.com/2026/12/514239.html"
+  },
+  {
+    "id": "492bc18c8a326d95",
+    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+    "summary": "用更少的Token，兑现更强的智能。",
+    "content": "用更少的Token，兑现更强的智能。",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-01 17:39",
+    "ts": 1796117953000,
+    "url": "https://www.qbitai.com/2026/12/514193.html"
+  },
+  {
+    "id": "e6459442774622fb",
+    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+    "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+    "content": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+    "topics": [
+      "大模型",
+      "开源",
+      "研究论文"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-01 17:25",
+    "ts": 1796117158000,
+    "url": "https://www.qbitai.com/2026/12/514133.html"
+  },
+  {
     "id": "b8fe38c92e4e7c5a",
     "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
     "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
@@ -621,144 +818,5 @@
     "publishedAt": "2026-11-27 12:05",
     "ts": 1795752318000,
     "url": "https://www.qbitai.com/2026/11/513211.html"
-  },
-  {
-    "id": "e01a04001d16d572",
-    "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-    "summary": "Quickwit查询总耗时降31%，最高降87%",
-    "content": "Quickwit查询总耗时降31%，最高降87%",
-    "topics": [
-      "研究论文",
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-27 11:53",
-    "ts": 1795751629000,
-    "url": "https://www.qbitai.com/2026/11/513163.html"
-  },
-  {
-    "id": "c17dfc79ecdea441",
-    "title": "「黑五」值得买：不容错过的 App 和服务优惠",
-    "summary": "先预祝大家买得愉快、用得舒心。查看全文",
-    "content": "先预祝大家买得愉快、用得舒心。 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-27 11:48",
-    "ts": 1795751297000,
-    "url": "https://sspai.com/post/119601"
-  },
-  {
-    "id": "d7cdc5508c8081b0",
-    "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-    "summary": "3D生成的竞争重点正在从“能看”转向“能用”",
-    "content": "3D生成的竞争重点正在从“能看”转向“能用”",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-27 11:45",
-    "ts": 1795751119000,
-    "url": "https://www.qbitai.com/2026/11/513155.html"
-  },
-  {
-    "id": "4e6fb0ec623674ce",
-    "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-27 11:33",
-    "ts": 1795750391000,
-    "url": "https://www.qbitai.com/2026/11/513125.html"
-  },
-  {
-    "id": "03a39277bc812cae",
-    "title": "派早报：1Password 确认内部系统遭入侵等",
-    "summary": "索尼 WH-1000XM4C 无线降噪耳机国行正式发售，微软公布 Windows Server 2028 功能清理计划等。查看全文",
-    "content": "索尼 WH-1000XM4C 无线降噪耳机国行正式发售，微软公布 Windows Server 2028 功能清理计划等。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-27 08:27",
-    "ts": 1795739258000,
-    "url": "https://sspai.com/post/119632"
-  },
-  {
-    "id": "ec18c15544985141",
-    "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-    "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。查看全文",
-    "content": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
-    "topics": [
-      "大模型",
-      "开源",
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-26 17:30",
-    "ts": 1795685400000,
-    "url": "https://sspai.com/post/116773"
-  },
-  {
-    "id": "b67cfcb4e211dd43",
-    "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-    "summary": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。查看全文",
-    "content": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文",
-    "topics": [
-      "大模型",
-      "产品发布",
-      "研究论文"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-26 15:00",
-    "ts": 1795676400000,
-    "url": "https://sspai.com/post/119563"
-  },
-  {
-    "id": "f973f65a01de8d9f",
-    "title": "我用AI做了一张两千年的中国历史地图",
-    "summary": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。查看全文",
-    "content": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-26 11:13",
-    "ts": 1795662833000,
-    "url": "https://sspai.com/post/117510"
-  },
-  {
-    "id": "46b6b85a46fbdd42",
-    "title": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-    "summary": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文",
-    "content": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。 查看全文",
-    "topics": [
-      "大模型",
-      "产品发布",
-      "多模态"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-26 08:08",
-    "ts": 1795651687000,
-    "url": "https://sspai.com/post/119560"
-  },
-  {
-    "id": "5aaaa86e33a33f7a",
-    "title": "翻开 2027， 值得入手的新年日历推荐",
-    "summary": "按照中国的农历纪年法，2027年是羊年，《说文解字》说「羊，祥也」。《诗经・小雅・无羊》云「尔羊来思，其角濈濈」，写羊群缓缓归野，安然相聚，恰合丁未岁的平和气象。一只吉羊，一册日历，便是收纳这一年日常 ...查看全文",
-    "content": "按照中国的农历纪年法，2027年是羊年，《说文解字》说「羊，祥也」。《诗经・小雅・无羊》云「尔羊来思，其角濈濈」，写羊群缓缓归野，安然相聚，恰合丁未岁的平和气象。一只吉羊，一册日历，便是收纳这一年日常 ... 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-25 17:48",
-    "ts": 1795600114000,
-    "url": "https://sspai.com/post/119264"
   }
 ]
