@@ -1,5 +1,364 @@
 [
   {
+    "id": "8a932c0e64dc1d0a",
+    "title": "An OS with no threads: The Actor Model",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 17:34",
+    "ts": 1796376853000,
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+  },
+  {
+    "id": "aee9a77e6c0c98ef",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 17:15",
+    "ts": 1796375731000,
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+  },
+  {
+    "id": "0f23977655c8e7be",
+    "title": "Avoiding embarrassment is getting expensive",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 15:29",
+    "ts": 1796369358000,
+    "url": "https://tornikeo.com/avoiding-embarrassment/"
+  },
+  {
+    "id": "f199246e9990a34a",
+    "title": "Intellectual Debt After Generative AI",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 15:24",
+    "ts": 1796369084000,
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+  },
+  {
+    "id": "a48e947060601756",
+    "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+    "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文",
+    "content": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？ 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-04 14:48",
+    "ts": 1796366939000,
+    "url": "https://sspai.com/post/119145"
+  },
+  {
+    "id": "520a950a4b608f44",
+    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 14:37",
+    "ts": 1796366267000,
+    "url": "https://www.qbitai.com/2026/12/515018.html"
+  },
+  {
+    "id": "771c530a052eba39",
+    "title": "Future of Software Is Open Source",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 14:34",
+    "ts": 1796366096000,
+    "url": "https://bexx.io/post/future-of-software-is-open-source/"
+  },
+  {
+    "id": "4e882dc0d9854bd0",
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "summary": "全组共用一个AI同事，超丝滑！",
+    "content": "全组共用一个AI同事，超丝滑！",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 14:30",
+    "ts": 1796365835000,
+    "url": "https://www.qbitai.com/2026/12/514978.html"
+  },
+  {
+    "id": "50d431bdee0ec026",
+    "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+    "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+    "content": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+    "topics": [
+      "融资收购"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 14:29",
+    "ts": 1796365790000,
+    "url": "https://www.qbitai.com/2026/12/514970.html"
+  },
+  {
+    "id": "3ad6cb4cab54a9b6",
+    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+    "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+    "content": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+    "topics": [
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 14:24",
+    "ts": 1796365442000,
+    "url": "https://www.qbitai.com/2026/12/514935.html"
+  },
+  {
+    "id": "64f72916ee74536a",
+    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+    "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+    "content": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+    "topics": [
+      "开源",
+      "融资收购"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 14:17",
+    "ts": 1796365068000,
+    "url": "https://www.qbitai.com/2026/12/514932.html"
+  },
+  {
+    "id": "9cef87e0fc908a5a",
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 13:16",
+    "ts": 1796361416000,
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+  },
+  {
+    "id": "2a7b6cbaff9e5a84",
+    "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 12:17",
+    "ts": 1796357826000,
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10"
+  },
+  {
+    "id": "def8fc7d9be785de",
+    "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+    "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+    "content": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+    "topics": [
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 11:57",
+    "ts": 1796356644000,
+    "url": "https://www.qbitai.com/2026/12/514926.html"
+  },
+  {
+    "id": "e374fecbbafca1a7",
+    "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+    "summary": "许华哲创业最新交卷",
+    "content": "许华哲创业最新交卷",
+    "topics": [
+      "大模型",
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 11:23",
+    "ts": 1796354616000,
+    "url": "https://www.qbitai.com/2026/12/514914.html"
+  },
+  {
+    "id": "8414524e90ad60a9",
+    "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+    "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文",
+    "content": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-04 11:06",
+    "ts": 1796353579000,
+    "url": "https://sspai.com/post/119956"
+  },
+  {
+    "id": "d7c31a933606cbdf",
+    "title": "Qwen4-35B-A3B",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 10:12",
+    "ts": 1796350332000,
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+  },
+  {
+    "id": "5b995cfacaac035a",
+    "title": "Am I a developer or just a good Googler? (2013)",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 09:49",
+    "ts": 1796348941000,
+    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler"
+  },
+  {
+    "id": "490cd42427d15d20",
+    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+    "summary": "让认知与“感知行动”高效协作",
+    "content": "让认知与“感知行动”高效协作",
+    "topics": [
+      "产品发布",
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-04 09:39",
+    "ts": 1796348384000,
+    "url": "https://www.qbitai.com/2026/12/514888.html"
+  },
+  {
+    "id": "6adc200fb4c45f2a",
+    "title": "I quit big tech to build with AI",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 08:55",
+    "ts": 1796345748000,
+    "url": "https://drawsolve.com/blog/building-with-ai"
+  },
+  {
+    "id": "7c880047922076e5",
+    "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+    "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文",
+    "content": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-04 08:30",
+    "ts": 1796344236000,
+    "url": "https://sspai.com/post/119998"
+  },
+  {
+    "id": "68bf163bbab6a3dc",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 04:30",
+    "ts": 1796329854000,
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+  },
+  {
+    "id": "7a1fb5cf2686e11d",
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 02:29",
+    "ts": 1796322542000,
+    "url": "https://tailscale.com/blog/pqc-key-exchange"
+  },
+  {
+    "id": "27013ee30fa14ffd",
+    "title": "Prelude 9B open European model",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 01:32",
+    "ts": 1796319171000,
+    "url": "https://openeurollm.eu/blog/prelude-announcement"
+  },
+  {
+    "id": "82167a400b8f5083",
+    "title": "Rex is now available to everyone",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 01:20",
+    "ts": 1796318453000,
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+  },
+  {
+    "id": "28f674e0985d4bbd",
+    "title": "Laravel for COBOL",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 00:37",
+    "ts": 1796315864000,
+    "url": "https://github.com/pihedy/laravel-cobol"
+  },
+  {
+    "id": "e320273d07e810e5",
+    "title": "How far behind are open-weight models?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 00:22",
+    "ts": 1796314977000,
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+  },
+  {
+    "id": "386f9e1a00807ab0",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-03 23:52",
+    "ts": 1796313154000,
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+  },
+  {
     "id": "d7d18fb5e60b4c6f",
     "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
     "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文",
@@ -12,6 +371,44 @@
     "publishedAt": "2026-12-03 22:05",
     "ts": 1796306735000,
     "url": "https://sspai.com/post/119984"
+  },
+  {
+    "id": "7d7be1632475df0c",
+    "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-03 21:41",
+    "ts": 1796305313000,
+    "url": "https://www.qbitai.com/2026/12/514860.html"
+  },
+  {
+    "id": "06bbda4d4c787ba6",
+    "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+    "summary": "奇点真的存在",
+    "content": "奇点真的存在",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-03 21:39",
+    "ts": 1796305184000,
+    "url": "https://www.qbitai.com/2026/12/514845.html"
+  },
+  {
+    "id": "0ab6bb69cccb3648",
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-03 20:26",
+    "ts": 1796300798000,
+    "url": "https://blog.cloudflare.com/project-quantum-leap/"
   },
   {
     "id": "a8219abdba6596e1",
@@ -105,6 +502,32 @@
     "publishedAt": "2026-12-03 07:35",
     "ts": 1796254533000,
     "url": "https://sspai.com/post/119930"
+  },
+  {
+    "id": "4676b2361cf221c3",
+    "title": "Launching S3 Wormhole",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-03 05:15",
+    "ts": 1796246108000,
+    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html"
+  },
+  {
+    "id": "c839a3ec515897a8",
+    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-03 05:04",
+    "ts": 1796245464000,
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding"
   },
   {
     "id": "b017f4cf0e8b1c3a",
@@ -368,454 +791,5 @@
     "publishedAt": "2026-12-01 17:08",
     "ts": 1796116125000,
     "url": "https://sspai.com/post/119862"
-  },
-  {
-    "id": "862c155ef9773e93",
-    "title": "往返日本数次，这是我的东京购物地图",
-    "summary": "Hello Tokyo，下次我再带着空行李与你相见。查看全文",
-    "content": "Hello Tokyo，下次我再带着空行李与你相见。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-01 15:00",
-    "ts": 1796108400000,
-    "url": "https://sspai.com/post/119848"
-  },
-  {
-    "id": "b86ae6eff40ed4e8",
-    "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-    "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-    "content": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-    "topics": [
-      "开源",
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 13:02",
-    "ts": 1796101379000,
-    "url": "https://www.qbitai.com/2026/12/514127.html"
-  },
-  {
-    "id": "4fca3bdd09dde396",
-    "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-    "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-    "content": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-    "topics": [
-      "大模型",
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 12:01",
-    "ts": 1796097675000,
-    "url": "https://www.qbitai.com/2026/12/514115.html"
-  },
-  {
-    "id": "6ff92553bad6b031",
-    "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-    "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-    "content": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 11:45",
-    "ts": 1796096757000,
-    "url": "https://www.qbitai.com/2026/12/514071.html"
-  },
-  {
-    "id": "5e87c68cc0697ad2",
-    "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
-    "summary": "你可能没见过的联想掌上电脑。查看全文",
-    "content": "你可能没见过的联想掌上电脑。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-01 10:58",
-    "ts": 1796093925000,
-    "url": "https://sspai.com/post/119006"
-  },
-  {
-    "id": "30672bc1d553eb67",
-    "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
-    "summary": "不必从头训模型",
-    "content": "不必从头训模型",
-    "topics": [
-      "大模型",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 08:40",
-    "ts": 1796085623000,
-    "url": "https://www.qbitai.com/2026/12/514038.html"
-  },
-  {
-    "id": "4e604cb4866ba312",
-    "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
-    "summary": "全球AI前沿研究，又盯上了游戏",
-    "content": "全球AI前沿研究，又盯上了游戏",
-    "topics": [
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 08:33",
-    "ts": 1796085192000,
-    "url": "https://www.qbitai.com/2026/12/514008.html"
-  },
-  {
-    "id": "da2c72acdd350307",
-    "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
-    "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
-    "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
-    "topics": [
-      "芯片算力",
-      "产品发布",
-      "政策监管"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-01 08:21",
-    "ts": 1796084488000,
-    "url": "https://sspai.com/post/119840"
-  },
-  {
-    "id": "f3c3bacd0d78d9c0",
-    "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-    "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-    "content": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-30 22:43",
-    "ts": 1796049813000,
-    "url": "https://www.qbitai.com/2026/11/513962.html"
-  },
-  {
-    "id": "2e7bcefba95d8b22",
-    "title": "派评 | 近期值得关注的 App",
-    "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
-    "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-30 17:47",
-    "ts": 1796032060000,
-    "url": "https://sspai.com/post/119811"
-  },
-  {
-    "id": "b409e4a7b1ad7734",
-    "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
-    "summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ...查看全文 本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-    "content": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-30 17:30",
-    "ts": 1796031026000,
-    "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days"
-  },
-  {
-    "id": "c3b654b955573508",
-    "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [
-      "芯片算力",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-30 16:52",
-    "ts": 1796028761000,
-    "url": "https://www.qbitai.com/2026/11/513919.html"
-  },
-  {
-    "id": "21004b5315b6b3d4",
-    "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-    "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-    "content": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-30 16:37",
-    "ts": 1796027877000,
-    "url": "https://www.qbitai.com/2026/11/513915.html"
-  },
-  {
-    "id": "8225740f105fb231",
-    "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-    "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-    "content": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-30 15:57",
-    "ts": 1796025432000,
-    "url": "https://www.qbitai.com/2026/11/513878.html"
-  },
-  {
-    "id": "9cc7e2351378e309",
-    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-    "summary": "加速布局国产化推理服务新赛道",
-    "content": "加速布局国产化推理服务新赛道",
-    "topics": [
-      "芯片算力"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-30 15:03",
-    "ts": 1796022210000,
-    "url": "https://www.qbitai.com/2026/11/513872.html"
-  },
-  {
-    "id": "3d6e39e4cc596457",
-    "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
-    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-    "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-30 14:57",
-    "ts": 1796021872000,
-    "url": "https://sspai.com/post/119669"
-  },
-  {
-    "id": "46d7e8be27c347e1",
-    "title": "思维导图：要自己「画」，不要「读」别人的",
-    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-    "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-30 11:13",
-    "ts": 1796008416000,
-    "url": "https://sspai.com/post/119533"
-  },
-  {
-    "id": "e661e4b18ac36e84",
-    "title": "3年20倍，自动驾驶卡车开始收「复利」",
-    "summary": "原生货运物理AI",
-    "content": "原生货运物理AI",
-    "topics": [
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-30 08:41",
-    "ts": 1795999301000,
-    "url": "https://www.qbitai.com/2026/11/513789.html"
-  },
-  {
-    "id": "76a562c9bf489fe9",
-    "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
-    "summary": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章…",
-    "content": "Anthropic 否认 Claude 故意破坏行为\nOpenAI 反诉苹果窃密\nSpaceX 与特斯拉接近达成合并\n华为以特朗普命名总部走廊\nStarlink 限速制约乌军无人机作战\n多家电动自行车企业被约谈要求妥善处理退车\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
-    "topics": [
-      "大模型",
-      "机器人",
-      "应用落地"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-30 07:29",
-    "ts": 1795994975000,
-    "url": "https://sspai.com/post/119766"
-  },
-  {
-    "id": "b533416a01051d6a",
-    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-    "summary": "辍学并加入AI实验室",
-    "content": "辍学并加入AI实验室",
-    "topics": [
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 22:27",
-    "ts": 1795962447000,
-    "url": "https://www.qbitai.com/2026/11/513767.html"
-  },
-  {
-    "id": "250b87931dc5c392",
-    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 22:27",
-    "ts": 1795962434000,
-    "url": "https://www.qbitai.com/2026/11/513753.html"
-  },
-  {
-    "id": "92ecd4c53b19b9fb",
-    "title": "ArcZip：更关心「下一步」的解压工具",
-    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-    "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-11-29 15:54",
-    "ts": 1795938873000,
-    "url": "https://sspai.com/post/119133"
-  },
-  {
-    "id": "25cd82e65ef5e585",
-    "title": "腾讯AI赛马：WorkBuddy已立",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 14:48",
-    "ts": 1795934934000,
-    "url": "https://www.qbitai.com/2026/11/513721.html"
-  },
-  {
-    "id": "c9dbe3601205eb07",
-    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 14:37",
-    "ts": 1795934267000,
-    "url": "https://www.qbitai.com/2026/11/513695.html"
-  },
-  {
-    "id": "0cd5c035d9b71a8a",
-    "title": "机器人也有“三折叠”了！明年量产进家庭",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 12:53",
-    "ts": 1795928028000,
-    "url": "https://www.qbitai.com/2026/11/513654.html"
-  },
-  {
-    "id": "71513c522a1e581f",
-    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-    "summary": "让安全训练持续获得新的挑战与反馈",
-    "content": "让安全训练持续获得新的挑战与反馈",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 12:23",
-    "ts": 1795926203000,
-    "url": "https://www.qbitai.com/2026/11/513642.html"
-  },
-  {
-    "id": "57613bedcd284749",
-    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-    "summary": "怕是要被Claude给搅黄了",
-    "content": "怕是要被Claude给搅黄了",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 12:20",
-    "ts": 1795926003000,
-    "url": "https://www.qbitai.com/2026/11/513627.html"
-  },
-  {
-    "id": "74f6822caba13ef8",
-    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-    "summary": "马斯克：亟需反内鬼机制",
-    "content": "马斯克：亟需反内鬼机制",
-    "topics": [
-      "大模型",
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-29 11:30",
-    "ts": 1795923012000,
-    "url": "https://www.qbitai.com/2026/11/513611.html"
-  },
-  {
-    "id": "df37b0d32de3b65d",
-    "title": "200亿美元…史上最贵AI自媒体",
-    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-    "content": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-    "topics": [
-      "融资收购"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-28 22:38",
-    "ts": 1795876736000,
-    "url": "https://www.qbitai.com/2026/11/513577.html"
-  },
-  {
-    "id": "e8e1df333700d5f4",
-    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-    "summary": "这两天转投Gemini的有福了！",
-    "content": "这两天转投Gemini的有福了！",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-28 22:29",
-    "ts": 1795876155000,
-    "url": "https://www.qbitai.com/2026/11/513555.html"
-  },
-  {
-    "id": "2106bacacc064636",
-    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-    "content": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-    "topics": [
-      "大模型",
-      "开源",
-      "芯片算力"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-28 22:12",
-    "ts": 1795875170000,
-    "url": "https://www.qbitai.com/2026/11/513535.html"
-  },
-  {
-    "id": "e5fe0a224a123ef4",
-    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-    "summary": "这还只是热身",
-    "content": "这还只是热身",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-28 20:53",
-    "ts": 1795870382000,
-    "url": "https://www.qbitai.com/2026/11/513507.html"
-  },
-  {
-    "id": "56d0200acd5d9b48",
-    "title": "最新：黎曼猜想证明通过独立验证！",
-    "summary": "六种检查全通过",
-    "content": "六种检查全通过",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-11-28 20:42",
-    "ts": 1795869757000,
-    "url": "https://www.qbitai.com/2026/11/513484.html"
   }
 ]
