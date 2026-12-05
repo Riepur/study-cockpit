@@ -1,5 +1,211 @@
 [
   {
+    "id": "adf0b0fa9efb9bd3",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 09:56",
+    "ts": 1796435773000,
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+  },
+  {
+    "id": "24828f2105ea6c09",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 09:48",
+    "ts": 1796435321000,
+    "url": "https://tinybrowser.ericc.ch/"
+  },
+  {
+    "id": "4087016f96fa3812",
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 09:08",
+    "ts": 1796432931000,
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+  },
+  {
+    "id": "f85323e6db35d933",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 08:32",
+    "ts": 1796430762000,
+    "url": "https://echo.ls/dots-cwc/"
+  },
+  {
+    "id": "7d5f5749e8da202c",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 06:28",
+    "ts": 1796423331000,
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+  },
+  {
+    "id": "a936d5da864b1141",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 06:01",
+    "ts": 1796421684000,
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/"
+  },
+  {
+    "id": "384b94efe2a98450",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 05:25",
+    "ts": 1796419529000,
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+  },
+  {
+    "id": "ed911eca189b0955",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 03:32",
+    "ts": 1796412755000,
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  {
+    "id": "c92c9aa6930d0c39",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 02:12",
+    "ts": 1796407971000,
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/"
+  },
+  {
+    "id": "977b13d55e777f24",
+    "title": "Claude still falls for old jailbreak exploits",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 02:03",
+    "ts": 1796407399000,
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+  },
+  {
+    "id": "0da5c318e73db60d",
+    "title": "Open Source Volumetric Capture",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 02:01",
+    "ts": 1796407319000,
+    "url": "https://ritmps.github.io/chumps/"
+  },
+  {
+    "id": "d5621efc9913a329",
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 01:56",
+    "ts": 1796406972000,
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"
+  },
+  {
+    "id": "feb46bcae4230a36",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 01:48",
+    "ts": 1796406534000,
+    "url": "https://blesswrong.com"
+  },
+  {
+    "id": "d004d5b27e170bae",
+    "title": "The spectrum between coding and vibe coding",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 00:33",
+    "ts": 1796402033000,
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+  },
+  {
+    "id": "28b623dd60bf5fbc",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-05 00:00",
+    "ts": 1796400011000,
+    "url": "https://an.dywa.ng/ecc.html"
+  },
+  {
+    "id": "f4d0cf5080bc98bf",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-04 23:44",
+    "ts": 1796399069000,
+    "url": "https://cleanyour.tv"
+  },
+  {
+    "id": "6c94c8078c940d65",
+    "title": "本周看什么 | 最近值得一看的 9 部作品",
+    "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文",
+    "content": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-04 18:39",
+    "ts": 1796380745000,
+    "url": "https://sspai.com/post/120038"
+  },
+  {
     "id": "8a932c0e64dc1d0a",
     "title": "An OS with no threads: The Actor Model",
     "summary": "Comments",
@@ -489,6 +695,18 @@
     "url": "https://www.qbitai.com/2026/12/514527.html"
   },
   {
+    "id": "be40a89d69ca19a6",
+    "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-03 08:58",
+    "ts": 1796259483000,
+    "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html"
+  },
+  {
     "id": "f4b90ed7f01f594c",
     "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
     "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
@@ -542,254 +760,5 @@
     "publishedAt": "2026-12-02 21:14",
     "ts": 1796217244000,
     "url": "https://www.qbitai.com/2026/12/514522.html"
-  },
-  {
-    "id": "768ea9759e44a337",
-    "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
-    "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文",
-    "content": "告新版运行对话框和新版搜索即将推送，但如果你不打算等…… 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-02 17:31",
-    "ts": 1796203860000,
-    "url": "https://sspai.com/post/119918"
-  },
-  {
-    "id": "dbc3bd864357ab93",
-    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
-    "summary": "一次性看懂中国人工智能的全貌",
-    "content": "一次性看懂中国人工智能的全貌",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 17:03",
-    "ts": 1796202228000,
-    "url": "https://www.qbitai.com/2026/12/514512.html"
-  },
-  {
-    "id": "83abb7c0d8e25fed",
-    "title": "入门到精通：从今天开始成为感冒专家",
-    "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文",
-    "content": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-02 14:55",
-    "ts": 1796194500000,
-    "url": "https://sspai.com/post/84574"
-  },
-  {
-    "id": "7133c086d6bb26fe",
-    "title": "啥？连影视飓风也开始做benchmark了？",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 14:44",
-    "ts": 1796193846000,
-    "url": "https://www.qbitai.com/2026/12/514496.html"
-  },
-  {
-    "id": "01ce6e2af2145286",
-    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
-    "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-    "content": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 14:36",
-    "ts": 1796193415000,
-    "url": "https://www.qbitai.com/2026/12/514476.html"
-  },
-  {
-    "id": "792c999d46c6477d",
-    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-    "summary": "万亿参数，2200 Token/s",
-    "content": "万亿参数，2200 Token/s",
-    "topics": [
-      "大模型",
-      "开源",
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 14:22",
-    "ts": 1796192530000,
-    "url": "https://www.qbitai.com/2026/12/514404.html"
-  },
-  {
-    "id": "a949aabcd43438a9",
-    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-    "content": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-    "topics": [
-      "大模型",
-      "融资收购",
-      "多模态"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 14:04",
-    "ts": 1796191484000,
-    "url": "https://www.qbitai.com/2026/12/514400.html"
-  },
-  {
-    "id": "b92a38c649495cd5",
-    "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-    "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...查看全文",
-    "content": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-02 11:37",
-    "ts": 1796182625000,
-    "url": "https://sspai.com/post/119867"
-  },
-  {
-    "id": "813b17878ab63613",
-    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-    "summary": "12月9日，锁定MEET2027智能未来大会",
-    "content": "12月9日，锁定MEET2027智能未来大会",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 11:17",
-    "ts": 1796181428000,
-    "url": "https://www.qbitai.com/2026/12/514391.html"
-  },
-  {
-    "id": "0276b35e009c1094",
-    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-    "summary": "李斌：蔚来在国内还有翻倍空间",
-    "content": "李斌：蔚来在国内还有翻倍空间",
-    "topics": [
-      "融资收购"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 10:10",
-    "ts": 1796177447000,
-    "url": "https://www.qbitai.com/2026/12/514369.html"
-  },
-  {
-    "id": "e182105619b8ef74",
-    "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
-    "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。查看全文",
-    "content": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-02 08:56",
-    "ts": 1796172976000,
-    "url": "https://sspai.com/post/119902"
-  },
-  {
-    "id": "45c1bbf9abb462e9",
-    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-    "summary": "明年要把72颗Rubin送进太空",
-    "content": "明年要把72颗Rubin送进太空",
-    "topics": [
-      "大模型",
-      "开源",
-      "芯片算力"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-02 08:05",
-    "ts": 1796169916000,
-    "url": "https://www.qbitai.com/2026/12/514331.html"
-  },
-  {
-    "id": "0ffdb77547c6608b",
-    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-    "summary": "“造车不是主要瓶颈了”",
-    "content": "“造车不是主要瓶颈了”",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 23:03",
-    "ts": 1796137399000,
-    "url": "https://www.qbitai.com/2026/12/514312.html"
-  },
-  {
-    "id": "446327ff132639ee",
-    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-    "summary": "技术红利正在向建模之外的制作链条扩散。",
-    "content": "技术红利正在向建模之外的制作链条扩散。",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 21:33",
-    "ts": 1796131988000,
-    "url": "https://www.qbitai.com/2026/12/514272.html"
-  },
-  {
-    "id": "43c0c552b835fa93",
-    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-    "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-    "content": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-    "topics": [
-      "大模型",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 18:30",
-    "ts": 1796121008000,
-    "url": "https://www.qbitai.com/2026/12/514239.html"
-  },
-  {
-    "id": "492bc18c8a326d95",
-    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-    "summary": "用更少的Token，兑现更强的智能。",
-    "content": "用更少的Token，兑现更强的智能。",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 17:39",
-    "ts": 1796117953000,
-    "url": "https://www.qbitai.com/2026/12/514193.html"
-  },
-  {
-    "id": "e6459442774622fb",
-    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-    "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-    "content": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-    "topics": [
-      "大模型",
-      "开源",
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-01 17:25",
-    "ts": 1796117158000,
-    "url": "https://www.qbitai.com/2026/12/514133.html"
-  },
-  {
-    "id": "b8fe38c92e4e7c5a",
-    "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
-    "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
-    "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-01 17:08",
-    "ts": 1796116125000,
-    "url": "https://sspai.com/post/119862"
   }
 ]
