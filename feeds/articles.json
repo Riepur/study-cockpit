@@ -1,5 +1,351 @@
 [
   {
+    "id": "88696557ccbeeff2",
+    "title": "I'm funding my open source CMS with $300K",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "开源"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 17:45",
+    "ts": 1796895907000,
+    "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc"
+  },
+  {
+    "id": "c581b66a0838e30e",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 14:20",
+    "ts": 1796883601000,
+    "url": "https://github.com/apple-aiml-research/ml-simplefold"
+  },
+  {
+    "id": "ded6e71c11a6b3d5",
+    "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+    "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
+    "content": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-10 14:10",
+    "ts": 1796883009000,
+    "url": "https://sspai.com/post/117393"
+  },
+  {
+    "id": "dc3278902414a252",
+    "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 13:26",
+    "ts": 1796880376000,
+    "url": "https://awill.co/uwb-pt1"
+  },
+  {
+    "id": "c90ae25b73dd2809",
+    "title": "Run iOS 27 as an App on Android",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 12:39",
+    "ts": 1796877550000,
+    "url": "https://github.com/tiann/iDroid"
+  },
+  {
+    "id": "1eeca6e0621d7e85",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 12:24",
+    "ts": 1796876675000,
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+  },
+  {
+    "id": "e592a5de2dbb4e95",
+    "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+    "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文",
+    "content": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-10 11:32",
+    "ts": 1796873571000,
+    "url": "https://sspai.com/post/93614"
+  },
+  {
+    "id": "e48dacd50913994f",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 10:39",
+    "ts": 1796870375000,
+    "url": "https://github.com/facebookresearch/universal-brain"
+  },
+  {
+    "id": "32bd2eb2a5cc8197",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 09:10",
+    "ts": 1796865032000,
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+  },
+  {
+    "id": "d636556cd399d62a",
+    "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+    "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
+    "content": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。 查看全文",
+    "topics": [
+      "大模型",
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-10 08:15",
+    "ts": 1796861746000,
+    "url": "https://sspai.com/post/120288"
+  },
+  {
+    "id": "0fd77dbf1b86c06a",
+    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 08:10",
+    "ts": 1796861433000,
+    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+  },
+  {
+    "id": "0308e45488a425aa",
+    "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 05:29",
+    "ts": 1796851784000,
+    "url": "https://olo-desktop.com/"
+  },
+  {
+    "id": "fb3aef2c67cbc18a",
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 05:16",
+    "ts": 1796851005000,
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+  },
+  {
+    "id": "0032c2ba63d6c14a",
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 05:03",
+    "ts": 1796850184000,
+    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
+  },
+  {
+    "id": "8c04a11043804978",
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 02:16",
+    "ts": 1796840207000,
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+  },
+  {
+    "id": "225819438e512611",
+    "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+    "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+    "content": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 23:49",
+    "ts": 1796831370000,
+    "url": "https://www.qbitai.com/2026/12/516225.html"
+  },
+  {
+    "id": "40e5b3b576d11483",
+    "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+    "summary": "白菜价满血MiniMax H3",
+    "content": "白菜价满血MiniMax H3",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 23:22",
+    "ts": 1796829735000,
+    "url": "https://www.qbitai.com/2026/12/516214.html"
+  },
+  {
+    "id": "fb9cf41af9f436d9",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-09 22:59",
+    "ts": 1796828398000,
+    "url": "https://weightspacelabs.ai/theta/"
+  },
+  {
+    "id": "079455330fb8d218",
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "summary": "技术闭环始终取决于核心业务场景。",
+    "content": "技术闭环始终取决于核心业务场景。",
+    "topics": [
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 18:24",
+    "ts": 1796811865000,
+    "url": "https://www.qbitai.com/2026/12/516191.html"
+  },
+  {
+    "id": "4c72fda9bd24765f",
+    "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+    "summary": "构建智能的前沿，以及用智能去构建的前沿",
+    "content": "构建智能的前沿，以及用智能去构建的前沿",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 18:02",
+    "ts": 1796810560000,
+    "url": "https://www.qbitai.com/2026/12/516185.html"
+  },
+  {
+    "id": "bb96d857b9d4a17e",
+    "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+    "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+    "content": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+    "topics": [
+      "大模型",
+      "开源",
+      "芯片算力"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 17:56",
+    "ts": 1796810190000,
+    "url": "https://www.qbitai.com/2026/12/516163.html"
+  },
+  {
+    "id": "e21819fb4886858b",
+    "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+    "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文",
+    "content": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ... 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-09 17:30",
+    "ts": 1796808600000,
+    "url": "https://sspai.com/post/120244"
+  },
+  {
+    "id": "e3b2acd81bcb06d5",
+    "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "summary": "全球大模型代码能力强弱分化明显",
+    "content": "全球大模型代码能力强弱分化明显",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 17:03",
+    "ts": 1796806987000,
+    "url": "https://www.qbitai.com/2026/12/516148.html"
+  },
+  {
+    "id": "48fc2c34b419b8a7",
+    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+    "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+    "content": "代码能力专项TOP10 国模仅剩MiniMax M4",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 16:49",
+    "ts": 1796806149000,
+    "url": "https://www.qbitai.com/2026/12/516144.html"
+  },
+  {
+    "id": "be5b1495ce6a0b82",
+    "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+    "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+    "content": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+    "topics": [
+      "大模型",
+      "产品发布"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 16:26",
+    "ts": 1796804780000,
+    "url": "https://www.qbitai.com/2026/12/516116.html"
+  },
+  {
+    "id": "b616fab3c101b0dd",
+    "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+    "summary": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文",
+    "content": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-09 15:00",
+    "ts": 1796799600000,
+    "url": "https://sspai.com/post/120224"
+  },
+  {
+    "id": "2946bbafec59f632",
+    "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+    "summary": "MEET2027智能未来大会",
+    "content": "MEET2027智能未来大会",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-09 14:37",
+    "ts": 1796798276000,
+    "url": "https://www.qbitai.com/2026/12/516096.html"
+  },
+  {
     "id": "d33281248edf3d8b",
     "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
     "summary": "Comments",
@@ -50,6 +396,18 @@
     "publishedAt": "2026-12-09 10:36",
     "ts": 1796783810000,
     "url": "https://www.qbitai.com/2026/12/516091.html"
+  },
+  {
+    "id": "c309bf3984be73ae",
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-09 09:34",
+    "ts": 1796780073000,
+    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
   },
   {
     "id": "8952831a2600dbc8",
@@ -226,6 +584,18 @@
     "url": "https://news.ycombinator.com/item?id=50808749"
   },
   {
+    "id": "24eab362f55ae029",
+    "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-08 21:18",
+    "ts": 1796735935000,
+    "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
+  },
+  {
     "id": "719fb748b2d4e567",
     "title": "Local LLM development is here?",
     "summary": "Comments",
@@ -328,6 +698,18 @@
     "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts"
   },
   {
+    "id": "fce582c516bd39e7",
+    "title": "Toaster – Turns whatever’s playing into live Strudel code",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-08 11:48",
+    "ts": 1796701709000,
+    "url": "https://toaster.locust.lol"
+  },
+  {
     "id": "8e9d6cd611401712",
     "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
     "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
@@ -382,378 +764,5 @@
     "publishedAt": "2026-12-08 10:50",
     "ts": 1796698212000,
     "url": "https://www.qbitai.com/2026/12/515914.html"
-  },
-  {
-    "id": "31783ca20e946a0a",
-    "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-    "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-    "content": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-    "topics": [
-      "融资收购"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 10:39",
-    "ts": 1796697587000,
-    "url": "https://www.qbitai.com/2026/12/515904.html"
-  },
-  {
-    "id": "7bf2a1eda3fa1339",
-    "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-    "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
-    "content": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 10:34",
-    "ts": 1796697244000,
-    "url": "https://www.qbitai.com/2026/12/515899.html"
-  },
-  {
-    "id": "dfa41f0050025ccd",
-    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 10:03",
-    "ts": 1796695403000,
-    "url": "https://zhoujingyu.com/nedo/"
-  },
-  {
-    "id": "ed76bd7023fcf893",
-    "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 09:55",
-    "ts": 1796694952000,
-    "url": "https://postbirdapp.com/"
-  },
-  {
-    "id": "b8f4e731b21d464f",
-    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 09:43",
-    "ts": 1796694188000,
-    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
-  },
-  {
-    "id": "bde8a5471908c202",
-    "title": "Finding a zero-day RCE in Zoom's custom video codec",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 09:32",
-    "ts": 1796693575000,
-    "url": "https://mrbruh.com/zoom/"
-  },
-  {
-    "id": "e9ca8dc5406f66d4",
-    "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-    "summary": "做出“影像云平台+大模型”长期运营新模式",
-    "content": "做出“影像云平台+大模型”长期运营新模式",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 09:01",
-    "ts": 1796691662000,
-    "url": "https://www.qbitai.com/2026/12/515891.html"
-  },
-  {
-    "id": "5fb3341c1a0d2dab",
-    "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-    "summary": "MiniMax M4还在发力",
-    "content": "MiniMax M4还在发力",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 08:50",
-    "ts": 1796691007000,
-    "url": "https://www.qbitai.com/2026/12/515883.html"
-  },
-  {
-    "id": "92d990962796c55e",
-    "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 08:30",
-    "ts": 1796689819000,
-    "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis"
-  },
-  {
-    "id": "89243f57077658bc",
-    "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
-    "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文",
-    "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ... 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-08 08:15",
-    "ts": 1796688921000,
-    "url": "https://sspai.com/post/120177"
-  },
-  {
-    "id": "188da2fdeac68771",
-    "title": "Beyond the Theorem Economy",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 07:56",
-    "ts": 1796687779000,
-    "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy"
-  },
-  {
-    "id": "1436a586f22118dc",
-    "title": "The life and times of \"Colorless green ideas sleep furiously\"",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 07:50",
-    "ts": 1796687444000,
-    "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/"
-  },
-  {
-    "id": "70c7d90a09f1948e",
-    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 05:20",
-    "ts": 1796678441000,
-    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
-  },
-  {
-    "id": "0025f535e1f24f58",
-    "title": "The War Thunder Forum Closure",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 05:11",
-    "ts": 1796677870000,
-    "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315"
-  },
-  {
-    "id": "80c9984d92315693",
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 05:06",
-    "ts": 1796677586000,
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
-  },
-  {
-    "id": "a309e17eedca08fc",
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 03:49",
-    "ts": 1796672994000,
-    "url": "https://cohere.com/blog/transcribe-2"
-  },
-  {
-    "id": "fc0bbad9bc8e110c",
-    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 03:11",
-    "ts": 1796670684000,
-    "url": "https://defyallchallenges.com/"
-  },
-  {
-    "id": "067366d28532ac7c",
-    "title": "Thank You HN: Six Years of Mathematics",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 02:46",
-    "ts": 1796669169000,
-    "url": "https://news.ycombinator.com/item?id=50798828"
-  },
-  {
-    "id": "86eb71a1d8c1e5ce",
-    "title": "Ask HN: Is learning a waste of time?",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 01:37",
-    "ts": 1796665056000,
-    "url": "https://news.ycombinator.com/item?id=50797973"
-  },
-  {
-    "id": "31c1d11634b678c5",
-    "title": "They are vibecoding in the field",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 01:00",
-    "ts": 1796662854000,
-    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
-  },
-  {
-    "id": "54e6ee77c4abefce",
-    "title": "Small acts of kindness matter more than you think (2023)",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 00:44",
-    "ts": 1796661874000,
-    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap"
-  },
-  {
-    "id": "d4327896f5ce6dfe",
-    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-07 23:39",
-    "ts": 1796657946000,
-    "url": "https://news.ycombinator.com/item?id=50796504"
-  },
-  {
-    "id": "97e21cfd9562272a",
-    "title": "Critical Vulnerability Chain in TeamViewer Clients",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-07 19:35",
-    "ts": 1796643317000,
-    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
-  },
-  {
-    "id": "18cd3fb0e4ddbd90",
-    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-    "summary": "20万用户验证、覆盖29省招录库",
-    "content": "20万用户验证、覆盖29省招录库",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-07 18:21",
-    "ts": 1796638878000,
-    "url": "https://www.qbitai.com/2026/12/515849.html"
-  },
-  {
-    "id": "727a34f2cac99f33",
-    "title": "派评 | 近期值得关注的 App",
-    "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
-    "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-07 18:13",
-    "ts": 1796638424000,
-    "url": "https://sspai.com/post/120157"
-  },
-  {
-    "id": "6fab677482aec20c",
-    "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-    "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-    "content": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-    "topics": [
-      "开源"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-07 17:22",
-    "ts": 1796635365000,
-    "url": "https://www.qbitai.com/2026/12/515845.html"
-  },
-  {
-    "id": "0df766f50b80b9ac",
-    "title": "评测，正在成为端侧AI的“最后一公里”",
-    "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-    "content": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-    "topics": [
-      "大模型",
-      "芯片算力"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-07 16:03",
-    "ts": 1796630619000,
-    "url": "https://www.qbitai.com/2026/12/515814.html"
-  },
-  {
-    "id": "68da3bcc441dd251",
-    "title": "工作多年后，还有必要再读一个硕士吗？",
-    "summary": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。查看全文",
-    "content": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-07 15:00",
-    "ts": 1796626815000,
-    "url": "https://sspai.com/post/120120"
-  },
-  {
-    "id": "a6231ca0de00846c",
-    "title": "LaunchOS：原生的启动台，给念旧的你",
-    "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。查看全文",
-    "content": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-07 10:32",
-    "ts": 1796610765000,
-    "url": "https://sspai.com/post/103701"
-  },
-  {
-    "id": "6eb8e07389651902",
-    "title": "Anonymous Lean proof of resolution of singularities",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-07 09:58",
-    "ts": 1796608738000,
-    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
   }
 ]
