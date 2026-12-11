@@ -1,5 +1,257 @@
 [
   {
+    "id": "d9e8503072e3327c",
+    "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 17:42",
+    "ts": 1796982148000,
+    "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/"
+  },
+  {
+    "id": "b3ebf859c394a2be",
+    "title": "Compromising Global Passport, Visa and Immigration Systems",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 16:17",
+    "ts": 1796977023000,
+    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+  },
+  {
+    "id": "b02f0e5cf18ded5f",
+    "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+    "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-11 15:00",
+    "ts": 1796972436000,
+    "url": "https://sspai.com/post/84834"
+  },
+  {
+    "id": "abb26cd63179f9f9",
+    "title": "How to Make Real Pixel Art Games with AI",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 14:19",
+    "ts": 1796969966000,
+    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai"
+  },
+  {
+    "id": "f41254cd83eb90ab",
+    "title": "Is your son an open source AI hacker?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "开源"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 13:00",
+    "ts": 1796965221000,
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+  },
+  {
+    "id": "d69cc4116886a287",
+    "title": "AI 时代，孩子还需要培养阅读能力吗？",
+    "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文",
+    "content": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-11 10:45",
+    "ts": 1796957151000,
+    "url": "https://sspai.com/post/118462"
+  },
+  {
+    "id": "eccf946fc529261f",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 10:39",
+    "ts": 1796956794000,
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+  },
+  {
+    "id": "a88e0d0936ae3245",
+    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 09:58",
+    "ts": 1796954315000,
+    "url": "https://twitter.com/echinaceous/status/2130878499208724658"
+  },
+  {
+    "id": "f25beb4a6ff859c3",
+    "title": "Pretraining data can play a large role in misalignment",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 09:42",
+    "ts": 1796953326000,
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+  },
+  {
+    "id": "6640d113efd91b4f",
+    "title": "派早报：小米推出多款新品等",
+    "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。查看全文",
+    "content": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-11 08:43",
+    "ts": 1796949794000,
+    "url": "https://sspai.com/post/120372"
+  },
+  {
+    "id": "0215f8809f34cf07",
+    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 07:32",
+    "ts": 1796945555000,
+    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html"
+  },
+  {
+    "id": "d96d8b73319b7490",
+    "title": "Bring back netbooks please",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 04:48",
+    "ts": 1796935723000,
+    "url": "https://jetgirl.art/bring-back-netbooks-please/"
+  },
+  {
+    "id": "0fb51feae6db0195",
+    "title": "Visualizing code helps a lot",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 04:24",
+    "ts": 1796934297000,
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot"
+  },
+  {
+    "id": "1fa63978211a00b4",
+    "title": "GitLab pushes a prompt injection to every instance",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 04:13",
+    "ts": 1796933586000,
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+  },
+  {
+    "id": "073a55148079dce8",
+    "title": "Attention really is all you need",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 04:01",
+    "ts": 1796932907000,
+    "url": "https://nickalexander.org/attention-really-is-all-you-need.html"
+  },
+  {
+    "id": "3f23e713a14f1993",
+    "title": "Evangelion UI",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 02:28",
+    "ts": 1796927333000,
+    "url": "https://www.ff.bio/ui/evangelion"
+  },
+  {
+    "id": "5c32d3a91dda80e6",
+    "title": "Gemini Transcribe 1",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-11 01:17",
+    "ts": 1796923054000,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  {
+    "id": "cb467c2709b1a232",
+    "title": "DeepSeek weighs $250B IPO, filing by February",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 19:40",
+    "ts": 1796902819000,
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+  },
+  {
+    "id": "0678e1e6b19df221",
+    "title": "New Danish social network Theta reaches 86k users in two days",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-10 19:14",
+    "ts": 1796901294000,
+    "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/"
+  },
+  {
+    "id": "d044094bf5722d0b",
+    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+    "summary": "激辩Agent时代",
+    "content": "激辩Agent时代",
+    "topics": [
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 18:39",
+    "ts": 1796899150000,
+    "url": "https://www.qbitai.com/2026/12/516410.html"
+  },
+  {
     "id": "88696557ccbeeff2",
     "title": "I'm funding my open source CMS with $300K",
     "summary": "Comments",
@@ -14,6 +266,60 @@
     "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc"
   },
   {
+    "id": "f3e7586f88e1a808",
+    "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+    "summary": "奖金和新股票也暂停了",
+    "content": "奖金和新股票也暂停了",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 17:09",
+    "ts": 1796893763000,
+    "url": "https://www.qbitai.com/2026/12/516403.html"
+  },
+  {
+    "id": "fd74f962158c4efe",
+    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+    "summary": "触觉训练数据暴涨近10倍",
+    "content": "触觉训练数据暴涨近10倍",
+    "topics": [
+      "大模型",
+      "开源"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 16:54",
+    "ts": 1796892879000,
+    "url": "https://www.qbitai.com/2026/12/516393.html"
+  },
+  {
+    "id": "2a7992acd143f0a2",
+    "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+    "content": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 15:23",
+    "ts": 1796887425000,
+    "url": "https://www.qbitai.com/2026/12/516330.html"
+  },
+  {
+    "id": "bc2b2ab52ee4e5b1",
+    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+    "content": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+    "topics": [
+      "产品发布",
+      "多模态"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 15:10",
+    "ts": 1796886613000,
+    "url": "https://www.qbitai.com/2026/12/516326.html"
+  },
+  {
     "id": "c581b66a0838e30e",
     "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
     "summary": "Comments",
@@ -26,6 +332,21 @@
     "url": "https://github.com/apple-aiml-research/ml-simplefold"
   },
   {
+    "id": "50b013b72fbd7caa",
+    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+    "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+    "content": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+    "topics": [
+      "大模型",
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 14:13",
+    "ts": 1796883201000,
+    "url": "https://www.qbitai.com/2026/12/516318.html"
+  },
+  {
     "id": "ded6e71c11a6b3d5",
     "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
     "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
@@ -36,6 +357,20 @@
     "publishedAt": "2026-12-10 14:10",
     "ts": 1796883009000,
     "url": "https://sspai.com/post/117393"
+  },
+  {
+    "id": "b7765fdc82d7719b",
+    "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+    "summary": "一句话，说给全世界听。",
+    "content": "一句话，说给全世界听。",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 14:07",
+    "ts": 1796882843000,
+    "url": "https://www.qbitai.com/2026/12/516312.html"
   },
   {
     "id": "dc3278902414a252",
@@ -74,6 +409,22 @@
     "publishedAt": "2026-12-10 12:24",
     "ts": 1796876675000,
     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+  },
+  {
+    "id": "534425dbad4f4bc1",
+    "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+    "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+    "content": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+    "topics": [
+      "大模型",
+      "机器人",
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-10 11:56",
+    "ts": 1796875001000,
+    "url": "https://www.qbitai.com/2026/12/516244.html"
   },
   {
     "id": "e592a5de2dbb4e95",
@@ -223,6 +574,18 @@
     "url": "https://weightspacelabs.ai/theta/"
   },
   {
+    "id": "b8e2a053de95c149",
+    "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-09 19:32",
+    "ts": 1796815927000,
+    "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec"
+  },
+  {
     "id": "079455330fb8d218",
     "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
     "summary": "技术闭环始终取决于核心业务场景。",
@@ -247,6 +610,18 @@
     "publishedAt": "2026-12-09 18:02",
     "ts": 1796810560000,
     "url": "https://www.qbitai.com/2026/12/516185.html"
+  },
+  {
+    "id": "7d8a393b1d315da2",
+    "title": "A tale of two production designs: Ramayana and Whalefall",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-09 17:57",
+    "ts": 1796810251000,
+    "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/"
   },
   {
     "id": "bb96d857b9d4a17e",
@@ -346,6 +721,18 @@
     "url": "https://www.qbitai.com/2026/12/516096.html"
   },
   {
+    "id": "3046ce721bebd967",
+    "title": "Tensordyne is making AI more efficient using logarithms",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-09 14:11",
+    "ts": 1796796704000,
+    "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more"
+  },
+  {
     "id": "d33281248edf3d8b",
     "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
     "summary": "Comments",
@@ -380,389 +767,5 @@
     "publishedAt": "2026-12-09 10:41",
     "ts": 1796784061000,
     "url": "https://sspai.com/post/120073"
-  },
-  {
-    "id": "66268af4b4f66b27",
-    "title": "千问创作上线HappyWan，首次生成限时免费",
-    "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-    "content": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-    "topics": [
-      "大模型",
-      "产品发布",
-      "多模态"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-09 10:36",
-    "ts": 1796783810000,
-    "url": "https://www.qbitai.com/2026/12/516091.html"
-  },
-  {
-    "id": "c309bf3984be73ae",
-    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 09:34",
-    "ts": 1796780073000,
-    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/"
-  },
-  {
-    "id": "8952831a2600dbc8",
-    "title": "GameStop exits its entire Bitcoin position at below purchase price",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 08:32",
-    "ts": 1796776334000,
-    "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
-  },
-  {
-    "id": "2384ed46b3be5c40",
-    "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-    "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文",
-    "content": "北京试点智驾专属车险，魅族发布魅蓝 30 等。 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-09 08:30",
-    "ts": 1796776259000,
-    "url": "https://sspai.com/post/120249"
-  },
-  {
-    "id": "822d43672cad8f7e",
-    "title": "After the Lead Detonation in Iowa",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 04:58",
-    "ts": 1796763512000,
-    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
-  },
-  {
-    "id": "93dba85b8cfaaf44",
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 04:39",
-    "ts": 1796762377000,
-    "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
-  },
-  {
-    "id": "c4d12c020c937e9f",
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "大模型"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 03:57",
-    "ts": 1796759850000,
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
-  },
-  {
-    "id": "35c58d1d62c1c865",
-    "title": "Vega",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 03:19",
-    "ts": 1796757550000,
-    "url": "https://www.nianticspatial.com/blog/vega"
-  },
-  {
-    "id": "6130e30c0c4d5575",
-    "title": "I am curious about the anti-AI motivations",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 02:25",
-    "ts": 1796754327000,
-    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
-  },
-  {
-    "id": "e57e32f7c1be4f9e",
-    "title": "Nano Banana 3",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 01:03",
-    "ts": 1796749435000,
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-  },
-  {
-    "id": "bb3d53942d34235a",
-    "title": "State of AI, 2026",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 01:00",
-    "ts": 1796749216000,
-    "url": "https://openrouter.ai/state-of-ai/2026"
-  },
-  {
-    "id": "11a77dd5a0e9f15f",
-    "title": "Life has seven secrets but I can only remember one at a time",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-09 00:36",
-    "ts": 1796747772000,
-    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can"
-  },
-  {
-    "id": "409f0cd55d9b0642",
-    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-    "summary": "把中国智算实战经验带向全球",
-    "content": "把中国智算实战经验带向全球",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 23:42",
-    "ts": 1796744569000,
-    "url": "https://www.qbitai.com/2026/12/516051.html"
-  },
-  {
-    "id": "137d5263da91226e",
-    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
-    "summary": "站到人与AI第一次交换意图的入口",
-    "content": "站到人与AI第一次交换意图的入口",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 23:31",
-    "ts": 1796743878000,
-    "url": "https://www.qbitai.com/2026/12/516032.html"
-  },
-  {
-    "id": "88d5387b9160d5d7",
-    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "大模型"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 22:48",
-    "ts": 1796741333000,
-    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-  },
-  {
-    "id": "c76ae3362f178d35",
-    "title": "Ask HN: I'm burned out",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 22:25",
-    "ts": 1796739902000,
-    "url": "https://news.ycombinator.com/item?id=50808749"
-  },
-  {
-    "id": "24eab362f55ae029",
-    "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 21:18",
-    "ts": 1796735935000,
-    "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
-  },
-  {
-    "id": "719fb748b2d4e567",
-    "title": "Local LLM development is here?",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "大模型"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 19:43",
-    "ts": 1796730209000,
-    "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-  },
-  {
-    "id": "71ac3d06f1d2bfdf",
-    "title": "倒计时1天！明天一起MEET2027！",
-    "summary": "就在明天，不见不散！",
-    "content": "就在明天，不见不散！",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 18:33",
-    "ts": 1796726006000,
-    "url": "https://www.qbitai.com/2026/12/515992.html"
-  },
-  {
-    "id": "860c2669e230f89a",
-    "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
-    "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
-    "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-08 17:00",
-    "ts": 1796720400000,
-    "url": "https://sspai.com/post/120201"
-  },
-  {
-    "id": "cd6cb2a7224503a9",
-    "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-    "summary": "守护从终端到边缘的核心数据资产",
-    "content": "守护从终端到边缘的核心数据资产",
-    "topics": [
-      "芯片算力"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 16:12",
-    "ts": 1796717541000,
-    "url": "https://www.qbitai.com/2026/12/515980.html"
-  },
-  {
-    "id": "b15230bb30d111dc",
-    "title": "我的 2026 年度好物",
-    "summary": "完美的商品并不存在。查看全文",
-    "content": "完美的商品并不存在。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-08 15:21",
-    "ts": 1796714488000,
-    "url": "https://sspai.com/post/120162"
-  },
-  {
-    "id": "aef20cff86f621a7",
-    "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 15:00",
-    "ts": 1796713238000,
-    "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
-  },
-  {
-    "id": "148bcaa6503c351d",
-    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-    "summary": "87美元搓出复杂3D大作",
-    "content": "87美元搓出复杂3D大作",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 13:59",
-    "ts": 1796709580000,
-    "url": "https://www.qbitai.com/2026/12/515954.html"
-  },
-  {
-    "id": "ddd3db91e11ae9e4",
-    "title": "The New Autodidacts",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 13:33",
-    "ts": 1796707990000,
-    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts"
-  },
-  {
-    "id": "fce582c516bd39e7",
-    "title": "Toaster – Turns whatever’s playing into live Strudel code",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-08 11:48",
-    "ts": 1796701709000,
-    "url": "https://toaster.locust.lol"
-  },
-  {
-    "id": "8e9d6cd611401712",
-    "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
-    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-    "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-    "topics": [
-      "研究论文"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-08 11:09",
-    "ts": 1796699387000,
-    "url": "https://sspai.com/post/120065"
-  },
-  {
-    "id": "c52c54c43db96660",
-    "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-    "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-    "content": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-    "topics": [
-      "芯片算力"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 10:58",
-    "ts": 1796698708000,
-    "url": "https://www.qbitai.com/2026/12/515936.html"
-  },
-  {
-    "id": "f1f8b4c564d8c99f",
-    "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-    "summary": "45秒直出、70个全模态参考",
-    "content": "45秒直出、70个全模态参考",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 10:51",
-    "ts": 1796698310000,
-    "url": "https://www.qbitai.com/2026/12/515917.html"
-  },
-  {
-    "id": "e0a193af4ecbb532",
-    "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-    "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-    "content": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-    "topics": [
-      "大模型",
-      "产品发布",
-      "多模态"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-08 10:50",
-    "ts": 1796698212000,
-    "url": "https://www.qbitai.com/2026/12/515914.html"
   }
 ]
