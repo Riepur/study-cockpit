@@ -1,5 +1,301 @@
 [
   {
+    "id": "09d7cfbf636a89bb",
+    "title": "Perplexity: The Browser in the Agent API",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "应用落地"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 23:13",
+    "ts": 1797347639000,
+    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+  },
+  {
+    "id": "fe9349305074e84b",
+    "title": "There's a difference between a programmer and vibecoder",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 23:02",
+    "ts": 1797346948000,
+    "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/"
+  },
+  {
+    "id": "a94d4a0b38aefdcc",
+    "title": "This Weight Does Not Spark Joy",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 22:54",
+    "ts": 1797346442000,
+    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"
+  },
+  {
+    "id": "7049e2b368d2290f",
+    "title": "Principles of Loop Engineering",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 19:35",
+    "ts": 1797334541000,
+    "url": "https://jonathannen.com/principles-of-loop-engineering/"
+  },
+  {
+    "id": "225e343e48851dea",
+    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 19:12",
+    "ts": 1797333149000,
+    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/"
+  },
+  {
+    "id": "a5cf18068f83811d",
+    "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+    "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+    "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-15 17:03",
+    "ts": 1797325380000,
+    "url": "https://sspai.com/post/120727"
+  },
+  {
+    "id": "6052bed3da327fa7",
+    "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+    "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...查看全文",
+    "content": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ... 查看全文",
+    "topics": [
+      "产品发布",
+      "应用落地"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-15 15:37",
+    "ts": 1797320265000,
+    "url": "https://sspai.com/post/120587"
+  },
+  {
+    "id": "e896343300284a62",
+    "title": "这个跨年夜，来贵阳和科技一起过节",
+    "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...查看全文",
+    "content": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-15 11:57",
+    "ts": 1797307038000,
+    "url": "https://sspai.com/post/120730"
+  },
+  {
+    "id": "c0c8056ef389cb12",
+    "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+    "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。查看全文",
+    "content": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-15 10:45",
+    "ts": 1797302702000,
+    "url": "https://sspai.com/post/118404"
+  },
+  {
+    "id": "63400dc6d7e5ca3a",
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 09:44",
+    "ts": 1797299050000,
+    "url": "https://taggart-tech.com/edge/"
+  },
+  {
+    "id": "ae819e39d3f5f3a2",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 08:41",
+    "ts": 1797295310000,
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+  },
+  {
+    "id": "246861557c95b89c",
+    "title": "派早报：vivo 发布 vivo S70 系列新机等",
+    "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ...查看全文",
+    "content": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ... 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-15 08:20",
+    "ts": 1797294030000,
+    "url": "https://sspai.com/post/120722"
+  },
+  {
+    "id": "ecfcf8a89c3931f9",
+    "title": "Unauthorized access to the information system of France's Ministry of Finance",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 05:12",
+    "ts": 1797282753000,
+    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/"
+  },
+  {
+    "id": "a93e48f134112a98",
+    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 04:43",
+    "ts": 1797281001000,
+    "url": "https://github.com/ds-kimi/keytremor"
+  },
+  {
+    "id": "f82cca77255a2bd9",
+    "title": "Technical Review at Oxide",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 03:25",
+    "ts": 1797276333000,
+    "url": "https://rfd.shared.oxide.computer/rfd/0801"
+  },
+  {
+    "id": "a05cb07b4c061c31",
+    "title": "Skydive",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 03:02",
+    "ts": 1797274964000,
+    "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+    "id": "02e057cfc93d0ca7",
+    "title": "No home",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 02:15",
+    "ts": 1797272113000,
+    "url": "https://ethanmarcotte.com/wrote/no-home/"
+  },
+  {
+    "id": "b9456b2e0643cb41",
+    "title": "Gemini Agent",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型",
+      "应用落地"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-15 01:12",
+    "ts": 1797268351000,
+    "url": "https://gemini.google/overview/agent/"
+  },
+  {
+    "id": "e10e49d05efc2763",
+    "title": "HashiCorp HCP Terraform is still down after the weekend",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-14 20:58",
+    "ts": 1797253139000,
+    "url": "https://status.hashicorp.com"
+  },
+  {
+    "id": "1f8e1fd86fa05393",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-14 20:40",
+    "ts": 1797252017000,
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+  },
+  {
+    "id": "510fe89099c7379f",
+    "title": "派评 | 近期值得关注的 App",
+    "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文",
+    "content": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-14 17:40",
+    "ts": 1797241250000,
+    "url": "https://sspai.com/post/120675"
+  },
+  {
+    "id": "453b492768eea5c7",
+    "title": "Polish Diacritics: How To?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-14 17:21",
+    "ts": 1797240061000,
+    "url": "https://www.twardoch.com/download/polishhowto/index.html"
+  },
+  {
+    "id": "11dd55c505936700",
+    "title": "2万+大学生涌入CANN开源社区搞开发",
+    "summary": "调库侠的尽头是手搓算子",
+    "content": "调库侠的尽头是手搓算子",
+    "topics": [
+      "开源"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 16:29",
+    "ts": 1797236965000,
+    "url": "https://www.qbitai.com/2026/12/517230.html"
+  },
+  {
     "id": "b8cb6ded27d5718d",
     "title": "An Update from Woolworths Group",
     "summary": "Comments",
@@ -24,6 +320,132 @@
     "publishedAt": "2026-12-14 16:12",
     "ts": 1797235966000,
     "url": "https://sspai.com/post/120661"
+  },
+  {
+    "id": "4ba7dcad9a360694",
+    "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+    "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+    "content": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 15:38",
+    "ts": 1797233900000,
+    "url": "https://www.qbitai.com/2026/12/517224.html"
+  },
+  {
+    "id": "69ddf4feaed96b04",
+    "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+    "summary": "“智效比”是模型落地的关键",
+    "content": "“智效比”是模型落地的关键",
+    "topics": [
+      "大模型",
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 15:28",
+    "ts": 1797233309000,
+    "url": "https://www.qbitai.com/2026/12/517194.html"
+  },
+  {
+    "id": "52a6a55f3e7f3dfb",
+    "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+    "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+    "content": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+    "topics": [
+      "融资收购"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 15:27",
+    "ts": 1797233270000,
+    "url": "https://www.qbitai.com/2026/12/517193.html"
+  },
+  {
+    "id": "11aceda92baeac1b",
+    "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+    "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+    "content": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 15:20",
+    "ts": 1797232858000,
+    "url": "https://www.qbitai.com/2026/12/517161.html"
+  },
+  {
+    "id": "cc5dbc318dccc4bd",
+    "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+    "summary": "Infra要从GPU Maxxing转向Token Maxxing",
+    "content": "Infra要从GPU Maxxing转向Token Maxxing",
+    "topics": [
+      "大模型",
+      "芯片算力"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 15:10",
+    "ts": 1797232212000,
+    "url": "https://www.qbitai.com/2026/12/517135.html"
+  },
+  {
+    "id": "c0fa7d4919a225e3",
+    "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+    "summary": "告别Session牢笼",
+    "content": "告别Session牢笼",
+    "topics": [
+      "产品发布",
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 14:40",
+    "ts": 1797230407000,
+    "url": "https://www.qbitai.com/2026/12/517110.html"
+  },
+  {
+    "id": "c51b35ee98f31eb4",
+    "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+    "summary": "新车国内直接挂“尊界”标",
+    "content": "新车国内直接挂“尊界”标",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 14:10",
+    "ts": 1797228651000,
+    "url": "https://www.qbitai.com/2026/12/517059.html"
+  },
+  {
+    "id": "0eb8aa2a1fdf5969",
+    "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+    "summary": "让Agent主动适应人的习惯",
+    "content": "让Agent主动适应人的习惯",
+    "topics": [
+      "多模态",
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 12:51",
+    "ts": 1797223909000,
+    "url": "https://www.qbitai.com/2026/12/517036.html"
+  },
+  {
+    "id": "e1e4d90136ed36e6",
+    "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+    "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
+    "content": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-14 12:36",
+    "ts": 1797222992000,
+    "url": "https://www.qbitai.com/2026/12/517024.html"
   },
   {
     "id": "601ccd8095493d54",
@@ -352,405 +774,5 @@
     "publishedAt": "2026-12-13 11:53",
     "ts": 1797134006000,
     "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
-  },
-  {
-    "id": "0c4ee0a0049af043",
-    "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
-    "summary": "奥特曼：OpenAI彻底回来了",
-    "content": "奥特曼：OpenAI彻底回来了",
-    "topics": [
-      "大模型",
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-13 11:52",
-    "ts": 1797133926000,
-    "url": "https://www.qbitai.com/2026/12/516739.html"
-  },
-  {
-    "id": "e498a05c2424a65b",
-    "title": "SSH-only operating system for the Macintosh SE",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 11:11",
-    "ts": 1797131506000,
-    "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"
-  },
-  {
-    "id": "8993ac0940eae8fe",
-    "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
-    "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文",
-    "content": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？ 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-13 10:48",
-    "ts": 1797130126000,
-    "url": "https://sspai.com/post/118271"
-  },
-  {
-    "id": "0cbc633c77819e58",
-    "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 09:03",
-    "ts": 1797123809000,
-    "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
-  },
-  {
-    "id": "40e34f264d166ccd",
-    "title": "Installing PWA just became way easier",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 08:21",
-    "ts": 1797121300000,
-    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
-  },
-  {
-    "id": "6a77f46806fe92d1",
-    "title": "Why JRR Tolkien never goes out of date",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 07:24",
-    "ts": 1797117898000,
-    "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"
-  },
-  {
-    "id": "05e71a1c0e213c28",
-    "title": "The extended Riemann hypothesis",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 06:48",
-    "ts": 1797115726000,
-    "url": "https://math.mit.edu/~drew/erh/"
-  },
-  {
-    "id": "2ad653dffea3c8f4",
-    "title": "I found re-used images in Alzheimer's papers",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 05:44",
-    "ts": 1797111888000,
-    "url": "https://science.caseyhandmer.com/alzheimers/"
-  },
-  {
-    "id": "42116994348513f6",
-    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 05:18",
-    "ts": 1797110318000,
-    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-  },
-  {
-    "id": "258eb225db681dca",
-    "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 05:13",
-    "ts": 1797109984000,
-    "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/"
-  },
-  {
-    "id": "dd8257127485ce29",
-    "title": "Cat Petting Simulator",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 04:19",
-    "ts": 1797106767000,
-    "url": "https://pet-the-cat.pages.dev/"
-  },
-  {
-    "id": "672f85fba0411bbb",
-    "title": "The abc conjecture [pdf]",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 02:11",
-    "ts": 1797099074000,
-    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
-  },
-  {
-    "id": "3b0b58cb76cb03d0",
-    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 01:42",
-    "ts": 1797097367000,
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
-  },
-  {
-    "id": "b802c9540d925066",
-    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-13 01:02",
-    "ts": 1797094970000,
-    "url": "https://github.com/McFredward/TableTop-Beamer"
-  },
-  {
-    "id": "302e6d368ae8256b",
-    "title": "Ask HN: What are your favorite niche books?",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 22:19",
-    "ts": 1797085154000,
-    "url": "https://news.ycombinator.com/item?id=50865757"
-  },
-  {
-    "id": "ef96342479b0f9bf",
-    "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 18:20",
-    "ts": 1797070818000,
-    "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/"
-  },
-  {
-    "id": "eaae64db614ec155",
-    "title": "One-shot fifteen minute game creation as an AI benchmark",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "研究论文"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 18:19",
-    "ts": 1797070740000,
-    "url": "https://news.ycombinator.com/item?id=50864361"
-  },
-  {
-    "id": "f7bc131bccf769e5",
-    "title": "如何看待可穿戴设备给出的健康建议？",
-    "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文 本文为会员文章，出自《单篇文章》，订阅后可阅读全文。",
-    "content": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-12 15:53",
-    "ts": 1797062034000,
-    "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices"
-  },
-  {
-    "id": "184f8807af6762bf",
-    "title": "Qwen-SVG离大谱，连声音都能Coding了",
-    "summary": "纯代码Coding出有声视频",
-    "content": "纯代码Coding出有声视频",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-12 14:51",
-    "ts": 1797058270000,
-    "url": "https://www.qbitai.com/2026/12/516721.html"
-  },
-  {
-    "id": "e1ef4f5d509ec070",
-    "title": "2026 全球主流 AI 大模型实测盘点",
-    "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？查看全文",
-    "content": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
-    "topics": [
-      "大模型"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-12 14:40",
-    "ts": 1797057634000,
-    "url": "https://sspai.com/post/120297"
-  },
-  {
-    "id": "d59d804c32f9a513",
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 14:09",
-    "ts": 1797055761000,
-    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
-  },
-  {
-    "id": "3127d518d31238ad",
-    "title": "Notes on the TRACE Act",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 13:16",
-    "ts": 1797052614000,
-    "url": "https://neilmacintyre.com/posts/trace-act/"
-  },
-  {
-    "id": "1f0b40ac3e39a2d6",
-    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-    "summary": "机器人必须及时应对变化",
-    "content": "机器人必须及时应对变化",
-    "topics": [
-      "大模型",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-12 12:21",
-    "ts": 1797049303000,
-    "url": "https://www.qbitai.com/2026/12/516713.html"
-  },
-  {
-    "id": "9615094b8e1405b0",
-    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-    "content": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-12 10:52",
-    "ts": 1797043940000,
-    "url": "https://www.qbitai.com/2026/12/516705.html"
-  },
-  {
-    "id": "b9e4a669246de902",
-    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-    "summary": "把自家生态整闭环了…",
-    "content": "把自家生态整闭环了…",
-    "topics": [
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-12 10:40",
-    "ts": 1797043224000,
-    "url": "https://www.qbitai.com/2026/12/516677.html"
-  },
-  {
-    "id": "c92fdd8effabdc13",
-    "title": "How Diplomats See the World",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 09:09",
-    "ts": 1797037744000,
-    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
-  },
-  {
-    "id": "4e24ea4dfd36fc27",
-    "title": "What's new in TensorFlow 2.22",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 07:26",
-    "ts": 1797031567000,
-    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
-  },
-  {
-    "id": "8d786372dc1e55a0",
-    "title": "Cosmopolitan v5.0",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 07:10",
-    "ts": 1797030641000,
-    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
-  },
-  {
-    "id": "6d7f393f599af4d4",
-    "title": "Detecting unreported random number generation in scientific papers",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 05:40",
-    "ts": 1797025253000,
-    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
-  },
-  {
-    "id": "9902f375a52b3454",
-    "title": "Portable Markdown – A PDF Alternative",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 05:32",
-    "ts": 1797024776000,
-    "url": "https://portablemarkdown.com"
-  },
-  {
-    "id": "35e0ca56538e2645",
-    "title": "A kind thing more people should do",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 05:23",
-    "ts": 1797024204000,
-    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/"
-  },
-  {
-    "id": "622c21d527f954ad",
-    "title": "GPT-6.3 Astra",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "大模型"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-12 02:57",
-    "ts": 1797015468000,
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
   }
 ]
