@@ -1,5 +1,426 @@
 [
   {
+    "id": "1f2a872a86babf6f",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 08:28",
+    "ts": 1797985683000,
+    "url": "https://news.ycombinator.com/item?id=51016411"
+  },
+  {
+    "id": "e94d906ce9ca3463",
+    "title": "派早报：《塞尔达传说》真人电影预告公布等",
+    "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。查看全文",
+    "content": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-23 08:18",
+    "ts": 1797985123000,
+    "url": "https://sspai.com/post/121293"
+  },
+  {
+    "id": "83d58393e4d9c997",
+    "title": "What made Bell Labs special? (2012) [pdf]",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 08:16",
+    "ts": 1797984992000,
+    "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf"
+  },
+  {
+    "id": "b3db24d3d3684437",
+    "title": "A woman who mapped the moon",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 08:08",
+    "ts": 1797984486000,
+    "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/"
+  },
+  {
+    "id": "e161351a57f5bf32",
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "summary": "“已经一年没手写代码了”",
+    "content": "“已经一年没手写代码了”",
+    "topics": [
+      "大模型"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-23 08:07",
+    "ts": 1797984471000,
+    "url": "https://www.qbitai.com/2026/12/518900.html"
+  },
+  {
+    "id": "c5d2bc958a30dff1",
+    "title": "I love you, William Morris",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 08:06",
+    "ts": 1797984412000,
+    "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris"
+  },
+  {
+    "id": "38b445db8562cd98",
+    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+    "summary": "目标将入轨成本打下99%",
+    "content": "目标将入轨成本打下99%",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-23 07:38",
+    "ts": 1797982727000,
+    "url": "https://www.qbitai.com/2026/12/518892.html"
+  },
+  {
+    "id": "bb9f69ed0fd298b9",
+    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 06:48",
+    "ts": 1797979704000,
+    "url": "https://tellviolet.com/"
+  },
+  {
+    "id": "589d91e60ecd1eb6",
+    "title": "An update on OpenAI's approach to safety cases",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 06:40",
+    "ts": 1797979246000,
+    "url": "https://openai.com/index/openai-safety-cases-update/"
+  },
+  {
+    "id": "0a7c00abd1b2ad8b",
+    "title": "Forgejo source repository compromised by disgruntled contributor",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 06:36",
+    "ts": 1797978968000,
+    "url": "https://social.anoxinon.de/@Codeberg/117831508891479730"
+  },
+  {
+    "id": "a6e8715b58228c3d",
+    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 06:02",
+    "ts": 1797976953000,
+    "url": "https://mistral.ai/pricing/"
+  },
+  {
+    "id": "67e083b83ce1e591",
+    "title": "BOOX Picco",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 05:37",
+    "ts": 1797975424000,
+    "url": "https://shop.boox.com/products/picco"
+  },
+  {
+    "id": "c38f326ed670140c",
+    "title": "The Blood programming language",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 04:37",
+    "ts": 1797971855000,
+    "url": "https://github.com/anomalyco/blood"
+  },
+  {
+    "id": "7110e2e5b7413e7e",
+    "title": "OpenRouter Introduces \"Verified ZDR\"",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 04:33",
+    "ts": 1797971611000,
+    "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+  },
+  {
+    "id": "cb810989b9de80d5",
+    "title": "Anthropic's Crypto-Notes",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 03:56",
+    "ts": 1797969389000,
+    "url": "https://github.com/anthropics/crypto-notes"
+  },
+  {
+    "id": "5bc965fbf3e54946",
+    "title": "Google got Gemini back to the frontier",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 03:47",
+    "ts": 1797968855000,
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  {
+    "id": "4016960f435fec89",
+    "title": "Starship Caught",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 03:46",
+    "ts": 1797968786000,
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+  },
+  {
+    "id": "cec3d1baed062eae",
+    "title": "Tell HN: Upvote interesting stories on /newest",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-23 00:16",
+    "ts": 1797956161000,
+    "url": "https://news.ycombinator.com/item?id=51008888"
+  },
+  {
+    "id": "5ac4b853eee3b163",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-22 23:58",
+    "ts": 1797955089000,
+    "url": "https://mistral.ai/news/mistral-discovery/"
+  },
+  {
+    "id": "d2600c5dfa98ea76",
+    "title": "Ask HN: Best book you read in 2026?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-22 23:24",
+    "ts": 1797953093000,
+    "url": "https://news.ycombinator.com/item?id=51008021"
+  },
+  {
+    "id": "78cdae99956ccadf",
+    "title": "Endometriosis: A cancer-like phenomenon",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-22 22:08",
+    "ts": 1797948505000,
+    "url": "https://www.intechopen.com/chapters/1241764"
+  },
+  {
+    "id": "32f097ffb203a334",
+    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+    "summary": "允悲！",
+    "content": "允悲！",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 22:06",
+    "ts": 1797948386000,
+    "url": "https://www.qbitai.com/2026/12/518871.html"
+  },
+  {
+    "id": "e90cc7a92e91ffe9",
+    "title": "Linux on Apple Silicon M1-M6",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "产品发布"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-22 21:38",
+    "ts": 1797946706000,
+    "url": "https://aurorasilicon.org/"
+  },
+  {
+    "id": "85451de35d0b6720",
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [
+      "产品发布",
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 20:54",
+    "ts": 1797944087000,
+    "url": "https://www.qbitai.com/2026/12/518852.html"
+  },
+  {
+    "id": "7f4587aef4ed9595",
+    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+    "summary": "WALL-B具身通用模型撑起复杂任务",
+    "content": "WALL-B具身通用模型撑起复杂任务",
+    "topics": [
+      "大模型",
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 19:40",
+    "ts": 1797939654000,
+    "url": "https://www.qbitai.com/2026/12/518834.html"
+  },
+  {
+    "id": "73f982d56e579379",
+    "title": "腾势Z9S预售，迪迪虾也要上车了",
+    "summary": "纯电续航1100km",
+    "content": "纯电续航1100km",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 17:50",
+    "ts": 1797933034000,
+    "url": "https://www.qbitai.com/2026/12/518830.html"
+  },
+  {
+    "id": "007dd78c5bbba2f6",
+    "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+    "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+    "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-22 17:03",
+    "ts": 1797930180000,
+    "url": "https://sspai.com/post/121233"
+  },
+  {
+    "id": "0f779ebb0b2e7382",
+    "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+    "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。查看全文",
+    "content": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+    "topics": [
+      "大模型",
+      "产品发布"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-22 14:31",
+    "ts": 1797921083000,
+    "url": "https://sspai.com/post/120416"
+  },
+  {
+    "id": "d79d153617dcb580",
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+    "content": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+    "topics": [
+      "大模型",
+      "产品发布",
+      "研究论文"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 14:31",
+    "ts": 1797921075000,
+    "url": "https://www.qbitai.com/2026/12/518786.html"
+  },
+  {
+    "id": "74df241bfec1243f",
+    "title": "5系报价跌破23万？！宝马降价降出热搜了",
+    "summary": "宝马紧急回应",
+    "content": "宝马紧急回应",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 14:18",
+    "ts": 1797920317000,
+    "url": "https://www.qbitai.com/2026/12/518770.html"
+  },
+  {
+    "id": "91dad0b463e1fb54",
+    "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+    "summary": "Token 用得起，也用得放心",
+    "content": "Token 用得起，也用得放心",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 13:49",
+    "ts": 1797918571000,
+    "url": "https://www.qbitai.com/2026/12/518764.html"
+  },
+  {
+    "id": "eaefc8db30cc3743",
+    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+    "summary": "本来只是查个小漏洞，结果一路追到了1996年",
+    "content": "本来只是查个小漏洞，结果一路追到了1996年",
+    "topics": [],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-22 13:18",
+    "ts": 1797916691000,
+    "url": "https://www.qbitai.com/2026/12/518752.html"
+  },
+  {
+    "id": "13109c7fa07cc23e",
+    "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+    "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？查看全文",
+    "content": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+    "topics": [
+      "开源"
+    ],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-22 11:04",
+    "ts": 1797908649000,
+    "url": "https://sspai.com/post/121051"
+  },
+  {
     "id": "139e0500aea2892f",
     "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
     "summary": "Comments",
@@ -129,6 +550,18 @@
     "publishedAt": "2026-12-22 06:56",
     "ts": 1797893771000,
     "url": "https://iacr.org/policy/ai_statement.html"
+  },
+  {
+    "id": "a1a229d1a96d94bd",
+    "title": "New York governor vetoes threat to the open web",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-22 06:11",
+    "ts": 1797891096000,
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
   },
   {
     "id": "5b4a6bc07f51d87c",
@@ -334,458 +767,5 @@
     "publishedAt": "2026-12-21 17:29",
     "ts": 1797845373000,
     "url": "https://sspai.com/post/121178"
-  },
-  {
-    "id": "c195794ec2ebc29b",
-    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 16:55",
-    "ts": 1797843301000,
-    "url": "https://sparcero.com/apis/eu-uk-exchanges/"
-  },
-  {
-    "id": "56789aa3577013db",
-    "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
-    "summary": "行业首个RUA实时动态操作评测基准",
-    "content": "行业首个RUA实时动态操作评测基准",
-    "topics": [
-      "开源",
-      "研究论文",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-21 16:34",
-    "ts": 1797842099000,
-    "url": "https://www.qbitai.com/2026/12/518311.html"
-  },
-  {
-    "id": "4ea0a63fbc76b2c1",
-    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
-    "summary": "五款Agent中仅一款通过率超50%",
-    "content": "五款Agent中仅一款通过率超50%",
-    "topics": [
-      "大模型",
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-21 16:12",
-    "ts": 1797840770000,
-    "url": "https://www.qbitai.com/2026/12/518294.html"
-  },
-  {
-    "id": "601c32b4b52168ae",
-    "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
-    "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-    "content": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-21 14:57",
-    "ts": 1797836253000,
-    "url": "https://sspai.com/post/120733"
-  },
-  {
-    "id": "bd2eec677e2c21b8",
-    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
-    "summary": "把“人机共生社会”装进一个手机App",
-    "content": "把“人机共生社会”装进一个手机App",
-    "topics": [
-      "大模型",
-      "产品发布",
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-21 14:39",
-    "ts": 1797835161000,
-    "url": "https://www.qbitai.com/2026/12/518289.html"
-  },
-  {
-    "id": "fb685dd0a0f6301a",
-    "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-    "summary": "（该来源未提供摘要）",
-    "content": "",
-    "topics": [
-      "芯片算力",
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-21 12:16",
-    "ts": 1797826595000,
-    "url": "https://www.qbitai.com/2026/12/518286.html"
-  },
-  {
-    "id": "5bb26732634559df",
-    "title": "一起盘算盘算，2026 到底哪家盘划算？",
-    "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文",
-    "content": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-21 11:30",
-    "ts": 1797823800000,
-    "url": "https://sspai.com/post/121117"
-  },
-  {
-    "id": "6c4863a4eb9bcbdd",
-    "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
-    "summary": "蔚来再立3年内Flag",
-    "content": "蔚来再立3年内Flag",
-    "topics": [],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-21 09:00",
-    "ts": 1797814819000,
-    "url": "https://www.qbitai.com/2026/12/518279.html"
-  },
-  {
-    "id": "347baf0a7e17092b",
-    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 07:18",
-    "ts": 1797808717000,
-    "url": "https://www.petervijeh.com/projects/hacks-and-outages"
-  },
-  {
-    "id": "c5f42d757978ef91",
-    "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-    "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数…",
-    "content": "Anthropic 宣布扩大 Claude 安全限制\n尊界制动踏板支架断裂事件通报调查结果，厂商启动召回\nOpenAI 融资受阻\n谷歌限制未登录用户查看前三页搜索结果\n1Password 被假面试者植入恶意代码导致数据泄漏\n苹果对中国大陆账号换区施加频率限制\n看看就行的简讯\n少数派的近期动态\n你可能错过的好文章\n查看全文",
-    "topics": [
-      "大模型",
-      "融资收购"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-21 07:11",
-    "ts": 1797808300000,
-    "url": "https://sspai.com/post/121121"
-  },
-  {
-    "id": "0701b6365593a13f",
-    "title": "Mixture-of-Loops Transformer",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 06:37",
-    "ts": 1797806223000,
-    "url": "https://arxiv.org/abs/2611.34923"
-  },
-  {
-    "id": "80a7b044b091d04d",
-    "title": "Iskierka – programming language for synthetic data generation",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 04:53",
-    "ts": 1797799991000,
-    "url": "https://github.com/wojfil/iskierka"
-  },
-  {
-    "id": "a0e914825c36ed11",
-    "title": "I got a live feed of everyone's Gemini chat titles",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "大模型"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 03:52",
-    "ts": 1797796325000,
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
-  },
-  {
-    "id": "dc955f0de454f473",
-    "title": "3FS: High Performance Distributed Filesystem",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 02:22",
-    "ts": 1797790976000,
-    "url": "https://github.com/deepseek-ai/3fs"
-  },
-  {
-    "id": "bc8a75898d9a6bd9",
-    "title": "A 17 year old macOS bug",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 02:11",
-    "ts": 1797790276000,
-    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
-  },
-  {
-    "id": "ee019a4af33837cc",
-    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 01:54",
-    "ts": 1797789264000,
-    "url": "https://luxir.org/"
-  },
-  {
-    "id": "476b9539a9558b53",
-    "title": "Lode Runner 2099 (now with online vs/coop play)",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-21 01:41",
-    "ts": 1797788503000,
-    "url": "https://loderunner2099.techpique.com"
-  },
-  {
-    "id": "ea9b65c77c6b5596",
-    "title": "Ask HN: What are your predictions for 2027?",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 23:06",
-    "ts": 1797779161000,
-    "url": "https://news.ycombinator.com/item?id=50977627"
-  },
-  {
-    "id": "7308d39b64270492",
-    "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-    "summary": "模型与硬件的协同边界，正在被重新定义",
-    "content": "模型与硬件的协同边界，正在被重新定义",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 21:21",
-    "ts": 1797772875000,
-    "url": "https://www.qbitai.com/2026/12/518200.html"
-  },
-  {
-    "id": "47b58e0c3f21188b",
-    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-    "summary": "从算得更少转向硬件代价最小",
-    "content": "从算得更少转向硬件代价最小",
-    "topics": [
-      "开源"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 21:10",
-    "ts": 1797772209000,
-    "url": "https://www.qbitai.com/2026/12/518186.html"
-  },
-  {
-    "id": "4c58e7cfdac9c8ea",
-    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-    "summary": "俄罗斯方块专治顶级AI",
-    "content": "俄罗斯方块专治顶级AI",
-    "topics": [
-      "大模型"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 20:53",
-    "ts": 1797771221000,
-    "url": "https://www.qbitai.com/2026/12/518072.html"
-  },
-  {
-    "id": "73c90c7e7fe94aaa",
-    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-    "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-    "content": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-    "topics": [
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 20:47",
-    "ts": 1797770862000,
-    "url": "https://www.qbitai.com/2026/12/518024.html"
-  },
-  {
-    "id": "293a93e68933a7aa",
-    "title": "Block Anthropic traffic from your websites",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 20:37",
-    "ts": 1797770243000,
-    "url": "https://github.com/LEXUGE/robotic"
-  },
-  {
-    "id": "4bf78a3d9943bbc8",
-    "title": "40C3 – Schedule Calendar",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 18:20",
-    "ts": 1797762000000,
-    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/"
-  },
-  {
-    "id": "d8bb5bc31996eba1",
-    "title": "Show HN: A web browser for going down rabbit holes",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 17:50",
-    "ts": 1797760206000,
-    "url": "https://news.ycombinator.com/item?id=50975131"
-  },
-  {
-    "id": "da86a67d4c643a83",
-    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-    "summary": "科学大模型正在突破人类感知极限",
-    "content": "科学大模型正在突破人类感知极限",
-    "topics": [
-      "大模型",
-      "研究论文",
-      "多模态"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 17:23",
-    "ts": 1797758638000,
-    "url": "https://www.qbitai.com/2026/12/518027.html"
-  },
-  {
-    "id": "c172c44b4b773691",
-    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-    "summary": "一方客厅养一方机器人，专治买完吃灰",
-    "content": "一方客厅养一方机器人，专治买完吃灰",
-    "topics": [
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 17:19",
-    "ts": 1797758399000,
-    "url": "https://www.qbitai.com/2026/12/518025.html"
-  },
-  {
-    "id": "6d89e8592c1df816",
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 15:48",
-    "ts": 1797752929000,
-    "url": "https://colinhacks.com/essays/typescript-content-mappers"
-  },
-  {
-    "id": "44d8c45066a30e03",
-    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-    "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-    "content": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-    "topics": [
-      "开源",
-      "研究论文",
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 15:11",
-    "ts": 1797750706000,
-    "url": "https://www.qbitai.com/2026/12/518022.html"
-  },
-  {
-    "id": "725d67044b60d3af",
-    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-    "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-    "content": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-    "topics": [
-      "产品发布",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 15:04",
-    "ts": 1797750265000,
-    "url": "https://www.qbitai.com/2026/12/518015.html"
-  },
-  {
-    "id": "19cf8512cb231d37",
-    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-    "summary": "A社禁止外人用Claude研究预训练，自家模型却不受限",
-    "content": "A社禁止外人用Claude研究预训练，自家模型却不受限",
-    "topics": [
-      "大模型",
-      "研究论文"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-20 15:02",
-    "ts": 1797750156000,
-    "url": "https://www.qbitai.com/2026/12/518018.html"
-  },
-  {
-    "id": "7bbd39d1de256f50",
-    "title": "Don't Pay Claude API Rates",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "大模型"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 06:47",
-    "ts": 1797720427000,
-    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-  },
-  {
-    "id": "7517a8673365ec6c",
-    "title": "SSHush – a policy-aware SSH agent",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 06:27",
-    "ts": 1797719277000,
-    "url": "https://sshu.sh/"
-  },
-  {
-    "id": "a5e5c82e37cf44f6",
-    "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-20 04:49",
-    "ts": 1797713385000,
-    "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/"
   }
 ]
