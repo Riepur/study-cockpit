@@ -1,5 +1,305 @@
 [
   {
+    "id": "f576300f0d24c229",
+    "title": "Interesting Research from 1926",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 09:27",
+    "ts": 1798766831000,
+    "url": "https://bcmullins.github.io/research-from-1926/"
+  },
+  {
+    "id": "89d21443e7e23346",
+    "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 09:22",
+    "ts": 1798766558000,
+    "url": "https://opengamemaster.com/"
+  },
+  {
+    "id": "fa35ced1d3e0e8e6",
+    "title": "AI isn't out of control. Its CEOs are",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 09:20",
+    "ts": 1798766418000,
+    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are"
+  },
+  {
+    "id": "5db1d955316fb216",
+    "title": "Wriston, Havelock, and the Return of Orality",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 08:47",
+    "ts": 1798764428000,
+    "url": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of"
+  },
+  {
+    "id": "e1352b931355d184",
+    "title": "The $25B Eigenvector [pdf]",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 08:33",
+    "ts": 1798763629000,
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf"
+  },
+  {
+    "id": "194a1846cd6addaa",
+    "title": "What Do People Do All Day?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 07:45",
+    "ts": 1798760718000,
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/"
+  },
+  {
+    "id": "3c8da843a2a499da",
+    "title": "Grok 5 and River-1-Base",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 07:40",
+    "ts": 1798760431000,
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+  },
+  {
+    "id": "1047a7a43b5ef3f0",
+    "title": "Plaud – Cybersecurity Incident",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 07:32",
+    "ts": 1798759925000,
+    "url": "https://security.plaud.ai/notice"
+  },
+  {
+    "id": "3928909d088f65ca",
+    "title": "Firecracker for macOS",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 07:20",
+    "ts": 1798759207000,
+    "url": "https://github.com/exoharness/firecracker-macos"
+  },
+  {
+    "id": "4c6ab9431c9c4c52",
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 06:33",
+    "ts": 1798756382000,
+    "url": "https://news.ycombinator.com/item?id=51139671"
+  },
+  {
+    "id": "0919f6cffa22003e",
+    "title": "Open Problems in History",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 06:28",
+    "ts": 1798756114000,
+    "url": "https://historyproblems.com/about"
+  },
+  {
+    "id": "1e5e08c433792d20",
+    "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 06:13",
+    "ts": 1798755184000,
+    "url": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/"
+  },
+  {
+    "id": "d80a30cbf72e06e4",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 06:05",
+    "ts": 1798754710000,
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+  },
+  {
+    "id": "a9aeabbf6af6f53f",
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 06:05",
+    "ts": 1798754700000,
+    "url": "https://news.ycombinator.com/item?id=51139409"
+  },
+  {
+    "id": "faa72d34b0804c61",
+    "title": "Fil-C Forks",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 05:41",
+    "ts": 1798753293000,
+    "url": "https://fil-c.org/forks"
+  },
+  {
+    "id": "bf63ea3e0bc63a71",
+    "title": "Grok 5",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 04:43",
+    "ts": 1798749819000,
+    "url": "https://spacexsi.com/news/grok-5"
+  },
+  {
+    "id": "90f724a692a382dd",
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 02:35",
+    "ts": 1798742142000,
+    "url": "https://river.ai/river-1-base"
+  },
+  {
+    "id": "30ad3e9051d1066c",
+    "title": "Claude Sift Beacon Evidence",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2027-01-01 00:22",
+    "ts": 1798734144000,
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+  },
+  {
+    "id": "4ec137916908a673",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [
+      "大模型"
+    ],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-31 23:01",
+    "ts": 1798729285000,
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+  },
+  {
+    "id": "48f72e84b22869d7",
+    "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+    "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
+    "content": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-31 18:29",
+    "ts": 1798712985000,
+    "url": "https://sspai.com/post/122084"
+  },
+  {
+    "id": "ef289ff86f028cd2",
+    "title": "告别 2026，用这些数据回顾这一年",
+    "summary": "一起来看看你在这些数字载体上留下的痕迹吧。查看全文",
+    "content": "一起来看看你在这些数字载体上留下的痕迹吧。 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-31 15:58",
+    "ts": 1798703926000,
+    "url": "https://sspai.com/post/121840"
+  },
+  {
+    "id": "e065e7e5da11456e",
+    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+    "summary": "（该来源未提供摘要）",
+    "content": "",
+    "topics": [
+      "大模型",
+      "机器人"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-31 11:41",
+    "ts": 1798688483000,
+    "url": "https://www.qbitai.com/2026/12/520277.html"
+  },
+  {
+    "id": "0a42cc02acf1a1c5",
+    "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+    "summary": "让前沿模型真正服务于生产",
+    "content": "让前沿模型真正服务于生产",
+    "topics": [
+      "大模型",
+      "应用落地"
+    ],
+    "source": "量子位",
+    "category": "模型",
+    "publishedAt": "2026-12-31 11:16",
+    "ts": 1798687013000,
+    "url": "https://www.qbitai.com/2026/12/520260.html"
+  },
+  {
+    "id": "3a10c02efac1ca48",
+    "title": "城市漫游指南：在神户、在山与海之间散步",
+    "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
+    "content": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ... 查看全文",
+    "topics": [],
+    "source": "少数派",
+    "category": "产品",
+    "publishedAt": "2026-12-31 11:04",
+    "ts": 1798686295000,
+    "url": "https://sspai.com/post/121822"
+  },
+  {
     "id": "c06f541e4b59acaa",
     "title": "Tactical Lessons of the Gaza War: 2023-2026 [pdf]",
     "summary": "Comments",
@@ -441,6 +741,18 @@
     "url": "https://boppreh.com/strings"
   },
   {
+    "id": "c34a357842a2041a",
+    "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
+    "summary": "Comments",
+    "content": "Comments",
+    "topics": [],
+    "source": "Hacker News",
+    "category": "行业",
+    "publishedAt": "2026-12-30 05:27",
+    "ts": 1798579630000,
+    "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html"
+  },
+  {
     "id": "81e160dd4034a024",
     "title": "Ask HN: Best short but information dense books?",
     "summary": "Comments",
@@ -451,328 +763,5 @@
     "publishedAt": "2026-12-30 04:50",
     "ts": 1798577458000,
     "url": "https://news.ycombinator.com/item?id=51109767"
-  },
-  {
-    "id": "e14ef341ecf1ef67",
-    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-30 04:17",
-    "ts": 1798575467000,
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
-  },
-  {
-    "id": "8aff43deddcae3a8",
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-30 04:01",
-    "ts": 1798574490000,
-    "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-  },
-  {
-    "id": "398585670b88ba51",
-    "title": "We have forgotten that privacy is a means, not a goal [video]",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-30 03:14",
-    "ts": 1798571649000,
-    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
-  },
-  {
-    "id": "bf0067a8e8758643",
-    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-30 03:11",
-    "ts": 1798571512000,
-    "url": "https://pentester.ca/blog/troomi"
-  },
-  {
-    "id": "afa079acf892a50b",
-    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-30 01:06",
-    "ts": 1798563992000,
-    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
-  },
-  {
-    "id": "9d770bc14e48a297",
-    "title": "Europe's Electricity, Live",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-30 00:56",
-    "ts": 1798563377000,
-    "url": "https://380kv.eu/"
-  },
-  {
-    "id": "ba1488b8e8197d92",
-    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 23:45",
-    "ts": 1798559109000,
-    "url": "https://github.com/simeronAI/marlin"
-  },
-  {
-    "id": "cacf6fd1e1cf9d94",
-    "title": "The next wave of software innovation will come from removing layers",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 23:33",
-    "ts": 1798558436000,
-    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
-  },
-  {
-    "id": "7b54f449db29b6b8",
-    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 23:16",
-    "ts": 1798557386000,
-    "url": "https://john-leitch.github.io/win31.html"
-  },
-  {
-    "id": "20a45cdbe61a43ca",
-    "title": "1700 rave tapes uploaded to the Internet Archive",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 22:34",
-    "ts": 1798554890000,
-    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html"
-  },
-  {
-    "id": "4079601c7c4ddd41",
-    "title": "Unauthorized exfiltration from a testing environment",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 22:16",
-    "ts": 1798553795000,
-    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-  },
-  {
-    "id": "f7521b229bc49a5f",
-    "title": "Building a Statically Typed Shell",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 21:15",
-    "ts": 1798550133000,
-    "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
-  },
-  {
-    "id": "905e7398baa37209",
-    "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 21:00",
-    "ts": 1798549209000,
-    "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering"
-  },
-  {
-    "id": "3c3a2a6cb5dcff03",
-    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 19:58",
-    "ts": 1798545502000,
-    "url": "https://github.com/constantterm/gln"
-  },
-  {
-    "id": "03c111ee587ba7f0",
-    "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-    "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-    "content": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-    "topics": [
-      "产品发布",
-      "应用落地"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-29 17:43",
-    "ts": 1798537432000,
-    "url": "https://www.qbitai.com/2026/12/520070.html"
-  },
-  {
-    "id": "258ec3f9d3777497",
-    "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-    "summary": "连夜换上DeepSeek",
-    "content": "连夜换上DeepSeek",
-    "topics": [
-      "大模型",
-      "开源",
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-29 17:20",
-    "ts": 1798536050000,
-    "url": "https://www.qbitai.com/2026/12/520049.html"
-  },
-  {
-    "id": "7e6b4c71881ab58f",
-    "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-    "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
-    "content": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-29 17:03",
-    "ts": 1798534980000,
-    "url": "https://sspai.com/post/121846"
-  },
-  {
-    "id": "1ca047c996023c39",
-    "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-    "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
-    "content": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
-    "topics": [
-      "大模型",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-29 15:58",
-    "ts": 1798531100000,
-    "url": "https://www.qbitai.com/2026/12/520043.html"
-  },
-  {
-    "id": "f854e9bea5a12840",
-    "title": "Building a joyful and extensive font-testing machine",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 15:39",
-    "ts": 1798529975000,
-    "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/"
-  },
-  {
-    "id": "f221a9abf2e2e585",
-    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-    "summary": "国产算力快速适配",
-    "content": "国产算力快速适配",
-    "topics": [
-      "大模型",
-      "开源",
-      "芯片算力"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-29 14:47",
-    "ts": 1798526856000,
-    "url": "https://www.qbitai.com/2026/12/520025.html"
-  },
-  {
-    "id": "894d433d31857751",
-    "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-    "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
-    "content": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
-    "topics": [],
-    "source": "少数派",
-    "category": "产品",
-    "publishedAt": "2026-12-29 14:23",
-    "ts": 1798525385000,
-    "url": "https://sspai.com/post/121807"
-  },
-  {
-    "id": "739ad02d49036ac7",
-    "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-    "summary": "OpenAI又把编程门槛打下来了！",
-    "content": "OpenAI又把编程门槛打下来了！",
-    "topics": [
-      "产品发布"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-29 12:56",
-    "ts": 1798520162000,
-    "url": "https://www.qbitai.com/2026/12/520014.html"
-  },
-  {
-    "id": "597136a6f81afe90",
-    "title": "A £6 radar motion sensor that detects people through a closed door",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 11:36",
-    "ts": 1798515419000,
-    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/"
-  },
-  {
-    "id": "09895d493bdb370c",
-    "title": "A rare look inside the shuttered San Francisco Centre mall",
-    "summary": "Comments",
-    "content": "Comments",
-    "topics": [],
-    "source": "Hacker News",
-    "category": "行业",
-    "publishedAt": "2026-12-29 11:28",
-    "ts": 1798514912000,
-    "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/"
-  },
-  {
-    "id": "a30b0b6778d41582",
-    "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-    "summary": "教机器人新本领，只需三步",
-    "content": "教机器人新本领，只需三步",
-    "topics": [
-      "产品发布",
-      "机器人"
-    ],
-    "source": "量子位",
-    "category": "模型",
-    "publishedAt": "2026-12-29 11:17",
-    "ts": 1798514250000,
-    "url": "https://www.qbitai.com/2026/12/519999.html"
   }
 ]
